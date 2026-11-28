@@ -30,7 +30,7 @@ function createDropdowns() {
       <span class="dropdown-icon">🔎</span> ${texts.dGiftHeader}
     </a>
     <a class="dropdown-item" target="" rel="noopener noreferrer" title="DharmaMitra.org Translate and Research" href="javascript:void(0)" onclick="return openWithQuery(event, 'https://dharmamitra.org/translate?translate_mode=explain-grammar&input_sentence=')">
-        <span class="dropdown-icon">🐻‍❄️</span> DharamMitra.org
+        <span class="dropdown-icon">🐻‍❄️</span> DharmaMitra.org
     </a>
     </div>
     
