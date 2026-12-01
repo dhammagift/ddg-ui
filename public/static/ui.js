@@ -95,13 +95,13 @@
     .then((r) => r || fetch(url)).then((r) => r.json());
   function loadDgGloss() {
     if (!dgGloss) dgGloss = dgJson(DG_ORIGIN + '/assets/js/standalone-dpd/dg-glossary.json').then((d) => {
-      const m = new Map(), img = new Map();
+      const m = new Map(), img = new Map(), defOf = new Map();
       let hasForms = false;
       for (const t of d.terms || []) {
         const c = t.canon || {};
         // every place it is defined, the main link first (owner 2026-11-13: all of them)
         const w = [c.link, ...(c.where || [])].filter(Boolean).map((s) => String(s).replace(/^\//, ''));
-        const e = {ru: t.ru, en: t.en, w, kind: String(t.kind || '').replace(/^special:\s*/, ''), meta: t.metaphors || [], assada: t.assada || []};
+        const e = {pali: t.pali, ru: t.ru, en: t.en, w, kind: String(t.kind || '').replace(/^special:\s*/, ''), meta: t.metaphors || [], assada: t.assada || []};
         // an inflected form (samuddo -> samudda): the dictionary job adds each term's forms to the file
         if (t.forms) { hasForms = true; for (const f of t.forms) if (!m.has(dgGlossKey(f))) m.set(dgGlossKey(f), e); }
         m.set(dgGlossKey(t.pali), e);
@@ -111,8 +111,13 @@
           for (const f of new Set([x.text, ...(x.forms || [])].map(dgGlossKey))) { if (!img.has(f)) img.set(f, []); img.get(f).push(line); }
         }
       }
+      // a word inside another term's definition (kāmupādāna -> upādāna): the dictionary job lists them with their forms
+      for (const x of d.defOf || []) for (const f of new Set(x.forms.map(dgGlossKey))) { if (!defOf.has(f)) defOf.set(f, []); defOf.get(f).push(...x.of); }
       const look = (word) => m.get(word);
       look.img = (word) => img.get(word) || [];
+      look.defOf = (word) => defOf.get(word) || [];
+      // the labels come with the file (dg-node scripts/dpd-dg-glossary.py LABELS, the same the reader shows); an older file has none
+      look.label = (k, fallback) => ((d.labels || {})[k] || {})[isRu ? 'ru' : 'en'] || fallback;
       look.hasForms = hasForms;
       return look;
     }).catch(() => () => undefined);
@@ -135,8 +140,12 @@
       await new Promise((r) => setTimeout(r, 300));
     }
     if (box.dataset.word !== want) return;              // the reader has moved on to another word
-    const ofImg = look.img ? look.img(want) : [];
-    if (!e && !ofImg.length) { box.hidden = true; box.innerHTML = ''; return; }
+    // a line about the word itself is not shown on its own card
+    const notSelf = (l) => !e || dgGlossKey(l.pali) !== dgGlossKey(e.pali);
+    const ofImg = (look.img ? look.img(want) : []).filter(notSelf);
+    const ofDef = (look.defOf ? look.defOf(want) : []).filter(notSelf);
+    if (!e && !ofImg.length && !ofDef.length) { box.hidden = true; box.innerHTML = ''; return; }
+    const lab = (k, fallback) => (look.label ? look.label(k, fallback) : fallback);
     const segLinks = (segs) => {
       const seen = new Set(), out = [];
       for (const seg of segs) {
@@ -156,14 +165,19 @@
       // one collapsed line - label, how many, a preview - that opens to each item with its kind and suttas
       const block = (label, items, prev) => items.length ? `<details class="dg-gloss-meta"><summary><i>${label}</i> <span class="dg-gloss-n">${items.length}</span> ` +
         (prev ? `<span class="dg-gloss-prev">${esc(items.map((x) => x.text).join(', '))}</span>` : '') + '</summary>' +
-        items.map((x) => `<div class="dg-gloss-def"><span><i>${esc(x.kind)}</i> <b>${esc(x.text)}</b></span>${segLinks(x.refs || [])}</div>`).join('') + '</details>' : '';
+        items.map((x) => `<div class="dg-gloss-def"><span><i>${esc(lab(x.kind, x.kind))}</i> <b>${esc(x.text)}</b></span>${segLinks(x.refs || [])}</div>`).join('') + '</details>' : '';
       // «ko assādo, ko ādīnavo, kiṁ nissaraṇaṁ» (owner 2026-11-21: a kind of definition), then the metaphors with their images
-      html += block('Assāda · ādīnava · nissaraṇa', e.assada, false) + block(isRu ? 'Метафоры' : 'Metaphors', e.meta, true);
+      html += block('Assāda · ādīnava · nissaraṇa', e.assada, false) + block(lab('metaphors', isRu ? 'Метафоры' : 'Metaphors'), e.meta, true);
     }
-    // the word is itself an image: what it stands for
-    for (const l of ofImg) {
-      html += `<div class="dg-gloss-def dg-gloss-of"><span><i>${esc(l.kind)}</i> → <b>${esc(l.pali)}</b> ${esc(isRu ? l.ru : l.en)}</span>${segLinks(l.refs)}</div>`;
-    }
+    // the word is itself an image (what it stands for), then the definitions it is part of; two or more fold into one line
+    // that names the terms, as in the reader: «Metaphors with this word (2) → kamma, viññāṇa»
+    const ofLines = (lines, key, fallback, kindOf) => {
+      const rows = lines.map((l) => `<div class="dg-gloss-def dg-gloss-of"><span><i>${esc(kindOf(l))}</i> → <b>${esc(l.pali)}</b> ${esc(isRu ? l.ru : l.en)}</span>${segLinks(l.refs || [])}</div>`).join('');
+      return lines.length < 2 ? rows : `<details class="dg-gloss-meta"><summary><i>${esc(lab(key, fallback))}</i> <span class="dg-gloss-n">${lines.length}</span> ` +
+        `<span class="dg-gloss-prev">→ ${esc([...new Set(lines.map((l) => l.pali))].join(', '))}</span></summary>${rows}</details>`;
+    };
+    html += ofLines(ofImg, 'imagesOf', isRu ? 'Метафоры с этим словом' : 'Metaphors with this word', (l) => lab(l.kind, l.kind)) +
+      ofLines(ofDef, 'defsOf', isRu ? 'Входит в определения' : 'In the definitions of', (l) => l.kind || lab('def', isRu ? 'опред.' : 'def.'));
     box.innerHTML = html;
     box.hidden = false;
   }
