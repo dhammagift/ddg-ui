@@ -1,0 +1,13 @@
+Read the whole file an3-61-100.txt in this folder: Pali root text of Aṅguttara Nikāya 3.61–3.100, one segment per line: "<segment_id><TAB><Pali>".
+
+Task: find every place where the text itself DEFINES or IDENTIFIES a term WITHOUT the standard question template. Skip the template "Katamañca/Katamo/Katamā … ? … idaṁ/ayaṁ vuccati …" (already collected). Report instead:
+- identifications "X is Y" (e.g. "kammaṁ khettaṁ, viññāṇaṁ bījaṁ, taṇhā sneho"),
+- "X ti … adhivacanaṁ", "X nāma …", "yo/yaṁ … ayaṁ/idaṁ X" without a question,
+- assāda / ādīnava / nissaraṇa stated for some dhamma,
+- a simile that the text explicitly applies to a term ("seyyathāpi … evameva …" where the second half names what the image stands for),
+- an explanation of what a word means given in passing in a sutta.
+Do NOT report: lists without explanation, plain praise, repetitions of the same definition (give the first segment and list the other segment ids).
+
+Output ONLY JSON lines, one per finding, nothing else:
+{"seg":"an3.76:2.3","also":["an3.76:3.3"],"term":"viññāṇa","pali":"<exact Pali substring copied from the file, at most 200 chars>","type":"identification|adhivacana|nama|assada-adinava-nissarana|simile|passing","en":"<one-line English gloss of what the text says the term is>"}
+The "pali" field must be copied character for character from that segment. Do not invent; if unsure, leave it out.

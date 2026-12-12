@@ -1,0 +1,929 @@
+an3.101:0.1	Aṅguttara Nikāya 3.101
+an3.101:0.2	10. Loṇakapallavagga
+an3.101:0.3	Paṁsudhovakasutta
+an3.101:1.1	“Santi, bhikkhave, jātarūpassa oḷārikā upakkilesā paṁsuvālukā sakkharakaṭhalā.
+an3.101:1.2	Tamenaṁ paṁsudhovako vā paṁsudhovakantevāsī vā doṇiyaṁ ākiritvā dhovati sandhovati niddhovati.
+an3.101:1.3	Tasmiṁ pahīne tasmiṁ byantīkate santi jātarūpassa majjhimasahagatā upakkilesā sukhumasakkharā thūlavālukā.
+an3.101:1.4	Tamenaṁ paṁsudhovako vā paṁsudhovakantevāsī vā dhovati sandhovati niddhovati.
+an3.101:1.5	Tasmiṁ pahīne tasmiṁ byantīkate santi jātarūpassa sukhumasahagatā upakkilesā sukhumavālukā kāḷajallikā.
+an3.101:1.6	Tamenaṁ paṁsudhovako vā paṁsudhovakantevāsī vā dhovati sandhovati niddhovati.
+an3.101:1.7	Tasmiṁ pahīne tasmiṁ byantīkate athāparaṁ suvaṇṇasikatāvasissanti.
+an3.101:1.8	Tamenaṁ suvaṇṇakāro vā suvaṇṇakārantevāsī vā jātarūpaṁ mūsāyaṁ pakkhipitvā dhamati sandhamati niddhamati.
+an3.101:1.9	Taṁ hoti jātarūpaṁ dhantaṁ sandhantaṁ niddhantaṁ aniddhantakasāvaṁ, na ceva mudu hoti na ca kammaniyaṁ, na ca pabhassaraṁ pabhaṅgu ca, na ca sammā upeti kammāya.
+an3.101:1.10	Hoti so, bhikkhave, samayo yaṁ suvaṇṇakāro vā suvaṇṇakārantevāsī vā taṁ jātarūpaṁ dhamati sandhamati niddhamati.
+an3.101:1.11	Taṁ hoti jātarūpaṁ dhantaṁ sandhantaṁ niddhantaṁ niddhantakasāvaṁ, mudu ca hoti kammaniyañca pabhassarañca, na ca pabhaṅgu, sammā upeti kammāya.
+an3.101:1.12	Yassā yassā ca pilandhanavikatiyā ākaṅkhati—yadi paṭṭikāya, yadi kuṇḍalāya, yadi gīveyyake, yadi suvaṇṇamālāya—tañcassa atthaṁ anubhoti.
+an3.101:2.1	Evamevaṁ kho, bhikkhave, santi adhicittamanuyuttassa bhikkhuno oḷārikā upakkilesā kāyaduccaritaṁ vacīduccaritaṁ manoduccaritaṁ, tamenaṁ sacetaso bhikkhu dabbajātiko pajahati vinodeti byantīkaroti anabhāvaṁ gameti.
+an3.101:2.2	Tasmiṁ pahīne tasmiṁ byantīkate santi adhicittamanuyuttassa bhikkhuno majjhimasahagatā upakkilesā kāmavitakko byāpādavitakko vihiṁsāvitakko, tamenaṁ sacetaso bhikkhu dabbajātiko pajahati vinodeti byantīkaroti anabhāvaṁ gameti.
+an3.101:2.3	Tasmiṁ pahīne tasmiṁ byantīkate santi adhicittamanuyuttassa bhikkhuno sukhumasahagatā upakkilesā ñātivitakko janapadavitakko anavaññattipaṭisaṁyutto vitakko, tamenaṁ sacetaso bhikkhu dabbajātiko pajahati vinodeti byantīkaroti anabhāvaṁ gameti.
+an3.101:2.4	Tasmiṁ pahīne tasmiṁ byantīkate athāparaṁ dhammavitakkāvasissanti.
+an3.101:2.5	So hoti samādhi na ceva santo na ca paṇīto nappaṭippassaddhaladdho na ekodibhāvādhigato sasaṅkhāraniggayhavāritagato.
+an3.101:2.6	Hoti so, bhikkhave, samayo yaṁ taṁ cittaṁ ajjhattaṁyeva santiṭṭhati sannisīdati ekodi hoti samādhiyati.
+an3.101:2.7	So hoti samādhi santo paṇīto paṭippassaddhiladdho ekodibhāvādhigato na sasaṅkhāraniggayhavāritagato.
+an3.101:2.8	Yassa yassa ca abhiññā sacchikaraṇīyassa dhammassa cittaṁ abhininnāmeti abhiññā sacchikiriyāya tatra tatreva sakkhibhabbataṁ pāpuṇāti sati satiāyatane.
+an3.101:3.1	So sace ākaṅkhati: ‘anekavihitaṁ iddhividhaṁ paccanubhaveyyaṁ—ekopi hutvā bahudhā assaṁ, bahudhāpi hutvā eko assaṁ; āvibhāvaṁ, tirobhāvaṁ; tirokuṭṭaṁ tiropākāraṁ tiropabbataṁ asajjamāno gaccheyyaṁ, seyyathāpi ākāse; pathaviyāpi ummujjanimujjaṁ kareyyaṁ, seyyathāpi udake; udakepi abhijjamāne gaccheyyaṁ, seyyathāpi pathaviyaṁ; ākāsepi pallaṅkena kameyyaṁ, seyyathāpi pakkhī sakuṇo; imepi candimasūriye evaṁmahiddhike evaṁmahānubhāve pāṇinā parimaseyyaṁ parimajjeyyaṁ; yāva brahmalokāpi kāyena vasaṁ vatteyyan’ti,
+an3.101:3.2	tatra tatreva sakkhibhabbataṁ pāpuṇāti sati satiāyatane.
+an3.101:4.1	So sace ākaṅkhati: ‘dibbāya sotadhātuyā visuddhāya atikkantamānusikāya ubho sadde suṇeyyaṁ dibbe ca mānuse ca ye dūre santike cā’ti,
+an3.101:4.2	tatra tatreva sakkhibhabbataṁ pāpuṇāti sati satiāyatane.
+an3.101:5.1	So sace ākaṅkhati: ‘parasattānaṁ parapuggalānaṁ cetasā ceto paricca pajāneyyaṁ—
+an3.101:5.2	sarāgaṁ vā cittaṁ sarāgaṁ cittanti pajāneyyaṁ,
+an3.101:5.3	vītarāgaṁ vā cittaṁ vītarāgaṁ cittanti pajāneyyaṁ;
+an3.101:5.4	sadosaṁ vā cittaṁ sadosaṁ cittanti pajāneyyaṁ,
+an3.101:5.5	vītadosaṁ vā cittaṁ vītadosaṁ cittanti pajāneyyaṁ;
+an3.101:5.6	samohaṁ vā cittaṁ samohaṁ cittanti pajāneyyaṁ,
+an3.101:5.7	vītamohaṁ vā cittaṁ vītamohaṁ cittanti pajāneyyaṁ;
+an3.101:5.8	saṅkhittaṁ vā cittaṁ saṅkhittaṁ cittanti pajāneyyaṁ,
+an3.101:5.9	vikkhittaṁ vā cittaṁ vikkhittaṁ cittanti pajāneyyaṁ;
+an3.101:5.10	mahaggataṁ vā cittaṁ mahaggataṁ cittanti pajāneyyaṁ,
+an3.101:5.11	amahaggataṁ vā cittaṁ amahaggataṁ cittanti pajāneyyaṁ;
+an3.101:5.12	sauttaraṁ vā cittaṁ sauttaraṁ cittanti pajāneyyaṁ,
+an3.101:5.13	anuttaraṁ vā cittaṁ anuttaraṁ cittanti pajāneyyaṁ;
+an3.101:5.14	samāhitaṁ vā cittaṁ samāhitaṁ cittanti pajāneyyaṁ,
+an3.101:5.15	asamāhitaṁ vā cittaṁ asamāhitaṁ cittanti pajāneyyaṁ;
+an3.101:5.16	vimuttaṁ vā cittaṁ vimuttaṁ cittanti pajāneyyaṁ,
+an3.101:5.17	avimuttaṁ vā cittaṁ avimuttaṁ cittanti pajāneyyan’ti,
+an3.101:5.18	tatra tatreva sakkhibhabbataṁ pāpuṇāti sati satiāyatane.
+an3.101:6.1	So sace ākaṅkhati: ‘anekavihitaṁ pubbenivāsaṁ anussareyyaṁ, seyyathidaṁ—ekampi jātiṁ dvepi jātiyo tissopi jātiyo catassopi jātiyo pañcapi jātiyo dasapi jātiyo vīsampi jātiyo tiṁsampi jātiyo cattālīsampi jātiyo paññāsampi jātiyo jātisatampi jātisahassampi jātisatasahassampi anekepi saṁvaṭṭakappe anekepi vivaṭṭakappe anekepi saṁvaṭṭavivaṭṭakappe: “amutrāsiṁ evaṁnāmo evaṅgotto evaṁvaṇṇo evamāhāro evaṁsukhadukkhappaṭisaṁvedī evamāyupariyanto, so tato cuto amutra udapādiṁ; tatrāpāsiṁ evaṁnāmo evaṅgotto evaṁvaṇṇo evamāhāro evaṁsukhadukkhappaṭisaṁvedī evamāyupariyanto, so tato cuto idhūpapanno”ti, iti sākāraṁ sauddesaṁ anekavihitaṁ pubbenivāsaṁ anussareyyan’ti,
+an3.101:6.2	tatra tatreva sakkhibhabbataṁ pāpuṇāti sati satiāyatane.
+an3.101:7.1	So sace ākaṅkhati: ‘dibbena cakkhunā visuddhena atikkantamānusakena satte passeyyaṁ cavamāne upapajjamāne hīne paṇīte suvaṇṇe dubbaṇṇe, sugate duggate yathākammūpage satte pajāneyyaṁ: “ime vata bhonto sattā kāyaduccaritena samannāgatā vacīduccaritena samannāgatā manoduccaritena samannāgatā ariyānaṁ upavādakā micchādiṭṭhikā micchādiṭṭhikammasamādānā, te kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapannā; ime vā pana bhonto sattā kāyasucaritena samannāgatā vacīsucaritena samannāgatā manosucaritena samannāgatā ariyānaṁ anupavādakā sammādiṭṭhikā sammādiṭṭhikammasamādānā, te kāyassa bhedā paraṁ maraṇā sugatiṁ saggaṁ lokaṁ upapannā”ti, iti dibbena cakkhunā visuddhena atikkantamānusakena satte passeyyaṁ cavamāne upapajjamāne hīne paṇīte suvaṇṇe dubbaṇṇe, sugate duggate yathākammūpage satte pajāneyyan’ti,
+an3.101:7.2	tatra tatreva sakkhibhabbataṁ pāpuṇāti sati satiāyatane.
+an3.101:8.1	So sace ākaṅkhati: ‘āsavānaṁ khayā anāsavaṁ cetovimuttiṁ paññāvimuttiṁ diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja vihareyyan’ti,
+an3.101:8.2	tatra tatreva sakkhibhabbataṁ pāpuṇāti sati satiāyatane”ti.
+an3.101:8.3	Dasamaṁ.
+an3.102:0.1	Aṅguttara Nikāya 3.102
+an3.102:0.2	10. Loṇakapallavagga
+an3.102:0.3	Nimittasutta
+an3.102:1.1	“Adhicittamanuyuttena, bhikkhave, bhikkhunā tīṇi nimittāni kālena kālaṁ manasi kātabbāni—
+an3.102:1.2	kālena kālaṁ samādhinimittaṁ manasi kātabbaṁ, kālena kālaṁ paggahanimittaṁ manasi kātabbaṁ, kālena kālaṁ upekkhānimittaṁ manasi kātabbaṁ.
+an3.102:1.3	Sace, bhikkhave, adhicittamanuyutto bhikkhu ekantaṁ samādhinimittaṁyeva manasi kareyya, ṭhānaṁ taṁ cittaṁ kosajjāya saṁvatteyya.
+an3.102:1.4	Sace, bhikkhave, adhicittamanuyutto bhikkhu ekantaṁ paggahanimittaṁyeva manasi kareyya, ṭhānaṁ taṁ cittaṁ uddhaccāya saṁvatteyya.
+an3.102:1.5	Sace, bhikkhave, adhicittamanuyutto bhikkhu ekantaṁ upekkhānimittaṁyeva manasi kareyya, ṭhānaṁ taṁ cittaṁ na sammā samādhiyeyya āsavānaṁ khayāya.
+an3.102:1.6	Yato ca kho, bhikkhave, adhicittamanuyutto bhikkhu kālena kālaṁ samādhinimittaṁ manasi karoti, kālena kālaṁ paggahanimittaṁ manasi karoti, kālena kālaṁ upekkhānimittaṁ manasi karoti, taṁ hoti cittaṁ muduñca kammaniyañca pabhassarañca, na ca pabhaṅgu, sammā samādhiyati āsavānaṁ khayāya.
+an3.102:2.1	Seyyathāpi, bhikkhave, suvaṇṇakāro vā suvaṇṇakārantevāsī vā ukkaṁ bandheyya, ukkaṁ bandhitvā ukkāmukhaṁ ālimpeyya, ukkāmukhaṁ ālimpetvā saṇḍāsena jātarūpaṁ gahetvā ukkāmukhe pakkhipeyya, ukkāmukhe pakkhipitvā kālena kālaṁ abhidhamati, kālena kālaṁ udakena paripphoseti, kālena kālaṁ ajjhupekkhati.
+an3.102:2.2	Sace, bhikkhave, suvaṇṇakāro vā suvaṇṇakārantevāsī vā taṁ jātarūpaṁ ekantaṁ abhidhameyya, ṭhānaṁ taṁ jātarūpaṁ ḍaheyya.
+an3.102:2.3	Sace, bhikkhave, suvaṇṇakāro vā suvaṇṇakārantevāsī vā taṁ jātarūpaṁ ekantaṁ udakena paripphoseyya, ṭhānaṁ taṁ jātarūpaṁ nibbāpeyya.
+an3.102:2.4	Sace, bhikkhave, suvaṇṇakāro vā suvaṇṇakārantevāsī vā taṁ jātarūpaṁ ekantaṁ ajjhupekkheyya, ṭhānaṁ taṁ jātarūpaṁ na sammā paripākaṁ gaccheyya.
+an3.102:2.5	Yato ca kho, bhikkhave, suvaṇṇakāro vā suvaṇṇakārantevāsī vā taṁ jātarūpaṁ kālena kālaṁ abhidhamati, kālena kālaṁ udakena paripphoseti, kālena kālaṁ ajjhupekkhati, taṁ hoti jātarūpaṁ muduñca kammaniyañca pabhassarañca, na ca pabhaṅgu, sammā upeti kammāya.
+an3.102:2.6	Yassā yassā ca pilandhanavikatiyā ākaṅkhati—yadi paṭṭikāya, yadi kuṇḍalāya, yadi gīveyyake, yadi suvaṇṇamālāya—tañcassa atthaṁ anubhoti.
+an3.102:3.1	Evamevaṁ kho, bhikkhave, adhicittamanuyuttena bhikkhunā tīṇi nimittāni kālena kālaṁ manasi kātabbāni—
+an3.102:3.2	kālena kālaṁ samādhinimittaṁ manasi kātabbaṁ, kālena kālaṁ paggahanimittaṁ manasi kātabbaṁ, kālena kālaṁ upekkhānimittaṁ manasi kātabbaṁ.
+an3.102:3.3	Sace, bhikkhave, adhicittamanuyutto bhikkhu ekantaṁ samādhinimittaṁyeva manasi kareyya, ṭhānaṁ taṁ cittaṁ kosajjāya saṁvatteyya.
+an3.102:3.4	Sace, bhikkhave, adhicittamanuyutto bhikkhu ekantaṁ paggahanimittaṁyeva manasi kareyya, ṭhānaṁ taṁ cittaṁ uddhaccāya saṁvatteyya.
+an3.102:3.5	Sace, bhikkhave, adhicittamanuyutto bhikkhu ekantaṁ upekkhānimittaṁyeva manasi kareyya, ṭhānaṁ taṁ cittaṁ na sammā samādhiyeyya āsavānaṁ khayāya.
+an3.102:3.6	Yato ca kho, bhikkhave, adhicittamanuyutto bhikkhu kālena kālaṁ samādhinimittaṁ manasi karoti, kālena kālaṁ paggahanimittaṁ manasi karoti, kālena kālaṁ upekkhānimittaṁ manasi karoti, taṁ hoti cittaṁ muduñca kammaniyañca pabhassarañca, na ca pabhaṅgu, sammā samādhiyati āsavānaṁ khayāya.
+an3.102:3.7	Yassa yassa ca abhiññāsacchikaraṇīyassa dhammassa cittaṁ abhininnāmeti abhiññāsacchikiriyāya, tatra tatreva sakkhibhabbataṁ pāpuṇāti sati satiāyatane.
+an3.102:4.1	So sace ākaṅkhati: ‘anekavihitaṁ iddhividhaṁ paccanubhaveyyaṁ …pe…
+an3.102:4.2	(cha abhiññā vitthāretabbā.)
+an3.102:4.5	Āsavānaṁ khayā …pe… sacchikatvā upasampajja vihareyyan’ti,
+an3.102:4.6	tatra tatreva sakkhibhabbataṁ pāpuṇāti sati satiāyatane”ti.
+an3.102:4.7	Ekādasamaṁ.
+an3.102:4.8	Loṇakapallavaggo pañcamo.
+an3.102:5.0	Tassuddānaṁ
+an3.102:5.1	Accāyikaṁ pavivekaṁ,
+an3.102:5.2	Sarado parisā tayo;
+an3.102:5.3	Ājānīyā potthako ca,
+an3.102:5.4	Loṇaṁ dhovati nimittānīti.
+an3.102:5.5	Dutiyo paṇṇāsako samatto.
+an3.103:0.1	Aṅguttara Nikāya 3.103
+an3.103:0.2	11. Sambodhavagga
+an3.103:0.3	Pubbevasambodhasutta
+an3.103:1.1	“Pubbeva me, bhikkhave, sambodhā anabhisambuddhassa bodhisattasseva sato etadahosi:
+an3.103:1.2	‘ko nu kho loke assādo, ko ādīnavo, kiṁ nissaraṇan’ti?
+an3.103:1.3	Tassa mayhaṁ, bhikkhave, etadahosi:
+an3.103:1.4	‘yaṁ kho lokaṁ paṭicca uppajjati sukhaṁ somanassaṁ, ayaṁ loke assādo.
+an3.103:1.5	Yaṁ loko anicco dukkho vipariṇāmadhammo, ayaṁ loke ādīnavo.
+an3.103:1.6	Yo loke chandarāgavinayo chandarāgappahānaṁ, idaṁ loke nissaraṇan’ti.
+an3.103:1.7	Yāvakīvañcāhaṁ, bhikkhave, evaṁ lokassa assādañca assādato ādīnavañca ādīnavato nissaraṇañca nissaraṇato yathābhūtaṁ nābbhaññāsiṁ, neva tāvāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ.
+an3.103:1.8	Yato ca khvāhaṁ, bhikkhave, evaṁ lokassa assādañca assādato ādīnavañca ādīnavato nissaraṇañca nissaraṇato yathābhūtaṁ abbhaññāsiṁ, athāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ.
+an3.103:1.9	Ñāṇañca pana me dassanaṁ udapādi:
+an3.103:1.10	‘akuppā me vimutti, ayamantimā jāti, natthi dāni punabbhavo’”ti.
+an3.103:1.11	Paṭhamaṁ.
+an3.104:0.1	Aṅguttara Nikāya 3.104
+an3.104:0.2	11. Sambodhavagga
+an3.104:0.3	Paṭhamaassādasutta
+an3.104:1.1	“Lokassāhaṁ, bhikkhave, assādapariyesanaṁ acariṁ. Yo loke assādo tadajjhagamaṁ.
+an3.104:1.2	Yāvatako loke assādo, paññāya me so sudiṭṭho.
+an3.104:1.3	Lokassāhaṁ, bhikkhave, ādīnavapariyesanaṁ acariṁ. Yo loke ādīnavo tadajjhagamaṁ.
+an3.104:1.4	Yāvatako loke ādīnavo, paññāya me so sudiṭṭho.
+an3.104:1.5	Lokassāhaṁ, bhikkhave, nissaraṇapariyesanaṁ acariṁ. Yaṁ loke nissaraṇaṁ tadajjhagamaṁ.
+an3.104:1.6	Yāvatakaṁ loke nissaraṇaṁ, paññāya me taṁ sudiṭṭhaṁ.
+an3.104:1.7	Yāvakīvañcāhaṁ, bhikkhave, lokassa assādañca assādato ādīnavañca ādīnavato nissaraṇañca nissaraṇato yathābhūtaṁ nābbhaññāsiṁ, neva tāvāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ.
+an3.104:1.8	Yato ca khvāhaṁ, bhikkhave, lokassa assādañca assādato ādīnavañca ādīnavato nissaraṇañca nissaraṇato yathābhūtaṁ abbhaññāsiṁ, athāhaṁ, bhikkhave, sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya ‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti paccaññāsiṁ.
+an3.104:1.9	Ñāṇañca pana me dassanaṁ udapādi:
+an3.104:1.10	‘akuppā me vimutti, ayamantimā jāti, natthi dāni punabbhavo’”ti.
+an3.104:1.11	Dutiyaṁ.
+an3.105:0.1	Aṅguttara Nikāya 3.105
+an3.105:0.2	11. Sambodhavagga
+an3.105:0.3	Dutiyaassādasutta
+an3.105:1.1	“No cedaṁ, bhikkhave, loke assādo abhavissa, nayidaṁ sattā loke sārajjeyyuṁ.
+an3.105:1.2	Yasmā ca kho, bhikkhave, atthi loke assādo, tasmā sattā loke sārajjanti.
+an3.105:1.3	No cedaṁ, bhikkhave, loke ādīnavo abhavissa, nayidaṁ sattā loke nibbindeyyuṁ.
+an3.105:1.4	Yasmā ca kho, bhikkhave, atthi loke ādīnavo, tasmā sattā loke nibbindanti.
+an3.105:1.5	No cedaṁ, bhikkhave, loke nissaraṇaṁ abhavissa, nayidaṁ sattā lokamhā nissareyyuṁ.
+an3.105:1.6	Yasmā ca kho, bhikkhave, atthi loke nissaraṇaṁ, tasmā sattā lokamhā nissaranti.
+an3.105:1.7	Yāvakīvañca, bhikkhave, sattā lokassa assādañca assādato ādīnavañca ādīnavato nissaraṇañca nissaraṇato yathābhūtaṁ nābbhaññāsuṁ, neva tāva, bhikkhave, sattā sadevakā lokā samārakā sabrahmakā sassamaṇabrāhmaṇiyā pajāya sadevamanussāya nissaṭā visaṁyuttā vippamuttā vimariyādīkatena cetasā vihariṁsu.
+an3.105:1.8	Yato ca kho, bhikkhave, sattā lokassa assādañca assādato ādīnavañca ādīnavato nissaraṇañca nissaraṇato yathābhūtaṁ abbhaññāsuṁ, atha, bhikkhave, sattā sadevakā lokā samārakā sabrahmakā sassamaṇabrāhmaṇiyā pajāya sadevamanussāya nissaṭā visaṁyuttā vippamuttā vimariyādīkatena cetasā viharantī”ti.
+an3.105:1.9	Tatiyaṁ.
+an3.106:0.1	Aṅguttara Nikāya 3.106
+an3.106:0.2	11. Sambodhavagga
+an3.106:0.3	Samaṇabrāhmaṇasutta
+an3.106:1.1	“Ye keci, bhikkhave, samaṇā vā brāhmaṇā vā lokassa assādañca assādato ādīnavañca ādīnavato nissaraṇañca nissaraṇato yathābhūtaṁ nappajānanti,
+an3.106:1.2	na me te, bhikkhave, samaṇā vā brāhmaṇā vā samaṇesu vā samaṇasammatā brāhmaṇesu vā brāhmaṇasammatā, na ca pana te āyasmanto sāmaññatthaṁ vā brahmaññatthaṁ vā diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharanti.
+an3.106:1.3	Ye ca kho keci, bhikkhave, samaṇā vā brāhmaṇā vā lokassa assādañca assādato ādīnavañca ādīnavato nissaraṇañca nissaraṇato yathābhūtaṁ pajānanti,
+an3.106:1.4	te kho, bhikkhave, samaṇā vā brāhmaṇā vā samaṇesu vā samaṇasammatā brāhmaṇesu vā brāhmaṇasammatā, te ca panāyasmanto sāmaññatthañca brahmaññatthañca diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharantī”ti.
+an3.106:1.5	Catutthaṁ.
+an3.107:0.1	Aṅguttara Nikāya 3.107
+an3.107:0.2	11. Sambodhavagga
+an3.107:0.3	Ruṇṇasutta
+an3.107:1.1	“Ruṇṇamidaṁ, bhikkhave, ariyassa vinaye yadidaṁ gītaṁ.
+an3.107:1.2	Ummattakamidaṁ, bhikkhave, ariyassa vinaye yadidaṁ naccaṁ.
+an3.107:1.3	Komārakamidaṁ, bhikkhave, ariyassa vinaye yadidaṁ ativelaṁ dantavidaṁsakahasitaṁ.
+an3.107:1.4	Tasmātiha, bhikkhave, setughāto gīte, setughāto nacce, alaṁ vo dhammappamoditānaṁ sataṁ sitaṁ sitamattāyā”ti.
+an3.107:1.5	Pañcamaṁ.
+an3.108:0.1	Aṅguttara Nikāya 3.108
+an3.108:0.2	11. Sambodhavagga
+an3.108:0.3	Atittisutta
+an3.108:1.1	“Tiṇṇaṁ, bhikkhave, paṭisevanāya natthi titti.
+an3.108:1.2	Katamesaṁ tiṇṇaṁ?
+an3.108:1.3	Soppassa, bhikkhave, paṭisevanāya natthi titti.
+an3.108:1.4	Surāmerayapānassa, bhikkhave, paṭisevanāya natthi titti.
+an3.108:1.5	Methunadhammasamāpattiyā, bhikkhave, paṭisevanāya natthi titti.
+an3.108:1.6	Imesaṁ, bhikkhave, tiṇṇaṁ paṭisevanāya natthi tittī”ti.
+an3.108:1.7	Chaṭṭhaṁ.
+an3.109:0.1	Aṅguttara Nikāya 3.109
+an3.109:0.2	11. Sambodhavagga
+an3.109:0.3	Arakkhitasutta
+an3.109:1.1	Atha kho anāthapiṇḍiko gahapati yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinnaṁ kho anāthapiṇḍikaṁ gahapatiṁ bhagavā etadavoca:
+an3.109:1.2	“citte, gahapati, arakkhite kāyakammampi arakkhitaṁ hoti, vacīkammampi arakkhitaṁ hoti, manokammampi arakkhitaṁ hoti.
+an3.109:1.3	Tassa arakkhitakāyakammantassa arakkhitavacīkammantassa arakkhitamanokammantassa kāyakammampi avassutaṁ hoti, vacīkammampi avassutaṁ hoti, manokammampi avassutaṁ hoti.
+an3.109:1.4	Tassa avassutakāyakammantassa avassutavacīkammantassa avassutamanokammantassa kāyakammampi pūtikaṁ hoti, vacīkammampi pūtikaṁ hoti, manokammampi pūtikaṁ hoti.
+an3.109:1.5	Tassa pūtikāyakammantassa pūtivacīkammantassa pūtimanokammantassa na bhaddakaṁ maraṇaṁ hoti, na bhaddikā kālakiriyā.
+an3.109:2.1	Seyyathāpi, gahapati, kūṭāgāre ducchanne kūṭampi arakkhitaṁ hoti, gopānasiyopi arakkhitā honti, bhittipi arakkhitā hoti;
+an3.109:2.2	kūṭampi avassutaṁ hoti, gopānasiyopi avassutā honti, bhittipi avassutā hoti;
+an3.109:2.3	kūṭampi pūtikaṁ hoti, gopānasiyopi pūtikā honti, bhittipi pūtikā hoti.
+an3.109:3.1	Evamevaṁ kho, gahapati, citte arakkhite kāyakammampi arakkhitaṁ hoti, vacīkammampi arakkhitaṁ hoti, manokammampi arakkhitaṁ hoti.
+an3.109:3.2	Tassa arakkhitakāyakammantassa arakkhitavacīkammantassa arakkhitamanokammantassa kāyakammampi avassutaṁ hoti, vacīkammampi avassutaṁ hoti, manokammampi avassutaṁ hoti.
+an3.109:3.3	Tassa avassutakāyakammantassa avassutavacīkammantassa avassutamanokammantassa kāyakammampi pūtikaṁ hoti, vacīkammampi pūtikaṁ hoti, manokammampi pūtikaṁ hoti.
+an3.109:3.4	Tassa pūtikāyakammantassa pūtivacīkammantassa pūtimanokammantassa na bhaddakaṁ maraṇaṁ hoti, na bhaddikā kālakiriyā.
+an3.109:4.1	Citte, gahapati, rakkhite kāyakammampi rakkhitaṁ hoti, vacīkammampi rakkhitaṁ hoti, manokammampi rakkhitaṁ hoti.
+an3.109:4.2	Tassa rakkhitakāyakammantassa rakkhitavacīkammantassa rakkhitamanokammantassa kāyakammampi anavassutaṁ hoti, vacīkammampi anavassutaṁ hoti, manokammampi anavassutaṁ hoti.
+an3.109:4.3	Tassa anavassutakāyakammantassa anavassutavacīkammantassa anavassutamanokammantassa kāyakammampi apūtikaṁ hoti, vacīkammampi apūtikaṁ hoti, manokammampi apūtikaṁ hoti.
+an3.109:4.4	Tassa apūtikāyakammantassa apūtivacīkammantassa apūtimanokammantassa bhaddakaṁ maraṇaṁ hoti, bhaddikā kālakiriyā.
+an3.109:5.1	Seyyathāpi, gahapati, kūṭāgāre succhanne kūṭampi rakkhitaṁ hoti, gopānasiyopi rakkhitā honti, bhittipi rakkhitā hoti;
+an3.109:5.2	kūṭampi anavassutaṁ hoti, gopānasiyopi anavassutā honti, bhittipi anavassutā hoti;
+an3.109:5.3	kūṭampi apūtikaṁ hoti, gopānasiyopi apūtikā honti, bhittipi apūtikā hoti.
+an3.109:6.1	Evamevaṁ kho, gahapati, citte rakkhite kāyakammampi rakkhitaṁ hoti, vacīkammampi rakkhitaṁ hoti, manokammampi rakkhitaṁ hoti.
+an3.109:6.2	Tassa rakkhitakāyakammantassa rakkhitavacīkammantassa rakkhitamanokammantassa kāyakammampi anavassutaṁ hoti, vacīkammampi anavassutaṁ hoti, manokammampi anavassutaṁ hoti.
+an3.109:6.3	Tassa anavassutakāyakammantassa anavassutavacīkammantassa anavassutamanokammantassa kāyakammampi apūtikaṁ hoti, vacīkammampi apūtikaṁ hoti, manokammampi apūtikaṁ hoti.
+an3.109:6.4	Tassa apūtikāyakammantassa apūtivacīkammantassa apūtimanokammantassa bhaddakaṁ maraṇaṁ hoti, bhaddikā kālakiriyā”ti.
+an3.109:6.5	Sattamaṁ.
+an3.110:0.1	Aṅguttara Nikāya 3.110
+an3.110:0.2	11. Sambodhavagga
+an3.110:0.3	Byāpannasutta
+an3.110:1.1	Ekamantaṁ nisinnaṁ kho anāthapiṇḍikaṁ gahapatiṁ bhagavā etadavoca:
+an3.110:1.2	“citte, gahapati, byāpanne kāyakammampi byāpannaṁ hoti, vacīkammampi byāpannaṁ hoti, manokammampi byāpannaṁ hoti.
+an3.110:1.3	Tassa byāpannakāyakammantassa byāpannavacīkammantassa byāpannamanokammantassa na bhaddakaṁ maraṇaṁ hoti, na bhaddikā kālakiriyā.
+an3.110:1.4	Seyyathāpi, gahapati, kūṭāgāre ducchanne kūṭampi byāpannaṁ hoti, gopānasiyopi byāpannā honti, bhittipi byāpannā hoti;
+an3.110:1.5	evamevaṁ kho, gahapati, citte byāpanne kāyakammampi byāpannaṁ hoti, vacīkammampi byāpannaṁ hoti, manokammampi byāpannaṁ hoti.
+an3.110:1.6	Tassa byāpannakāyakammantassa byāpannavacīkammantassa byāpannamanokammantassa na bhaddakaṁ maraṇaṁ hoti, na bhaddikā kālakiriyā.
+an3.110:2.1	Citte, gahapati, abyāpanne kāyakammampi abyāpannaṁ hoti, vacīkammampi abyāpannaṁ hoti, manokammampi abyāpannaṁ hoti.
+an3.110:2.2	Tassa abyāpannakāyakammantassa abyāpannavacīkammantassa abyāpannamanokammantassa bhaddakaṁ maraṇaṁ hoti, bhaddikā kālakiriyā.
+an3.110:2.3	Seyyathāpi, gahapati, kūṭāgāre succhanne kūṭampi abyāpannaṁ hoti, gopānasiyopi abyāpannā honti, bhittipi abyāpannā hoti;
+an3.110:2.4	evamevaṁ kho, gahapati, citte abyāpanne kāyakammampi abyāpannaṁ hoti, vacīkammampi abyāpannaṁ hoti, manokammampi abyāpannaṁ hoti.
+an3.110:2.5	Tassa abyāpannakāyakammantassa …pe… abyāpannamanokammantassa bhaddakaṁ maraṇaṁ hoti, bhaddikā kālakiriyā”ti.
+an3.110:2.6	Aṭṭhamaṁ.
+an3.111:0.1	Aṅguttara Nikāya 3.111
+an3.111:0.2	11. Sambodhavagga
+an3.111:0.3	Paṭhamanidānasutta
+an3.111:1.1	“Tīṇimāni, bhikkhave, nidānāni kammānaṁ samudayāya.
+an3.111:1.2	Katamāni tīṇi?
+an3.111:1.3	Lobho nidānaṁ kammānaṁ samudayāya, doso nidānaṁ kammānaṁ samudayāya, moho nidānaṁ kammānaṁ samudayāya.
+an3.111:1.4	Yaṁ, bhikkhave, lobhapakataṁ kammaṁ lobhajaṁ lobhanidānaṁ lobhasamudayaṁ, taṁ kammaṁ akusalaṁ taṁ kammaṁ sāvajjaṁ taṁ kammaṁ dukkhavipākaṁ, taṁ kammaṁ kammasamudayāya saṁvattati, na taṁ kammaṁ kammanirodhāya saṁvattati.
+an3.111:1.5	Yaṁ, bhikkhave, dosapakataṁ kammaṁ dosajaṁ dosanidānaṁ dosasamudayaṁ, taṁ kammaṁ akusalaṁ taṁ kammaṁ sāvajjaṁ taṁ kammaṁ dukkhavipākaṁ, taṁ kammaṁ kammasamudayāya saṁvattati, na taṁ kammaṁ kammanirodhāya saṁvattati.
+an3.111:1.6	Yaṁ, bhikkhave, mohapakataṁ kammaṁ mohajaṁ mohanidānaṁ mohasamudayaṁ, taṁ kammaṁ akusalaṁ taṁ kammaṁ sāvajjaṁ taṁ kammaṁ dukkhavipākaṁ, taṁ kammaṁ kammasamudayāya saṁvattati, na taṁ kammaṁ kammanirodhāya saṁvattati.
+an3.111:1.7	Imāni kho, bhikkhave, tīṇi nidānāni kammānaṁ samudayāya.
+an3.111:2.1	Tīṇimāni, bhikkhave, nidānāni kammānaṁ samudayāya.
+an3.111:2.2	Katamāni tīṇi?
+an3.111:2.3	Alobho nidānaṁ kammānaṁ samudayāya, adoso nidānaṁ kammānaṁ samudayāya, amoho nidānaṁ kammānaṁ samudayāya.
+an3.111:2.4	Yaṁ, bhikkhave, alobhapakataṁ kammaṁ alobhajaṁ alobhanidānaṁ alobhasamudayaṁ, taṁ kammaṁ kusalaṁ taṁ kammaṁ anavajjaṁ taṁ kammaṁ sukhavipākaṁ, taṁ kammaṁ kammanirodhāya saṁvattati, na taṁ kammaṁ kammasamudayāya saṁvattati.
+an3.111:2.5	Yaṁ, bhikkhave, adosapakataṁ kammaṁ adosajaṁ adosanidānaṁ adosasamudayaṁ, taṁ kammaṁ kusalaṁ taṁ kammaṁ anavajjaṁ taṁ kammaṁ sukhavipākaṁ, taṁ kammaṁ kammanirodhāya saṁvattati, na taṁ kammaṁ kammasamudayāya saṁvattati.
+an3.111:2.6	Yaṁ, bhikkhave, amohapakataṁ kammaṁ amohajaṁ amohanidānaṁ amohasamudayaṁ, taṁ kammaṁ kusalaṁ taṁ kammaṁ anavajjaṁ taṁ kammaṁ sukhavipākaṁ, taṁ kammaṁ kammanirodhāya saṁvattati, na taṁ kammaṁ kammasamudayāya saṁvattati.
+an3.111:2.7	Imāni kho, bhikkhave, tīṇi nidānāni kammānaṁ samudayāyā”ti.
+an3.111:2.8	Navamaṁ.
+an3.112:0.1	Aṅguttara Nikāya 3.112
+an3.112:0.2	11. Sambodhavagga
+an3.112:0.3	Dutiyanidānasutta
+an3.112:1.1	“Tīṇimāni, bhikkhave, nidānāni kammānaṁ samudayāya.
+an3.112:1.2	Katamāni tīṇi?
+an3.112:1.3	Atīte, bhikkhave, chandarāgaṭṭhāniye dhamme ārabbha chando jāyati;
+an3.112:1.4	anāgate, bhikkhave, chandarāgaṭṭhāniye dhamme ārabbha chando jāyati;
+an3.112:1.5	paccuppanne, bhikkhave, chandarāgaṭṭhāniye dhamme ārabbha chando jāyati.
+an3.112:1.6	Kathañca, bhikkhave, atīte chandarāgaṭṭhāniye dhamme ārabbha chando jāyati?
+an3.112:1.7	Atīte, bhikkhave, chandarāgaṭṭhāniye dhamme ārabbha cetasā anuvitakketi anuvicāreti.
+an3.112:1.8	Tassa atīte chandarāgaṭṭhāniye dhamme ārabbha cetasā anuvitakkayato anuvicārayato chando jāyati.
+an3.112:1.9	Chandajāto tehi dhammehi saṁyutto hoti.
+an3.112:1.10	Etamahaṁ, bhikkhave, saṁyojanaṁ vadāmi yo cetaso sārāgo.
+an3.112:1.11	Evaṁ kho, bhikkhave, atīte chandarāgaṭṭhāniye dhamme ārabbha chando jāyati.
+an3.112:2.1	Kathañca, bhikkhave, anāgate chandarāgaṭṭhāniye dhamme ārabbha chando jāyati?
+an3.112:2.2	Anāgate, bhikkhave, chandarāgaṭṭhāniye dhamme ārabbha cetasā anuvitakketi anuvicāreti.
+an3.112:2.3	Tassa anāgate chandarāgaṭṭhāniye dhamme ārabbha cetasā anuvitakkayato anuvicārayato chando jāyati.
+an3.112:2.4	Chandajāto tehi dhammehi saṁyutto hoti.
+an3.112:2.5	Etamahaṁ, bhikkhave, saṁyojanaṁ vadāmi yo cetaso sārāgo.
+an3.112:2.6	Evaṁ kho, bhikkhave, anāgate chandarāgaṭṭhāniye dhamme ārabbha chando jāyati.
+an3.112:3.1	Kathañca, bhikkhave, paccuppanne chandarāgaṭṭhāniye dhamme ārabbha chando jāyati?
+an3.112:3.2	Paccuppanne, bhikkhave, chandarāgaṭṭhāniye dhamme ārabbha cetasā anuvitakketi anuvicāreti.
+an3.112:3.3	Tassa paccuppanne chandarāgaṭṭhāniye dhamme ārabbha cetasā anuvitakkayato anuvicārayato chando jāyati.
+an3.112:3.4	Chandajāto tehi dhammehi saṁyutto hoti.
+an3.112:3.5	Etamahaṁ, bhikkhave, saṁyojanaṁ vadāmi yo cetaso sārāgo.
+an3.112:3.6	Evaṁ kho, bhikkhave, paccuppanne chandarāgaṭṭhāniye dhamme ārabbha chando jāyati.
+an3.112:3.7	Imāni kho, bhikkhave, tīṇi nidānāni kammānaṁ samudayāya.
+an3.112:4.1	Tīṇimāni, bhikkhave, nidānāni kammānaṁ samudayāya.
+an3.112:4.2	Katamāni tīṇi?
+an3.112:4.3	Atīte, bhikkhave, chandarāgaṭṭhāniye dhamme ārabbha chando na jāyati;
+an3.112:4.4	anāgate, bhikkhave, chandarāgaṭṭhāniye dhamme ārabbha chando na jāyati;
+an3.112:4.5	paccuppanne, bhikkhave, chandarāgaṭṭhāniye dhamme ārabbha chando na jāyati.
+an3.112:5.1	Kathañca, bhikkhave, atīte chandarāgaṭṭhāniye dhamme ārabbha chando na jāyati?
+an3.112:5.2	Atītānaṁ, bhikkhave, chandarāgaṭṭhāniyānaṁ dhammānaṁ āyatiṁ vipākaṁ pajānāti.
+an3.112:5.3	Āyatiṁ vipākaṁ viditvā tadabhinivatteti.
+an3.112:5.4	Tadabhinivattetvā cetasā abhinivijjhitvā paññāya ativijjha passati.
+an3.112:5.5	Evaṁ kho, bhikkhave, atīte chandarāgaṭṭhāniye dhamme ārabbha chando na jāyati.
+an3.112:6.1	Kathañca, bhikkhave, anāgate chandarāgaṭṭhāniye dhamme ārabbha chando na jāyati?
+an3.112:6.2	Anāgatānaṁ, bhikkhave, chandarāgaṭṭhāniyānaṁ dhammānaṁ āyatiṁ vipākaṁ pajānāti.
+an3.112:6.3	Āyatiṁ vipākaṁ viditvā tadabhinivatteti.
+an3.112:6.4	Tadabhinivattetvā cetasā abhinivijjhitvā paññāya ativijjha passati.
+an3.112:6.5	Evaṁ kho, bhikkhave, anāgate chandarāgaṭṭhāniye dhamme ārabbha chando na jāyati.
+an3.112:7.1	Kathañca, bhikkhave, paccuppanne chandarāgaṭṭhāniye dhamme ārabbha chando na jāyati?
+an3.112:7.2	Paccuppannānaṁ, bhikkhave, chandarāgaṭṭhāniyānaṁ dhammānaṁ āyatiṁ vipākaṁ pajānāti, āyatiṁ vipākaṁ viditvā tadabhinivatteti, tadabhinivattetvā cetasā abhinivijjhitvā paññāya ativijjha passati.
+an3.112:7.3	Evaṁ kho, bhikkhave, paccuppanne chandarāgaṭṭhāniye dhamme ārabbha chando na jāyati.
+an3.112:7.4	Imāni kho, bhikkhave, tīṇi nidānāni kammānaṁ samudayāyā”ti.
+an3.112:7.5	Dasamaṁ.
+an3.112:7.6	Sambodhavaggo paṭhamo.
+an3.112:8.0	Tassuddānaṁ
+an3.112:8.1	Pubbeva duve assādā,
+an3.112:8.2	Samaṇo ruṇṇapañcamaṁ;
+an3.112:8.3	Atitti dve ca vuttāni,
+an3.112:8.4	Nidānāni apare duveti.
+an3.113:0.1	Aṅguttara Nikāya 3.113
+an3.113:0.2	12. Āpāyikavagga
+an3.113:0.3	Āpāyikasutta
+an3.113:1.1	“Tayome, bhikkhave, āpāyikā nerayikā idamappahāya.
+an3.113:1.2	Katame tayo?
+an3.113:1.3	Yo ca abrahmacārī brahmacāripaṭiñño,
+an3.113:1.4	yo ca suddhaṁ brahmacariyaṁ carantaṁ amūlakena abrahmacariyena anuddhaṁseti,
+an3.113:1.5	yo cāyaṁ evaṁvādī evaṁdiṭṭhi: ‘natthi kāmesu doso’ti, so tāya kāmesu pātabyataṁ āpajjati.
+an3.113:1.6	Ime kho, bhikkhave, tayo āpāyikā nerayikā idamappahāyā”ti.
+an3.113:1.7	Paṭhamaṁ.
+an3.114:0.1	Aṅguttara Nikāya 3.114
+an3.114:0.2	12. Āpāyikavagga
+an3.114:0.3	Dullabhasutta
+an3.114:1.1	“Tiṇṇaṁ, bhikkhave, pātubhāvo dullabho lokasmiṁ.
+an3.114:1.2	Katamesaṁ tiṇṇaṁ?
+an3.114:1.3	Tathāgatassa, bhikkhave, arahato sammāsambuddhassa pātubhāvo dullabho lokasmiṁ, tathāgatappaveditassa dhammavinayassa desetā puggalo dullabho lokasmiṁ, kataññū katavedī puggalo dullabho lokasmiṁ.
+an3.114:1.4	Imesaṁ kho, bhikkhave, tiṇṇaṁ pātubhāvo dullabho lokasmin”ti.
+an3.114:1.5	Dutiyaṁ.
+an3.115:0.1	Aṅguttara Nikāya 3.115
+an3.115:0.2	12. Āpāyikavagga
+an3.115:0.3	Appameyyasutta
+an3.115:1.1	“Tayome, bhikkhave, puggalā santo saṁvijjamānā lokasmiṁ.
+an3.115:1.2	Katame tayo?
+an3.115:1.3	Suppameyyo, duppameyyo, appameyyo.
+an3.115:1.4	Katamo ca, bhikkhave, puggalo suppameyyo?
+an3.115:1.5	Idha, bhikkhave, ekacco puggalo uddhato hoti unnaḷo capalo mukharo vikiṇṇavāco muṭṭhassati asampajāno asamāhito vibbhantacitto pākatindriyo.
+an3.115:1.6	Ayaṁ vuccati, bhikkhave, puggalo suppameyyo.
+an3.115:2.1	Katamo ca, bhikkhave, puggalo duppameyyo?
+an3.115:2.2	Idha, bhikkhave, ekacco puggalo anuddhato hoti anunnaḷo acapalo amukharo avikiṇṇavāco upaṭṭhitassati sampajāno samāhito ekaggacitto saṁvutindriyo.
+an3.115:2.3	Ayaṁ vuccati, bhikkhave, puggalo duppameyyo.
+an3.115:3.1	Katamo ca, bhikkhave, puggalo appameyyo?
+an3.115:3.2	Idha, bhikkhave, bhikkhu arahaṁ hoti khīṇāsavo.
+an3.115:3.3	Ayaṁ vuccati, bhikkhave, puggalo appameyyo.
+an3.115:3.4	Ime kho, bhikkhave, tayo puggalā santo saṁvijjamānā lokasmin”ti.
+an3.115:3.5	Tatiyaṁ.
+an3.116:0.1	Aṅguttara Nikāya 3.116
+an3.116:0.2	12. Āpāyikavagga
+an3.116:0.3	Āneñjasutta
+an3.116:1.1	“Tayome, bhikkhave, puggalā santo saṁvijjamānā lokasmiṁ.
+an3.116:1.2	Katame tayo?
+an3.116:1.3	Idha, bhikkhave, ekacco puggalo sabbaso rūpasaññānaṁ samatikkamā paṭighasaññānaṁ atthaṅgamā nānattasaññānaṁ amanasikārā ‘ananto ākāso’ti ākāsānañcāyatanaṁ upasampajja viharati.
+an3.116:1.4	So tadassādeti taṁ nikāmeti tena ca vittiṁ āpajjati, tatra ṭhito tadadhimutto tabbahulavihārī aparihīno kālaṁ kurumāno ākāsānañcāyatanūpagānaṁ devānaṁ sahabyataṁ upapajjati.
+an3.116:1.5	Ākāsānañcāyatanūpagānaṁ, bhikkhave, devānaṁ vīsati kappasahassāni āyuppamāṇaṁ.
+an3.116:1.6	Tattha puthujjano yāvatāyukaṁ ṭhatvā yāvatakaṁ tesaṁ devānaṁ āyuppamāṇaṁ taṁ sabbaṁ khepetvā nirayampi gacchati tiracchānayonimpi gacchati pettivisayampi gacchati.
+an3.116:1.7	Bhagavato pana sāvako tattha yāvatāyukaṁ ṭhatvā yāvatakaṁ tesaṁ devānaṁ āyuppamāṇaṁ taṁ sabbaṁ khepetvā tasmiṁyeva bhave parinibbāyati.
+an3.116:1.8	Ayaṁ kho, bhikkhave, viseso ayaṁ adhippayāso idaṁ nānākaraṇaṁ sutavato ariyasāvakassa assutavatā puthujjanena, yadidaṁ gatiyā upapattiyā.
+an3.116:2.1	Puna caparaṁ, bhikkhave, idhekacco puggalo sabbaso ākāsānañcāyatanaṁ samatikkamma ‘anantaṁ viññāṇan’ti viññāṇañcāyatanaṁ upasampajja viharati.
+an3.116:2.2	So tadassādeti taṁ nikāmeti tena ca vittiṁ āpajjati, tatra ṭhito tadadhimutto tabbahulavihārī aparihīno kālaṁ kurumāno viññāṇañcāyatanūpagānaṁ devānaṁ sahabyataṁ upapajjati.
+an3.116:2.3	Viññāṇañcāyatanūpagānaṁ, bhikkhave, devānaṁ cattārīsaṁ kappasahassāni āyuppamāṇaṁ.
+an3.116:2.4	Tattha puthujjano yāvatāyukaṁ ṭhatvā yāvatakaṁ tesaṁ devānaṁ āyuppamāṇaṁ taṁ sabbaṁ khepetvā nirayampi gacchati tiracchānayonimpi gacchati pettivisayampi gacchati.
+an3.116:2.5	Bhagavato pana sāvako tattha yāvatāyukaṁ ṭhatvā yāvatakaṁ tesaṁ devānaṁ āyuppamāṇaṁ taṁ sabbaṁ khepetvā tasmiṁyeva bhave parinibbāyati.
+an3.116:2.6	Ayaṁ kho, bhikkhave, viseso ayaṁ adhippayāso idaṁ nānākaraṇaṁ sutavato ariyasāvakassa assutavatā puthujjanena, yadidaṁ gatiyā upapattiyā.
+an3.116:3.1	Puna caparaṁ, bhikkhave, idhekacco puggalo sabbaso viññāṇañcāyatanaṁ samatikkamma ‘natthi kiñcī’ti ākiñcaññāyatanaṁ upasampajja viharati.
+an3.116:3.2	So tadassādeti taṁ nikāmeti tena ca vittiṁ āpajjati, tatra ṭhito tadadhimutto tabbahulavihārī aparihīno kālaṁ kurumāno ākiñcaññāyatanūpagānaṁ devānaṁ sahabyataṁ upapajjati.
+an3.116:3.3	Ākiñcaññāyatanūpagānaṁ, bhikkhave, devānaṁ saṭṭhi kappasahassāni āyuppamāṇaṁ.
+an3.116:3.4	Tattha puthujjano yāvatāyukaṁ ṭhatvā yāvatakaṁ tesaṁ devānaṁ āyuppamāṇaṁ taṁ sabbaṁ khepetvā nirayampi gacchati tiracchānayonimpi gacchati pettivisayampi gacchati.
+an3.116:3.5	Bhagavato pana sāvako tattha yāvatāyukaṁ ṭhatvā yāvatakaṁ tesaṁ devānaṁ āyuppamāṇaṁ taṁ sabbaṁ khepetvā tasmiṁyeva bhave parinibbāyati.
+an3.116:3.6	Ayaṁ kho, bhikkhave, viseso, ayaṁ adhippayāso idaṁ nānākaraṇaṁ sutavato ariyasāvakassa assutavatā puthujjanena, yadidaṁ gatiyā upapattiyā.
+an3.116:3.7	Ime kho, bhikkhave, tayo puggalā santo saṁvijjamānā lokasmin”ti.
+an3.116:3.8	Catutthaṁ.
+an3.117:0.1	Aṅguttara Nikāya 3.117
+an3.117:0.2	12. Āpāyikavagga
+an3.117:0.3	Vipattisampadāsutta
+an3.117:1.1	“Tisso imā, bhikkhave, vipattiyo.
+an3.117:1.2	Katamā tisso?
+an3.117:1.3	Sīlavipatti, cittavipatti, diṭṭhivipatti.
+an3.117:1.4	Katamā ca, bhikkhave, sīlavipatti?
+an3.117:1.5	Idha, bhikkhave, ekacco pāṇātipātī hoti, adinnādāyī hoti, kāmesumicchācārī hoti, musāvādī hoti, pisuṇavāco hoti, pharusavāco hoti, samphappalāpī hoti.
+an3.117:1.6	Ayaṁ vuccati, bhikkhave, sīlavipatti.
+an3.117:2.1	Katamā ca, bhikkhave, cittavipatti?
+an3.117:2.2	Idha, bhikkhave, ekacco abhijjhālu hoti byāpannacitto.
+an3.117:2.3	Ayaṁ vuccati, bhikkhave, cittavipatti.
+an3.117:3.1	Katamā ca, bhikkhave, diṭṭhivipatti?
+an3.117:3.2	Idha, bhikkhave, ekacco micchādiṭṭhiko hoti viparītadassano:
+an3.117:3.3	‘natthi dinnaṁ, natthi yiṭṭhaṁ, natthi hutaṁ, natthi sukatadukkaṭānaṁ, kammānaṁ phalaṁ vipāko, natthi ayaṁ loko, natthi paro loko, natthi mātā, natthi pitā, natthi sattā opapātikā, natthi loke samaṇabrāhmaṇā sammaggatā sammāpaṭipannā ye imañca lokaṁ parañca lokaṁ sayaṁ abhiññā sacchikatvā pavedentī’ti.
+an3.117:3.4	Ayaṁ vuccati, bhikkhave, diṭṭhivipatti.
+an3.117:3.5	Sīlavipattihetu vā, bhikkhave, sattā kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjanti;
+an3.117:3.6	cittavipattihetu vā, bhikkhave, sattā kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjanti;
+an3.117:3.7	diṭṭhivipattihetu vā, bhikkhave, sattā kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjanti.
+an3.117:3.8	Imā kho, bhikkhave, tisso vipattiyoti.
+an3.117:4.1	Tisso imā, bhikkhave, sampadā.
+an3.117:4.2	Katamā tisso?
+an3.117:4.3	Sīlasampadā, cittasampadā, diṭṭhisampadā.
+an3.117:5.1	Katamā ca, bhikkhave, sīlasampadā?
+an3.117:5.2	Idha, bhikkhave, ekacco pāṇātipātā paṭivirato hoti, adinnādānā paṭivirato hoti, kāmesumicchācārā paṭivirato hoti, musāvādā paṭivirato hoti, pisuṇāya vācāya paṭivirato hoti, pharusāya vācāya paṭivirato hoti, samphappalāpā paṭivirato hoti.
+an3.117:5.3	Ayaṁ vuccati, bhikkhave, sīlasampadā.
+an3.117:6.1	Katamā ca, bhikkhave, cittasampadā?
+an3.117:6.2	Idha, bhikkhave, ekacco anabhijjhālu hoti abyāpannacitto.
+an3.117:6.3	Ayaṁ vuccati, bhikkhave, cittasampadā.
+an3.117:7.1	Katamā ca, bhikkhave, diṭṭhisampadā?
+an3.117:7.2	Idha, bhikkhave, ekacco sammādiṭṭhiko hoti aviparītadassano:
+an3.117:7.3	‘atthi dinnaṁ, atthi yiṭṭhaṁ, atthi hutaṁ, atthi sukatadukkaṭānaṁ kammānaṁ phalaṁ vipāko, atthi ayaṁ loko, atthi paro loko, atthi mātā, atthi pitā, atthi sattā opapātikā, atthi loke samaṇabrāhmaṇā sammaggatā sammāpaṭipannā ye imañca lokaṁ parañca lokaṁ sayaṁ abhiññā sacchikatvā pavedentī’ti.
+an3.117:7.4	Ayaṁ vuccati, bhikkhave, diṭṭhisampadā.
+an3.117:7.5	Sīlasampadāhetu vā, bhikkhave, sattā kāyassa bhedā paraṁ maraṇā sugatiṁ saggaṁ lokaṁ upapajjanti;
+an3.117:7.6	cittasampadāhetu vā, bhikkhave, sattā kāyassa bhedā paraṁ maraṇā sugatiṁ saggaṁ lokaṁ upapajjanti;
+an3.117:7.7	diṭṭhisampadāhetu vā, bhikkhave, sattā kāyassa bhedā paraṁ maraṇā sugatiṁ saggaṁ lokaṁ upapajjanti.
+an3.117:7.8	Imā kho, bhikkhave, tisso sampadā”ti.
+an3.117:7.9	Pañcamaṁ.
+an3.118:0.1	Aṅguttara Nikāya 3.118
+an3.118:0.2	12. Āpāyikavagga
+an3.118:0.3	Apaṇṇakasutta
+an3.118:1.1	“Tisso imā, bhikkhave, vipattiyo.
+an3.118:1.2	Katamā tisso?
+an3.118:1.3	Sīlavipatti, cittavipatti, diṭṭhivipatti.
+an3.118:2.1	Katamā ca, bhikkhave, sīlavipatti?
+an3.118:2.2	Idha, bhikkhave, ekacco pāṇātipātī hoti …pe… samphappalāpī hoti.
+an3.118:2.3	Ayaṁ vuccati, bhikkhave, sīlavipatti.
+an3.118:3.1	Katamā ca, bhikkhave, cittavipatti?
+an3.118:3.2	Idha, bhikkhave, ekacco abhijjhālu hoti byāpannacitto.
+an3.118:3.3	Ayaṁ vuccati, bhikkhave, cittavipatti.
+an3.118:4.1	Katamā ca, bhikkhave, diṭṭhivipatti?
+an3.118:4.2	Idha, bhikkhave, ekacco micchādiṭṭhiko hoti viparītadassano:
+an3.118:4.3	‘natthi dinnaṁ, natthi yiṭṭhaṁ …pe… ye imañca lokaṁ parañca lokaṁ sayaṁ abhiññā sacchikatvā pavedentī’ti.
+an3.118:4.4	Ayaṁ vuccati, bhikkhave, diṭṭhivipatti.
+an3.118:4.5	Sīlavipattihetu vā, bhikkhave …pe… diṭṭhivipattihetu vā, bhikkhave, sattā kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjanti.
+an3.118:4.6	Seyyathāpi, bhikkhave, apaṇṇako maṇi uddhaṁ khitto yena yeneva patiṭṭhāti suppatiṭṭhitaṁyeva patiṭṭhāti;
+an3.118:4.7	evamevaṁ kho, bhikkhave, sīlavipattihetu vā sattā …pe… upapajjanti.
+an3.118:4.8	Imā kho, bhikkhave, tisso vipattiyoti.
+an3.118:5.1	Tisso imā, bhikkhave, sampadā.
+an3.118:5.2	Katamā tisso?
+an3.118:5.3	Sīlasampadā, cittasampadā, diṭṭhisampadā.
+an3.118:6.1	Katamā ca, bhikkhave, sīlasampadā?
+an3.118:6.2	Idha, bhikkhave, ekacco pāṇātipātā paṭivirato hoti …pe…
+an3.118:6.3	ayaṁ vuccati, bhikkhave, sīlasampadā.
+an3.118:7.1	Katamā ca, bhikkhave, cittasampadā?
+an3.118:7.2	Idha, bhikkhave, ekacco anabhijjhālu hoti abyāpannacitto.
+an3.118:7.3	Ayaṁ vuccati, bhikkhave, cittasampadā.
+an3.118:8.1	Katamā ca, bhikkhave, diṭṭhisampadā?
+an3.118:8.2	Idha, bhikkhave, ekacco sammādiṭṭhiko hoti aviparītadassano:
+an3.118:8.3	‘atthi dinnaṁ, atthi yiṭṭhaṁ …pe… ye imañca lokaṁ parañca lokaṁ sayaṁ abhiññā sacchikatvā pavedentī’ti.
+an3.118:8.4	Ayaṁ vuccati, bhikkhave, diṭṭhisampadā.
+an3.118:8.5	Sīlasampadāhetu vā, bhikkhave, sattā kāyassa bhedā paraṁ maraṇā sugatiṁ saggaṁ lokaṁ upapajjanti. Cittasampadāhetu vā …pe… diṭṭhisampadāhetu vā, bhikkhave, sattā kāyassa bhedā paraṁ maraṇā sugatiṁ saggaṁ lokaṁ upapajjanti.
+an3.118:8.6	Seyyathāpi, bhikkhave, apaṇṇako maṇi uddhaṁ khitto yena yeneva patiṭṭhāti suppatiṭṭhitaṁyeva patiṭṭhāti;
+an3.118:8.7	evamevaṁ kho, bhikkhave, sīlasampadāhetu vā sattā kāyassa bhedā paraṁ maraṇā sugatiṁ saggaṁ lokaṁ upapajjanti, cittasampadāhetu vā sattā …pe… diṭṭhisampadāhetu vā sattā kāyassa bhedā paraṁ maraṇā sugatiṁ saggaṁ lokaṁ upapajjanti.
+an3.118:8.8	Imā kho, bhikkhave, tisso sampadā”ti.
+an3.118:8.9	Chaṭṭhaṁ.
+an3.119:0.1	Aṅguttara Nikāya 3.119
+an3.119:0.2	12. Āpāyikavagga
+an3.119:0.3	Kammantasutta
+an3.119:1.1	“Tisso imā, bhikkhave, vipattiyo.
+an3.119:1.2	Katamā tisso?
+an3.119:1.3	Kammantavipatti, ājīvavipatti, diṭṭhivipatti.
+an3.119:1.4	Katamā ca, bhikkhave, kammantavipatti?
+an3.119:1.5	Idha, bhikkhave, ekacco pāṇātipātī hoti …pe… samphappalāpī hoti.
+an3.119:1.6	Ayaṁ vuccati, bhikkhave, kammantavipatti.
+an3.119:2.1	Katamā ca, bhikkhave, ājīvavipatti?
+an3.119:2.2	Idha, bhikkhave, ekacco micchāājīvo hoti, micchāājīvena jīvikaṁ kappeti.
+an3.119:2.3	Ayaṁ vuccati, bhikkhave, ājīvavipatti.
+an3.119:3.1	Katamā ca, bhikkhave, diṭṭhivipatti?
+an3.119:3.2	Idha, bhikkhave, ekacco micchādiṭṭhiko hoti viparītadassano:
+an3.119:3.3	‘natthi dinnaṁ, natthi yiṭṭhaṁ …pe… ye imañca lokaṁ parañca lokaṁ sayaṁ abhiññā sacchikatvā pavedentī’ti.
+an3.119:3.4	Ayaṁ vuccati, bhikkhave, diṭṭhivipatti.
+an3.119:3.5	Imā kho, bhikkhave, tisso vipattiyoti.
+an3.119:4.1	Tisso imā, bhikkhave, sampadā.
+an3.119:4.2	Katamā tisso?
+an3.119:4.3	Kammantasampadā, ājīvasampadā, diṭṭhisampadā.
+an3.119:4.4	Katamā ca, bhikkhave, kammantasampadā?
+an3.119:4.5	Idha, bhikkhave, ekacco pāṇātipātā paṭivirato hoti …pe… samphappalāpā paṭivirato hoti.
+an3.119:4.6	Ayaṁ vuccati, bhikkhave, kammantasampadā.
+an3.119:5.1	Katamā ca, bhikkhave, ājīvasampadā?
+an3.119:5.2	Idha, bhikkhave, ekacco sammāājīvo hoti, sammāājīvena jīvikaṁ kappeti.
+an3.119:5.3	Ayaṁ vuccati, bhikkhave, ājīvasampadā.
+an3.119:6.1	Katamā ca, bhikkhave, diṭṭhisampadā?
+an3.119:6.2	Idha, bhikkhave, ekacco sammādiṭṭhiko hoti aviparītadassano:
+an3.119:6.3	‘atthi dinnaṁ, atthi yiṭṭhaṁ …pe… ye imañca lokaṁ parañca lokaṁ sayaṁ abhiññā sacchikatvā pavedentī’ti.
+an3.119:6.4	Ayaṁ vuccati, bhikkhave, diṭṭhisampadā.
+an3.119:6.5	Imā kho, bhikkhave, tisso sampadā”ti.
+an3.119:6.6	Sattamaṁ.
+an3.120:0.1	Aṅguttara Nikāya 3.120
+an3.120:0.2	12. Āpāyikavagga
+an3.120:0.3	Paṭhamasoceyyasutta
+an3.120:1.1	“Tīṇimāni, bhikkhave, soceyyāni.
+an3.120:1.2	Katamāni tīṇi?
+an3.120:1.3	Kāyasoceyyaṁ, vacīsoceyyaṁ, manosoceyyaṁ.
+an3.120:1.4	Katamañca, bhikkhave, kāyasoceyyaṁ?
+an3.120:1.5	Idha, bhikkhave, ekacco pāṇātipātā paṭivirato hoti, adinnādānā paṭivirato hoti, kāmesumicchācārā paṭivirato hoti.
+an3.120:1.6	Idaṁ vuccati, bhikkhave, kāyasoceyyaṁ.
+an3.120:2.1	Katamañca, bhikkhave, vacīsoceyyaṁ?
+an3.120:2.2	Idha, bhikkhave, ekacco musāvādā paṭivirato hoti, pisuṇāya vācāya paṭivirato hoti, pharusāya vācāya paṭivirato hoti, samphappalāpā paṭivirato hoti.
+an3.120:2.3	Idaṁ vuccati, bhikkhave, vacīsoceyyaṁ.
+an3.120:3.1	Katamañca, bhikkhave, manosoceyyaṁ?
+an3.120:3.2	Idha, bhikkhave, ekacco anabhijjhālu hoti abyāpannacitto sammādiṭṭhiko.
+an3.120:3.3	Idaṁ vuccati, bhikkhave, manosoceyyaṁ.
+an3.120:3.4	Imāni kho, bhikkhave, tīṇi soceyyānī”ti.
+an3.120:3.5	Aṭṭhamaṁ.
+an3.121:0.1	Aṅguttara Nikāya 3.121
+an3.121:0.2	12. Āpāyikavagga
+an3.121:0.3	Dutiyasoceyyasutta
+an3.121:1.1	“Tīṇimāni, bhikkhave, soceyyāni.
+an3.121:1.2	Katamāni tīṇi?
+an3.121:1.3	Kāyasoceyyaṁ, vacīsoceyyaṁ, manosoceyyaṁ.
+an3.121:1.4	Katamañca, bhikkhave, kāyasoceyyaṁ?
+an3.121:1.5	Idha, bhikkhave, bhikkhu pāṇātipātā paṭivirato hoti, adinnādānā paṭivirato hoti, abrahmacariyā paṭivirato hoti.
+an3.121:1.6	Idaṁ vuccati, bhikkhave, kāyasoceyyaṁ.
+an3.121:2.1	Katamañca, bhikkhave, vacīsoceyyaṁ?
+an3.121:2.2	Idha, bhikkhave, bhikkhu musāvādā paṭivirato hoti, pisuṇāya vācāya paṭivirato hoti, pharusāya vācāya paṭivirato hoti, samphappalāpā paṭivirato hoti.
+an3.121:2.3	Idaṁ vuccati, bhikkhave, vacīsoceyyaṁ.
+an3.121:3.1	Katamañca, bhikkhave, manosoceyyaṁ?
+an3.121:3.2	Idha, bhikkhave, bhikkhu santaṁ vā ajjhattaṁ kāmacchandaṁ: ‘atthi me ajjhattaṁ kāmacchando’ti pajānāti; asantaṁ vā ajjhattaṁ kāmacchandaṁ: ‘natthi me ajjhattaṁ kāmacchando’ti pajānāti; yathā ca anuppannassa kāmacchandassa uppādo hoti, tañca pajānāti; yathā ca uppannassa kāmacchandassa pahānaṁ hoti, tañca pajānāti; yathā ca pahīnassa kāmacchandassa āyatiṁ anuppādo hoti, tañca pajānāti;
+an3.121:3.3	santaṁ vā ajjhattaṁ byāpādaṁ: ‘atthi me ajjhattaṁ byāpādo’ti pajānāti; asantaṁ vā ajjhattaṁ byāpādaṁ: ‘natthi me ajjhattaṁ byāpādo’ti pajānāti; yathā ca anuppannassa byāpādassa uppādo hoti, tañca pajānāti; yathā ca uppannassa byāpādassa pahānaṁ hoti, tañca pajānāti; yathā ca pahīnassa byāpādassa āyatiṁ anuppādo hoti, tañca pajānāti;
+an3.121:3.4	santaṁ vā ajjhattaṁ thinamiddhaṁ: ‘atthi me ajjhattaṁ thinamiddhan’ti pajānāti; asantaṁ vā ajjhattaṁ thinamiddhaṁ: ‘natthi me ajjhattaṁ thinamiddhan’ti pajānāti; yathā ca anuppannassa thinamiddhassa uppādo hoti, tañca pajānāti; yathā ca uppannassa thinamiddhassa pahānaṁ hoti, tañca pajānāti; yathā ca pahīnassa thinamiddhassa āyatiṁ anuppādo hoti, tañca pajānāti;
+an3.121:3.5	santaṁ vā ajjhattaṁ uddhaccakukkuccaṁ: ‘atthi me ajjhattaṁ uddhaccakukkuccan’ti pajānāti; asantaṁ vā ajjhattaṁ uddhaccakukkuccaṁ: ‘natthi me ajjhattaṁ uddhaccakukkuccan’ti pajānāti; yathā ca anuppannassa uddhaccakukkuccassa uppādo hoti, tañca pajānāti; yathā ca uppannassa uddhaccakukkuccassa pahānaṁ hoti, tañca pajānāti; yathā ca pahīnassa uddhaccakukkuccassa āyatiṁ anuppādo hoti, tañca pajānāti;
+an3.121:3.6	santaṁ vā ajjhattaṁ vicikicchaṁ: ‘atthi me ajjhattaṁ vicikicchā’ti pajānāti; asantaṁ vā ajjhattaṁ vicikicchaṁ: ‘natthi me ajjhattaṁ vicikicchā’ti pajānāti; yathā ca anuppannāya vicikicchāya uppādo hoti, tañca pajānāti; yathā ca uppannāya vicikicchāya pahānaṁ hoti, tañca pajānāti; yathā ca pahīnāya vicikicchāya āyatiṁ anuppādo hoti, tañca pajānāti.
+an3.121:3.7	Idaṁ vuccati, bhikkhave, manosoceyyaṁ.
+an3.121:3.8	Imāni kho, bhikkhave, tīṇi soceyyānīti.
+an3.121:4.1	Kāyasuciṁ vacīsuciṁ,
+an3.121:4.2	cetosuciṁ anāsavaṁ;
+an3.121:4.3	Suciṁ soceyyasampannaṁ,
+an3.121:4.4	āhu ninhātapāpakan”ti.
+an3.121:4.5	Navamaṁ.
+an3.122:0.1	Aṅguttara Nikāya 3.122
+an3.122:0.2	12. Āpāyikavagga
+an3.122:0.3	Moneyyasutta
+an3.122:1.1	“Tīṇimāni, bhikkhave, moneyyāni.
+an3.122:1.2	Katamāni tīṇi?
+an3.122:1.3	Kāyamoneyyaṁ, vacīmoneyyaṁ, manomoneyyaṁ.
+an3.122:1.4	Katamañca, bhikkhave, kāyamoneyyaṁ?
+an3.122:1.5	Idha, bhikkhave, bhikkhu pāṇātipātā paṭivirato hoti, adinnādānā paṭivirato hoti, abrahmacariyā paṭivirato hoti.
+an3.122:1.6	Idaṁ vuccati, bhikkhave, kāyamoneyyaṁ.
+an3.122:2.1	Katamañca, bhikkhave, vacīmoneyyaṁ?
+an3.122:2.2	Idha, bhikkhave, bhikkhu musāvādā paṭivirato hoti, pisuṇāya vācāya paṭivirato hoti, pharusāya vācāya paṭivirato hoti, samphappalāpā paṭivirato hoti.
+an3.122:2.3	Idaṁ vuccati, bhikkhave, vacīmoneyyaṁ.
+an3.122:3.1	Katamañca, bhikkhave, manomoneyyaṁ?
+an3.122:3.2	Idha, bhikkhave, bhikkhu āsavānaṁ khayā anāsavaṁ cetovimuttiṁ paññāvimuttiṁ diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharati.
+an3.122:3.3	Idaṁ vuccati, bhikkhave, manomoneyyaṁ.
+an3.122:3.4	Imāni kho, bhikkhave, tīṇi moneyyānīti.
+an3.122:4.1	Kāyamuniṁ vacīmuniṁ,
+an3.122:4.2	cetomuniṁ anāsavaṁ;
+an3.122:4.3	Muniṁ moneyyasampannaṁ,
+an3.122:4.4	āhu sabbappahāyinan”ti.
+an3.122:4.5	Dasamaṁ.
+an3.122:4.6	Āpāyikavaggo dutiyo.
+an3.122:5.0	Tassuddānaṁ
+an3.122:5.1	Āpāyiko dullabho appameyyaṁ,
+an3.122:5.2	Āneñjavipattisampadā;
+an3.122:5.3	Apaṇṇako ca kammanto,
+an3.122:5.4	Dve soceyyāni moneyyanti.
+an3.123:0.1	Aṅguttara Nikāya 3.123
+an3.123:0.2	13. Kusināravagga
+an3.123:0.3	Kusinārasutta
+an3.123:1.1	Ekaṁ samayaṁ bhagavā kusinārāyaṁ viharati baliharaṇe vanasaṇḍe.
+an3.123:1.2	Tatra kho bhagavā bhikkhū āmantesi:
+an3.123:1.3	“bhikkhavo”ti.
+an3.123:1.4	“Bhadante”ti te bhikkhū bhagavato paccassosuṁ.
+an3.123:1.5	Bhagavā etadavoca:
+an3.123:2.1	“Idha, bhikkhave, bhikkhu aññataraṁ gāmaṁ vā nigamaṁ vā upanissāya viharati.
+an3.123:2.2	Tamenaṁ gahapati vā gahapatiputto vā upasaṅkamitvā svātanāya bhattena nimanteti.
+an3.123:2.3	Ākaṅkhamāno, bhikkhave, bhikkhu adhivāseti.
+an3.123:2.4	So tassā rattiyā accayena pubbaṇhasamayaṁ nivāsetvā pattacīvaramādāya yena tassa gahapatissa vā gahapatiputtassa vā nivesanaṁ tenupasaṅkamati; upasaṅkamitvā paññatte āsane nisīdati.
+an3.123:2.5	Tamenaṁ so gahapati vā gahapatiputto vā paṇītena khādanīyena bhojanīyena sahatthā santappeti sampavāreti.
+an3.123:3.1	Tassa evaṁ hoti:
+an3.123:3.2	‘sādhu vata myāyaṁ gahapati vā gahapatiputto vā paṇītena khādanīyena bhojanīyena sahatthā santappeti sampavāretī’ti.
+an3.123:3.3	Evampissa hoti:
+an3.123:3.4	‘aho vata māyaṁ gahapati vā gahapatiputto vā āyatimpi evarūpena paṇītena khādanīyena bhojanīyena sahatthā santappeyya sampavāreyyā’ti.
+an3.123:3.5	So taṁ piṇḍapātaṁ gathito mucchito ajjhosanno anādīnavadassāvī anissaraṇapañño paribhuñjati.
+an3.123:3.6	So tattha kāmavitakkampi vitakketi, byāpādavitakkampi vitakketi, vihiṁsāvitakkampi vitakketi.
+an3.123:3.7	Evarūpassāhaṁ, bhikkhave, bhikkhuno dinnaṁ na mahapphalanti vadāmi.
+an3.123:3.8	Taṁ kissa hetu?
+an3.123:3.9	Pamatto hi, bhikkhave, bhikkhu viharati.
+an3.123:4.1	Idha pana, bhikkhave, bhikkhu aññataraṁ gāmaṁ vā nigamaṁ vā upanissāya viharati.
+an3.123:4.2	Tamenaṁ gahapati vā gahapatiputto vā upasaṅkamitvā svātanāya bhattena nimanteti.
+an3.123:4.3	Ākaṅkhamāno, bhikkhave, bhikkhu adhivāseti.
+an3.123:4.4	So tassā rattiyā accayena pubbaṇhasamayaṁ nivāsetvā pattacīvaramādāya yena tassa gahapatissa vā gahapatiputtassa vā nivesanaṁ tenupasaṅkamati; upasaṅkamitvā paññatte āsane nisīdati.
+an3.123:4.5	Tamenaṁ so gahapati vā gahapatiputto vā paṇītena khādanīyena bhojanīyena sahatthā santappeti sampavāreti.
+an3.123:5.1	Tassa na evaṁ hoti:
+an3.123:5.2	‘sādhu vata myāyaṁ gahapati vā gahapatiputto vā paṇītena khādanīyena bhojanīyena sahatthā santappeti sampavāretī’ti.
+an3.123:5.3	Evampissa na hoti:
+an3.123:5.4	‘aho vata māyaṁ gahapati vā gahapatiputto vā āyatimpi evarūpena paṇītena khādanīyena bhojanīyena sahatthā santappeyya sampavāreyyā’ti.
+an3.123:5.5	So taṁ piṇḍapātaṁ agathito amucchito anajjhosanno ādīnavadassāvī nissaraṇapañño paribhuñjati.
+an3.123:5.6	So tattha nekkhammavitakkampi vitakketi, abyāpādavitakkampi vitakketi, avihiṁsāvitakkampi vitakketi.
+an3.123:5.7	Evarūpassāhaṁ, bhikkhave, bhikkhuno dinnaṁ mahapphalanti vadāmi.
+an3.123:5.8	Taṁ kissa hetu?
+an3.123:5.9	Appamatto hi, bhikkhave, bhikkhu viharatī”ti.
+an3.123:5.10	Paṭhamaṁ.
+an3.124:0.1	Aṅguttara Nikāya 3.124
+an3.124:0.2	13. Kusināravagga
+an3.124:0.3	Bhaṇḍanasutta
+an3.124:1.1	“Yassaṁ, bhikkhave, disāyaṁ bhikkhū bhaṇḍanajātā kalahajātā vivādāpannā aññamaññaṁ mukhasattīhi vitudantā viharanti, manasi kātumpi me esā, bhikkhave, disā na phāsu hoti, pageva gantuṁ.
+an3.124:1.2	Niṭṭhamettha gacchāmi:
+an3.124:1.3	‘addhā te āyasmanto tayo dhamme pajahiṁsu, tayo dhamme bahulamakaṁsu.
+an3.124:1.4	Katame tayo dhamme pajahiṁsu?
+an3.124:1.5	Nekkhammavitakkaṁ, abyāpādavitakkaṁ, avihiṁsāvitakkaṁ—
+an3.124:1.6	ime tayo dhamme pajahiṁsu.
+an3.124:1.7	Katame tayo dhamme bahulamakaṁsu?
+an3.124:1.8	Kāmavitakkaṁ, byāpādavitakkaṁ, vihiṁsāvitakkaṁ—
+an3.124:1.9	ime tayo dhamme bahulamakaṁsu’.
+an3.124:1.10	Yassaṁ, bhikkhave, disāyaṁ bhikkhū bhaṇḍanajātā kalahajātā vivādāpannā aññamaññaṁ mukhasattīhi vitudantā viharanti, manasi kātumpi me esā, bhikkhave, disā na phāsu hoti, pageva gantuṁ.
+an3.124:1.11	Niṭṭhamettha gacchāmi:
+an3.124:1.12	‘addhā te āyasmanto ime tayo dhamme pajahiṁsu, ime tayo dhamme bahulamakaṁsu’.
+an3.124:2.1	Yassaṁ pana, bhikkhave, disāyaṁ bhikkhū samaggā sammodamānā avivadamānā khīrodakībhūtā aññamaññaṁ piyacakkhūhi sampassantā viharanti, gantumpi me esā, bhikkhave, disā phāsu hoti, pageva manasi kātuṁ.
+an3.124:2.2	Niṭṭhamettha gacchāmi:
+an3.124:2.3	‘addhā te āyasmanto tayo dhamme pajahiṁsu, tayo dhamme bahulamakaṁsu.
+an3.124:2.4	Katame tayo dhamme pajahiṁsu?
+an3.124:2.5	Kāmavitakkaṁ, byāpādavitakkaṁ, vihiṁsāvitakkaṁ—
+an3.124:2.6	ime tayo dhamme pajahiṁsu.
+an3.124:2.7	Katame tayo dhamme bahulamakaṁsu?
+an3.124:2.8	Nekkhammavitakkaṁ, abyāpādavitakkaṁ, avihiṁsāvitakkaṁ—
+an3.124:2.9	ime tayo dhamme bahulamakaṁsu’.
+an3.124:2.10	Yassaṁ, bhikkhave, disāyaṁ bhikkhū samaggā sammodamānā avivadamānā khīrodakībhūtā aññamaññaṁ piyacakkhūhi sampassantā viharanti, gantumpi me esā, bhikkhave, disā phāsu hoti, pageva manasi kātuṁ.
+an3.124:2.11	Niṭṭhamettha gacchāmi:
+an3.124:2.12	‘addhā te āyasmanto ime tayo dhamme pajahiṁsu, ime tayo dhamme bahulamakaṁsū’”ti.
+an3.124:2.13	Dutiyaṁ.
+an3.125:0.1	Aṅguttara Nikāya 3.125
+an3.125:0.2	13. Kusināravagga
+an3.125:0.3	Gotamakacetiyasutta
+an3.125:1.1	Ekaṁ samayaṁ bhagavā vesāliyaṁ viharati gotamake cetiye.
+an3.125:1.2	Tatra kho bhagavā bhikkhū āmantesi:
+an3.125:1.3	“bhikkhavo”ti.
+an3.125:1.4	“Bhadante”ti te bhikkhū bhagavato paccassosuṁ.
+an3.125:1.5	Bhagavā etadavoca:
+an3.125:2.1	“Abhiññāyāhaṁ, bhikkhave, dhammaṁ desemi, no anabhiññāya.
+an3.125:2.2	Sanidānāhaṁ, bhikkhave, dhammaṁ desemi, no anidānaṁ.
+an3.125:2.3	Sappāṭihāriyāhaṁ, bhikkhave, dhammaṁ desemi, no appāṭihāriyaṁ.
+an3.125:2.4	Tassa mayhaṁ, bhikkhave, abhiññāya dhammaṁ desayato no anabhiññāya, sanidānaṁ dhammaṁ desayato no anidānaṁ, sappāṭihāriyaṁ dhammaṁ desayato no appāṭihāriyaṁ, karaṇīyo ovādo, karaṇīyā anusāsanī.
+an3.125:2.5	Alañca pana vo, bhikkhave, tuṭṭhiyā, alaṁ attamanatāya, alaṁ somanassāya:
+an3.125:2.6	‘sammāsambuddho bhagavā, svākkhāto dhammo, suppaṭipanno saṅgho’”ti.
+an3.125:3.1	Idamavoca bhagavā.
+an3.125:3.2	Attamanā te bhikkhū bhagavato bhāsitaṁ abhinandunti.
+an3.125:3.3	Imasmiñca pana veyyākaraṇasmiṁ bhaññamāne sahassī lokadhātu akampitthāti.
+an3.125:3.4	Tatiyaṁ.
+an3.126:0.1	Aṅguttara Nikāya 3.126
+an3.126:0.2	13. Kusināravagga
+an3.126:0.3	Bharaṇḍukālāmasutta
+an3.126:1.1	Ekaṁ samayaṁ bhagavā kosalesu cārikaṁ caramāno yena kapilavatthu tadavasari.
+an3.126:1.2	Assosi kho mahānāmo sakko: “bhagavā kira kapilavatthuṁ anuppatto”ti.
+an3.126:1.3	Atha kho mahānāmo sakko yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ aṭṭhāsi. Ekamantaṁ ṭhitaṁ kho mahānāmaṁ sakkaṁ bhagavā etadavoca:
+an3.126:2.1	“Gaccha, mahānāma, kapilavatthusmiṁ, tathārūpaṁ āvasathaṁ jāna yatthajja mayaṁ ekarattiṁ vihareyyāmā”ti.
+an3.126:2.2	“Evaṁ, bhante”ti kho mahānāmo sakko bhagavato paṭissutvā kapilavatthuṁ pavisitvā kevalakappaṁ kapilavatthuṁ anvāhiṇḍanto nāddasa kapilavatthusmiṁ tathārūpaṁ āvasathaṁ yatthajja bhagavā ekarattiṁ vihareyya.
+an3.126:3.1	Atha kho mahānāmo sakko yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ etadavoca:
+an3.126:3.2	“natthi, bhante, kapilavatthusmiṁ tathārūpo āvasatho yatthajja bhagavā ekarattiṁ vihareyya.
+an3.126:3.3	Ayaṁ, bhante, bharaṇḍu kālāmo bhagavato purāṇasabrahmacārī.
+an3.126:3.4	Tassajja bhagavā assame ekarattiṁ viharatū”ti.
+an3.126:3.5	“Gaccha, mahānāma, santharaṁ paññāpehī”ti.
+an3.126:3.6	“Evaṁ, bhante”ti kho mahānāmo sakko bhagavato paṭissutvā yena bharaṇḍussa kālāmassa assamo tenupasaṅkami; upasaṅkamitvā santharaṁ paññāpetvā udakaṁ ṭhapetvā pādānaṁ dhovanāya yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ etadavoca:
+an3.126:3.7	“santhato, bhante, santhāro, udakaṁ ṭhapitaṁ pādānaṁ dhovanāya.
+an3.126:3.8	Yassadāni, bhante, bhagavā kālaṁ maññatī”ti.
+an3.126:4.1	Atha kho bhagavā yena bharaṇḍussa kālāmassa assamo tenupasaṅkami; upasaṅkamitvā paññatte āsane nisīdi.
+an3.126:4.2	Nisajja kho bhagavā pāde pakkhālesi.
+an3.126:4.3	Atha kho mahānāmassa sakkassa etadahosi:
+an3.126:4.4	“akālo kho ajja bhagavantaṁ payirupāsituṁ.
+an3.126:4.5	Kilanto bhagavā.
+an3.126:4.6	Sve dānāhaṁ bhagavantaṁ payirupāsissāmī”ti bhagavantaṁ abhivādetvā padakkhiṇaṁ katvā pakkāmi.
+an3.126:5.1	Atha kho mahānāmo sakko tassā rattiyā accayena yena bhagavā tenupasaṅkami; upasaṅkamitvā ekamantaṁ nisīdi. Ekamantaṁ nisinnaṁ kho mahānāmaṁ sakkaṁ bhagavā etadavoca:
+an3.126:5.2	“tayo khome, mahānāma, satthāro santo saṁvijjamānā lokasmiṁ.
+an3.126:5.3	Katame tayo?
+an3.126:5.4	Idha, mahānāma, ekacco satthā kāmānaṁ pariññaṁ paññāpeti;
+an3.126:5.5	na rūpānaṁ pariññaṁ paññāpeti, na vedanānaṁ pariññaṁ paññāpeti.
+an3.126:5.6	Idha pana, mahānāma, ekacco satthā kāmānaṁ pariññaṁ paññāpeti, rūpānaṁ pariññaṁ paññāpeti;
+an3.126:5.7	na vedanānaṁ pariññaṁ paññāpeti.
+an3.126:5.8	Idha pana, mahānāma, ekacco satthā kāmānaṁ pariññaṁ paññāpeti, rūpānaṁ pariññaṁ paññāpeti, vedanānaṁ pariññaṁ paññāpeti.
+an3.126:5.9	Ime kho, mahānāma, tayo satthāro santo saṁvijjamānā lokasmiṁ.
+an3.126:5.10	Imesaṁ, mahānāma, tiṇṇaṁ satthārānaṁ ekā niṭṭhā udāhu puthu niṭṭhā”ti?
+an3.126:6.1	Evaṁ vutte, bharaṇḍu kālāmo mahānāmaṁ sakkaṁ etadavoca:
+an3.126:6.2	“ekāti, mahānāma, vadehī”ti.
+an3.126:6.3	Evaṁ vutte, bhagavā mahānāmaṁ sakkaṁ etadavoca:
+an3.126:6.4	“nānāti, mahānāma, vadehī”ti.
+an3.126:6.5	Dutiyampi kho bharaṇḍu kālāmo mahānāmaṁ sakkaṁ etadavoca:
+an3.126:6.6	“ekāti, mahānāma, vadehī”ti.
+an3.126:6.7	Dutiyampi kho bhagavā mahānāmaṁ sakkaṁ etadavoca:
+an3.126:6.8	“nānāti, mahānāma, vadehī”ti.
+an3.126:6.9	Tatiyampi kho bharaṇḍu kālāmo mahānāmaṁ sakkaṁ etadavoca:
+an3.126:6.10	“ekāti, mahānāma, vadehī”ti.
+an3.126:6.11	Tatiyampi kho bhagavā mahānāmaṁ sakkaṁ etadavoca:
+an3.126:6.12	“nānāti, mahānāma, vadehī”ti.
+an3.126:7.1	Atha kho bharaṇḍu kālāmassa etadahosi:
+an3.126:7.2	“mahesakkhassa vatamhi mahānāmassa sakkassa sammukhā samaṇena gotamena yāvatatiyaṁ apasādito.
+an3.126:7.3	Yannūnāhaṁ kapilavatthumhā pakkameyyan”ti.
+an3.126:7.4	Atha kho bharaṇḍu kālāmo kapilavatthumhā pakkāmi.
+an3.126:7.5	Yaṁ kapilavatthumhā pakkāmi tathā pakkantova ahosi na puna paccāgacchīti.
+an3.126:7.6	Catutthaṁ.
+an3.127:0.1	Aṅguttara Nikāya 3.127
+an3.127:0.2	13. Kusināravagga
+an3.127:0.3	Hatthakasutta
+an3.127:1.1	Ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme.
+an3.127:1.2	Atha kho hatthako devaputto abhikkantāya rattiyā abhikkantavaṇṇo kevalakappaṁ jetavanaṁ obhāsetvā yena bhagavā tenupasaṅkami; upasaṅkamitvā:
+an3.127:1.3	“bhagavato purato ṭhassāmī”ti osīdatimeva saṁsīdatimeva, na sakkoti saṇṭhātuṁ.
+an3.127:1.4	Seyyathāpi nāma sappi vā telaṁ vā vālukāya āsittaṁ osīdatimeva saṁsīdatimeva, na saṇṭhāti;
+an3.127:1.5	evamevaṁ hatthako devaputto:
+an3.127:1.6	“bhagavato purato ṭhassāmī”ti osīdatimeva saṁsīdatimeva, na sakkoti saṇṭhātuṁ.
+an3.127:2.1	Atha kho bhagavā hatthakaṁ devaputtaṁ etadavoca:
+an3.127:2.2	“oḷārikaṁ, hatthaka, attabhāvaṁ abhinimmināhī”ti.
+an3.127:2.3	“Evaṁ, bhante”ti, kho hatthako devaputto bhagavato paṭissutvā oḷārikaṁ attabhāvaṁ abhinimminitvā bhagavantaṁ abhivādetvā ekamantaṁ aṭṭhāsi.
+an3.127:2.4	Ekamantaṁ ṭhitaṁ kho hatthakaṁ devaputtaṁ bhagavā etadavoca:
+an3.127:3.1	“Ye te, hatthaka, dhammā pubbe manussabhūtassa pavattino ahesuṁ, api nu te te dhammā etarahi pavattino”ti?
+an3.127:3.2	“Ye ca me, bhante, dhammā pubbe manussabhūtassa pavattino ahesuṁ, te ca me dhammā etarahi pavattino;
+an3.127:3.3	ye ca me, bhante, dhammā pubbe manussabhūtassa nappavattino ahesuṁ, te ca me dhammā etarahi pavattino.
+an3.127:3.4	Seyyathāpi, bhante, bhagavā etarahi ākiṇṇo viharati bhikkhūhi bhikkhunīhi upāsakehi upāsikāhi rājūhi rājamahāmattehi titthiyehi titthiyasāvakehi;
+an3.127:3.5	evamevaṁ kho ahaṁ, bhante, ākiṇṇo viharāmi devaputtehi.
+an3.127:3.6	Dūratopi, bhante, devaputtā āgacchanti hatthakassa devaputtassa santike ‘dhammaṁ sossāmā’ti.
+an3.127:3.7	Tiṇṇāhaṁ, bhante, dhammānaṁ atitto appaṭivāno kālaṅkato.
+an3.127:3.8	Katamesaṁ tiṇṇaṁ?
+an3.127:3.9	Bhagavato ahaṁ, bhante, dassanassa atitto appaṭivāno kālaṅkato;
+an3.127:3.10	saddhammasavanassāhaṁ, bhante, atitto appaṭivāno kālaṅkato;
+an3.127:3.11	saṅghassāhaṁ, bhante, upaṭṭhānassa atitto appaṭivāno kālaṅkato.
+an3.127:3.12	Imesaṁ kho ahaṁ, bhante, tiṇṇaṁ dhammānaṁ atitto appaṭivāno kālaṅkatoti.
+an3.127:4.1	Nāhaṁ bhagavato dassanassa,
+an3.127:4.2	Tittimajjhagā kudācanaṁ;
+an3.127:4.3	Saṅghassa upaṭṭhānassa,
+an3.127:4.4	Saddhammasavanassa ca.
+an3.127:5.1	Adhisīlaṁ sikkhamāno,
+an3.127:5.2	saddhammasavane rato;
+an3.127:5.3	Tiṇṇaṁ dhammānaṁ atitto,
+an3.127:5.4	hatthako avihaṁ gato”ti.
+an3.127:5.5	Pañcamaṁ.
+an3.128:0.1	Aṅguttara Nikāya 3.128
+an3.128:0.2	13. Kusināravagga
+an3.128:0.3	Kaṭuviyasutta
+an3.128:1.1	Ekaṁ samayaṁ bhagavā bārāṇasiyaṁ viharati isipatane migadāye.
+an3.128:1.2	Atha kho bhagavā pubbaṇhasamayaṁ nivāsetvā pattacīvaramādāya bārāṇasiṁ piṇḍāya pāvisi.
+an3.128:1.3	Addasā kho bhagavā goyogapilakkhasmiṁ piṇḍāya caramāno aññataraṁ bhikkhuṁ rittassādaṁ bāhirassādaṁ muṭṭhassatiṁ asampajānaṁ asamāhitaṁ vibbhantacittaṁ pākatindriyaṁ.
+an3.128:1.4	Disvā taṁ bhikkhuṁ etadavoca:
+an3.128:2.1	“Mā kho tvaṁ, bhikkhu, attānaṁ kaṭuviyamakāsi.
+an3.128:2.2	Taṁ vata, bhikkhu, kaṭuviyakataṁ attānaṁ āmagandhena avassutaṁ makkhikā nānupatissanti nānvāssavissantīti, netaṁ ṭhānaṁ vijjatī”ti.
+an3.128:2.3	Atha kho so bhikkhu bhagavatā iminā ovādena ovadito saṁvegamāpādi.
+an3.128:2.4	Atha kho bhagavā bārāṇasiyaṁ piṇḍāya caritvā pacchābhattaṁ piṇḍapātapaṭikkanto bhikkhū āmantesi:
+an3.128:3.1	“Idhāhaṁ, bhikkhave, pubbaṇhasamayaṁ nivāsetvā pattacīvaramādāya bārāṇasiṁ piṇḍāya pāvisiṁ.
+an3.128:3.2	Addasaṁ kho ahaṁ, bhikkhave, goyogapilakkhasmiṁ piṇḍāya caramāno aññataraṁ bhikkhuṁ rittassādaṁ bāhirassādaṁ muṭṭhassatiṁ asampajānaṁ asamāhitaṁ vibbhantacittaṁ pākatindriyaṁ.
+an3.128:3.3	Disvā taṁ bhikkhuṁ etadavocaṁ:
+an3.128:4.1	‘Mā kho tvaṁ, bhikkhu, attānaṁ kaṭuviyamakāsi.
+an3.128:4.2	Taṁ vata bhikkhu kaṭuviyakataṁ attānaṁ āmagandhena avassutaṁ makkhikā nānupatissanti nānvāssavissantīti, netaṁ ṭhānaṁ vijjatī’ti.
+an3.128:4.3	Atha kho, bhikkhave, so bhikkhu mayā iminā ovādena ovadito saṁvegamāpādī”ti.
+an3.128:4.4	Evaṁ vutte, aññataro bhikkhu bhagavantaṁ etadavoca:
+an3.128:4.5	“kiṁ nu kho, bhante, kaṭuviyaṁ?
+an3.128:4.6	Ko āmagandho?
+an3.128:4.7	Kā makkhikā”ti?
+an3.128:5.1	“Abhijjhā kho, bhikkhu, kaṭuviyaṁ;
+an3.128:5.2	byāpādo āmagandho;
+an3.128:5.3	pāpakā akusalā vitakkā makkhikā.
+an3.128:5.4	Taṁ vata, bhikkhu, kaṭuviyakataṁ attānaṁ āmagandhena avassutaṁ makkhikā nānupatissanti nānvāssavissantīti, netaṁ ṭhānaṁ vijjatīti.
+an3.128:6.1	Aguttaṁ cakkhusotasmiṁ,
+an3.128:6.2	indriyesu asaṁvutaṁ;
+an3.128:6.3	Makkhikānupatissanti,
+an3.128:6.4	saṅkappā rāganissitā.
+an3.128:7.1	Kaṭuviyakato bhikkhu,
+an3.128:7.2	āmagandhe avassuto;
+an3.128:7.3	Ārakā hoti nibbānā,
+an3.128:7.4	vighātasseva bhāgavā.
+an3.128:8.1	Gāme vā yadi vāraññe,
+an3.128:8.2	aladdhā samathamattano;
+an3.128:8.3	Pareti bālo dummedho,
+an3.128:8.4	makkhikāhi purakkhato.
+an3.128:9.1	Ye ca sīlena sampannā,
+an3.128:9.2	paññāyūpasameratā;
+an3.128:9.3	Upasantā sukhaṁ senti,
+an3.128:9.4	nāsayitvāna makkhikā”ti.
+an3.128:9.5	Chaṭṭhaṁ.
+an3.129:0.1	Aṅguttara Nikāya 3.129
+an3.129:0.2	13. Kusināravagga
+an3.129:0.3	Paṭhamaanuruddhasutta
+an3.129:1.1	Atha kho āyasmā anuruddho yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho āyasmā anuruddho bhagavantaṁ etadavoca:
+an3.129:1.2	“idhāhaṁ, bhante, dibbena cakkhunā visuddhena atikkantamānusakena yebhuyyena passāmi mātugāmaṁ kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjamānaṁ.
+an3.129:1.3	Katihi nu kho, bhante, dhammehi samannāgato mātugāmo kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjatī”ti?
+an3.129:2.1	“Tīhi kho, anuruddha, dhammehi samannāgato mātugāmo kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjati.
+an3.129:2.2	Katamehi tīhi?
+an3.129:2.3	Idha, anuruddha, mātugāmo pubbaṇhasamayaṁ maccheramalapariyuṭṭhitena cetasā agāraṁ ajjhāvasati, majjhanhikasamayaṁ issāpariyuṭṭhitena cetasā agāraṁ ajjhāvasati, sāyanhasamayaṁ kāmarāgapariyuṭṭhitena cetasā agāraṁ ajjhāvasati.
+an3.129:2.4	Imehi kho, anuruddha, tīhi dhammehi samannāgato mātugāmo kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjatī”ti.
+an3.129:2.5	Sattamaṁ.
+an3.130:0.1	Aṅguttara Nikāya 3.130
+an3.130:0.2	13. Kusināravagga
+an3.130:0.3	Dutiyaanuruddhasutta
+an3.130:1.1	Atha kho āyasmā anuruddho yenāyasmā sāriputto tenupasaṅkami; upasaṅkamitvā āyasmatā sāriputtena saddhiṁ sammodi.
+an3.130:1.2	Sammodanīyaṁ kathaṁ sāraṇīyaṁ vītisāretvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho āyasmā anuruddho āyasmantaṁ sāriputtaṁ etadavoca:
+an3.130:1.3	“idhāhaṁ, āvuso sāriputta, dibbena cakkhunā visuddhena atikkantamānusakena sahassaṁ lokaṁ olokemi.
+an3.130:1.4	Āraddhaṁ kho pana me vīriyaṁ asallīnaṁ, upaṭṭhitā sati asammuṭṭhā, passaddho kāyo asāraddho, samāhitaṁ cittaṁ ekaggaṁ.
+an3.130:1.5	Atha ca pana me nānupādāya āsavehi cittaṁ vimuccatī”ti.
+an3.130:2.1	“Yaṁ kho te, āvuso anuruddha, evaṁ hoti:
+an3.130:2.2	‘ahaṁ dibbena cakkhunā visuddhena atikkantamānusakena sahassaṁ lokaṁ volokemī’ti, idaṁ te mānasmiṁ.
+an3.130:2.3	Yampi te, āvuso anuruddha, evaṁ hoti:
+an3.130:2.4	‘āraddhaṁ kho pana me vīriyaṁ asallīnaṁ, upaṭṭhitā sati asammuṭṭhā, passaddho kāyo asāraddho, samāhitaṁ cittaṁ ekaggan’ti, idaṁ te uddhaccasmiṁ.
+an3.130:2.5	Yampi te, āvuso anuruddha, evaṁ hoti:
+an3.130:2.6	‘atha ca pana me nānupādāya āsavehi cittaṁ vimuccatī’ti, idaṁ te kukkuccasmiṁ.
+an3.130:2.7	Sādhu vatāyasmā anuruddho ime tayo dhamme pahāya, ime tayo dhamme amanasikaritvā amatāya dhātuyā cittaṁ upasaṁharatū”ti.
+an3.130:3.1	Atha kho āyasmā anuruddho aparena samayena ime tayo dhamme pahāya, ime tayo dhamme amanasikaritvā amatāya dhātuyā cittaṁ upasaṁhari.
+an3.130:3.2	Atha kho āyasmā anuruddho eko vūpakaṭṭho appamatto ātāpī pahitatto viharanto nacirasseva—yassatthāya kulaputtā sammadeva agārasmā anagāriyaṁ pabbajanti, tadanuttaraṁ—brahmacariyapariyosānaṁ diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja vihāsi.
+an3.130:3.3	“Khīṇā jāti, vusitaṁ brahmacariyaṁ, kataṁ karaṇīyaṁ, nāparaṁ itthattāyā”ti abbhaññāsi.
+an3.130:3.4	Aññataro ca panāyasmā anuruddho arahataṁ ahosīti.
+an3.130:3.5	Aṭṭhamaṁ.
+an3.131:0.1	Aṅguttara Nikāya 3.131
+an3.131:0.2	13. Kusināravagga
+an3.131:0.3	Paṭicchannasutta
+an3.131:1.1	“Tīṇimāni, bhikkhave, paṭicchannāni āvahanti, no vivaṭāni.
+an3.131:1.2	Katamāni tīṇi?
+an3.131:1.3	Mātugāmo, bhikkhave, paṭicchanno āvahati, no vivaṭo;
+an3.131:1.4	brāhmaṇānaṁ, bhikkhave, mantā paṭicchannā āvahanti, no vivaṭā;
+an3.131:1.5	micchādiṭṭhi, bhikkhave, paṭicchannā āvahati, no vivaṭā.
+an3.131:1.6	Imāni kho, bhikkhave, tīṇi paṭicchannāni āvahanti, no vivaṭāni.
+an3.131:2.1	Tīṇimāni, bhikkhave, vivaṭāni virocanti, no paṭicchannāni.
+an3.131:2.2	Katamāni tīṇi?
+an3.131:2.3	Candamaṇḍalaṁ, bhikkhave, vivaṭaṁ virocati, no paṭicchannaṁ;
+an3.131:2.4	sūriyamaṇḍalaṁ, bhikkhave, vivaṭaṁ virocati, no paṭicchannaṁ;
+an3.131:2.5	tathāgatappavedito dhammavinayo, bhikkhave, vivaṭo virocati, no paṭicchanno.
+an3.131:2.6	Imāni kho, bhikkhave, tīṇi vivaṭāni virocanti, no paṭicchannānī”ti.
+an3.131:2.7	Navamaṁ.
+an3.132:0.1	Aṅguttara Nikāya 3.132
+an3.132:0.2	13. Kusināravagga
+an3.132:0.3	Lekhasutta
+an3.132:1.1	“Tayome, bhikkhave, puggalā santo saṁvijjamānā lokasmiṁ.
+an3.132:1.2	Katame tayo?
+an3.132:1.3	Pāsāṇalekhūpamo puggalo, pathavilekhūpamo puggalo, udakalekhūpamo puggalo.
+an3.132:1.4	Katamo ca, bhikkhave, pāsāṇalekhūpamo puggalo?
+an3.132:1.5	Idha, bhikkhave, ekacco puggalo abhiṇhaṁ kujjhati.
+an3.132:1.6	So ca khvassa kodho dīgharattaṁ anuseti.
+an3.132:1.7	Seyyathāpi, bhikkhave, pāsāṇe lekhā na khippaṁ lujjati vātena vā udakena vā, ciraṭṭhitikā hoti;
+an3.132:1.8	evamevaṁ kho, bhikkhave, idhekacco puggalo abhiṇhaṁ kujjhati.
+an3.132:1.9	So ca khvassa kodho dīgharattaṁ anuseti.
+an3.132:1.10	Ayaṁ vuccati, bhikkhave, pāsāṇalekhūpamo puggalo.
+an3.132:2.1	Katamo ca, bhikkhave, pathavilekhūpamo puggalo?
+an3.132:2.2	Idha, bhikkhave, ekacco puggalo abhiṇhaṁ kujjhati.
+an3.132:2.3	So ca khvassa kodho na dīgharattaṁ anuseti.
+an3.132:2.4	Seyyathāpi, bhikkhave, pathaviyā lekhā khippaṁ lujjati vātena vā udakena vā, na ciraṭṭhitikā hoti;
+an3.132:2.5	evamevaṁ kho, bhikkhave, idhekacco puggalo abhiṇhaṁ kujjhati.
+an3.132:2.6	So ca khvassa kodho na dīgharattaṁ anuseti.
+an3.132:2.7	Ayaṁ vuccati, bhikkhave, pathavilekhūpamo puggalo.
+an3.132:3.1	Katamo ca, bhikkhave, udakalekhūpamo puggalo?
+an3.132:3.2	Idha, bhikkhave, ekacco puggalo āgāḷhenapi vuccamāno pharusenapi vuccamāno amanāpenapi vuccamāno sandhiyatimeva saṁsandatimeva sammodatimeva.
+an3.132:3.3	Seyyathāpi, bhikkhave, udake lekhā khippaṁyeva paṭivigacchati, na ciraṭṭhitikā hoti;
+an3.132:3.4	evamevaṁ kho, bhikkhave, idhekacco puggalo āgāḷhenapi vuccamāno pharusenapi vuccamāno amanāpenapi vuccamāno sandhiyatimeva saṁsandatimeva sammodatimeva.
+an3.132:3.5	Ayaṁ vuccati, bhikkhave, udakalekhūpamo puggalo.
+an3.132:3.6	Ime kho, bhikkhave, tayo puggalā santo saṁvijjamānā lokasmin”ti.
+an3.132:3.7	Dasamaṁ.
+an3.132:3.8	Kusināravaggo tatiyo.
+an3.132:4.0	Tassuddānaṁ
+an3.132:4.1	Kusinārabhaṇḍanā ceva,
+an3.132:4.2	Gotamabharaṇḍuhatthako;
+an3.132:4.3	Kaṭuviyaṁ dve anuruddhā,
+an3.132:4.4	Paṭicchannaṁ lekhena te dasāti.
+an3.133:0.1	Aṅguttara Nikāya 3.133
+an3.133:0.2	14. Yodhājīvavagga
+an3.133:0.3	Yodhājīvasutta
+an3.133:1.1	“Tīhi, bhikkhave, aṅgehi samannāgato yodhājīvo rājāraho hoti rājabhoggo, rañño aṅganteva saṅkhyaṁ gacchati.
+an3.133:1.2	Katamehi tīhi?
+an3.133:1.3	Idha, bhikkhave, yodhājīvo dūre pātī ca hoti akkhaṇavedhī ca mahato ca kāyassa padāletā.
+an3.133:1.4	Imehi, kho, bhikkhave, tīhi aṅgehi samannāgato yodhājīvo rājāraho hoti rājabhoggo, rañño aṅganteva saṅkhyaṁ gacchati.
+an3.133:1.5	Evamevaṁ kho, bhikkhave, tīhi aṅgehi samannāgato bhikkhu āhuneyyo hoti …pe… anuttaraṁ puññakkhettaṁ lokassa.
+an3.133:1.6	Katamehi tīhi?
+an3.133:1.7	Idha, bhikkhave, bhikkhu dūre pātī ca hoti akkhaṇavedhī ca mahato ca kāyassa padāletā.
+an3.133:2.1	Kathañca, bhikkhave, bhikkhu dūre pātī hoti?
+an3.133:2.2	Idha, bhikkhave, bhikkhu yaṁ kiñci rūpaṁ atītānāgatapaccuppannaṁ ajjhattaṁ vā bahiddhā vā oḷārikaṁ vā sukhumaṁ vā hīnaṁ vā paṇītaṁ vā yaṁ dūre santike vā, sabbaṁ rūpaṁ: ‘netaṁ mama, nesohamasmi, na meso attā’ti evametaṁ yathābhūtaṁ sammappaññāya passati.
+an3.133:2.3	Yā kāci vedanā atītānāgatapaccuppannā ajjhattā vā bahiddhā vā oḷārikā vā sukhumā vā hīnā vā paṇītā vā yā dūre santike vā, sabbaṁ vedanaṁ: ‘netaṁ mama, nesohamasmi, na meso attā’ti evametaṁ yathābhūtaṁ sammappaññāya passati.
+an3.133:2.4	Yā kāci saññā atītānāgatapaccuppannā ajjhattā vā bahiddhā vā oḷārikā vā sukhumā vā hīnā vā paṇītā vā yā dūre santike vā, sabbaṁ saññaṁ: ‘netaṁ mama, nesohamasmi, na meso attā’ti evametaṁ yathābhūtaṁ sammappaññāya passati.
+an3.133:2.5	Ye keci saṅkhārā atītānāgatapaccuppannā ajjhattā vā bahiddhā vā oḷārikā vā sukhumā vā hīnā vā paṇītā vā ye dūre santike vā, sabbe saṅkhāre: ‘netaṁ mama, nesohamasmi, na meso attā’ti evametaṁ yathābhūtaṁ sammappaññāya passati.
+an3.133:2.6	Yaṁ kiñci viññāṇaṁ atītānāgatapaccuppannaṁ ajjhattaṁ vā bahiddhā vā oḷārikaṁ vā sukhumaṁ vā hīnaṁ vā paṇītaṁ vā yaṁ dūre santike vā, sabbaṁ viññāṇaṁ: ‘netaṁ mama, nesohamasmi, na meso attā’ti evametaṁ yathābhūtaṁ sammappaññāya passati.
+an3.133:2.7	Evaṁ kho, bhikkhave, bhikkhu dūre pātī hoti.
+an3.133:3.1	Kathañca, bhikkhave, bhikkhu akkhaṇavedhī hoti?
+an3.133:3.2	Idha, bhikkhave, bhikkhu ‘idaṁ dukkhan’ti yathābhūtaṁ pajānāti; ‘ayaṁ dukkhasamudayo’ti yathābhūtaṁ pajānāti; ‘ayaṁ dukkhanirodho’ti yathābhūtaṁ pajānāti; ‘ayaṁ dukkhanirodhagāminī paṭipadā’ti yathābhūtaṁ pajānāti.
+an3.133:3.3	Evaṁ kho, bhikkhave, bhikkhu akkhaṇavedhī hoti.
+an3.133:4.1	Kathañca, bhikkhave, bhikkhu mahato kāyassa padāletā hoti?
+an3.133:4.2	Idha, bhikkhave, bhikkhu mahantaṁ avijjākkhandhaṁ padāleti.
+an3.133:4.3	Evaṁ kho, bhikkhave, bhikkhu mahato kāyassa padāletā hoti.
+an3.133:4.4	Imehi kho, bhikkhave, tīhi dhammehi samannāgato bhikkhu āhuneyyo hoti …pe… anuttaraṁ puññakkhettaṁ lokassā”ti.
+an3.133:4.5	Paṭhamaṁ.
+an3.134:0.1	Aṅguttara Nikāya 3.134
+an3.134:0.2	14. Yodhājīvavagga
+an3.134:0.3	Parisāsutta
+an3.134:1.1	“Tisso imā, bhikkhave, parisā.
+an3.134:1.2	Katamā tisso?
+an3.134:1.3	Ukkācitavinītā parisā, paṭipucchāvinītā parisā, yāvatāvinītā parisā—
+an3.134:1.4	imā kho, bhikkhave, tisso parisā”ti.
+an3.134:1.5	Dutiyaṁ.
+an3.135:0.1	Aṅguttara Nikāya 3.135
+an3.135:0.2	14. Yodhājīvavagga
+an3.135:0.3	Mittasutta
+an3.135:1.1	“Tīhi, bhikkhave, aṅgehi samannāgato mitto sevitabbo.
+an3.135:1.2	Katamehi tīhi? (…)
+an3.135:1.3	Duddadaṁ dadāti, dukkaraṁ karoti, dukkhamaṁ khamati—
+an3.135:1.4	imehi kho, bhikkhave, tīhi aṅgehi samannāgato mitto sevitabbo”ti.
+an3.135:1.5	Tatiyaṁ.
+an3.136:0.1	Aṅguttara Nikāya 3.136
+an3.136:0.2	14. Yodhājīvavagga
+an3.136:0.3	Uppādāsutta
+an3.136:1.1	“Uppādā vā, bhikkhave, tathāgatānaṁ anuppādā vā tathāgatānaṁ, ṭhitāva sā dhātu dhammaṭṭhitatā dhammaniyāmatā.
+an3.136:1.2	Sabbe saṅkhārā aniccā.
+an3.136:1.3	Taṁ tathāgato abhisambujjhati abhisameti.
+an3.136:1.4	Abhisambujjhitvā abhisametvā ācikkhati deseti paññāpeti paṭṭhapeti vivarati vibhajati uttānīkaroti:
+an3.136:1.5	‘sabbe saṅkhārā aniccā’ti.
+an3.136:1.6	Uppādā vā, bhikkhave, tathāgatānaṁ anuppādā vā tathāgatānaṁ ṭhitāva sā dhātu dhammaṭṭhitatā dhammaniyāmatā.
+an3.136:1.7	Sabbe saṅkhārā dukkhā.
+an3.136:1.8	Taṁ tathāgato abhisambujjhati abhisameti.
+an3.136:1.9	Abhisambujjhitvā abhisametvā ācikkhati deseti paññāpeti paṭṭhapeti vivarati vibhajati uttānīkaroti:
+an3.136:1.10	‘sabbe saṅkhārā dukkhā’ti.
+an3.136:1.11	Uppādā vā, bhikkhave, tathāgatānaṁ anuppādā vā tathāgatānaṁ ṭhitāva sā dhātu dhammaṭṭhitatā dhammaniyāmatā.
+an3.136:1.12	Sabbe dhammā anattā.
+an3.136:1.13	Taṁ tathāgato abhisambujjhati abhisameti.
+an3.136:1.14	Abhisambujjhitvā abhisametvā ācikkhati deseti paññāpeti paṭṭhapeti vivarati vibhajati uttānīkaroti:
+an3.136:1.15	‘sabbe dhammā anattā’”ti.
+an3.136:1.16	Catutthaṁ.
+an3.137:0.1	Aṅguttara Nikāya 3.137
+an3.137:0.2	14. Yodhājīvavagga
+an3.137:0.3	Kesakambalasutta
+an3.137:1.1	“Seyyathāpi, bhikkhave, yāni kānici tantāvutānaṁ vatthānaṁ, kesakambalo tesaṁ paṭikiṭṭho akkhāyati.
+an3.137:1.2	Kesakambalo, bhikkhave, sīte sīto, uṇhe uṇho, dubbaṇṇo, duggandho, dukkhasamphasso.
+an3.137:1.3	Evamevaṁ kho, bhikkhave, yāni kānici puthusamaṇabrāhmaṇavādānaṁ makkhalivādo tesaṁ paṭikiṭṭho akkhāyati.
+an3.137:2.1	Makkhali, bhikkhave, moghapuriso evaṁvādī evaṁdiṭṭhi:
+an3.137:2.2	‘natthi kammaṁ, natthi kiriyaṁ, natthi vīriyan’ti.
+an3.137:2.3	Yepi te, bhikkhave, ahesuṁ atītamaddhānaṁ arahanto sammāsambuddhā, tepi bhagavanto kammavādā ceva ahesuṁ kiriyavādā ca vīriyavādā ca.
+an3.137:2.4	Tepi, bhikkhave, makkhali moghapuriso paṭibāhati:
+an3.137:2.5	‘natthi kammaṁ, natthi kiriyaṁ, natthi vīriyan’ti.
+an3.137:2.6	Yepi te, bhikkhave, bhavissanti anāgatamaddhānaṁ arahanto sammāsambuddhā, tepi bhagavanto kammavādā ceva bhavissanti kiriyavādā ca vīriyavādā ca.
+an3.137:2.7	Tepi, bhikkhave, makkhali moghapuriso paṭibāhati:
+an3.137:2.8	‘natthi kammaṁ, natthi kiriyaṁ, natthi vīriyan’ti.
+an3.137:2.9	Ahampi, bhikkhave, etarahi arahaṁ sammāsambuddho kammavādo ceva kiriyavādo ca vīriyavādo ca.
+an3.137:2.10	Mampi, bhikkhave, makkhali moghapuriso paṭibāhati:
+an3.137:2.11	‘natthi kammaṁ, natthi kiriyaṁ, natthi vīriyan’ti.
+an3.137:3.1	Seyyathāpi, bhikkhave, nadīmukhe khippaṁ uḍḍeyya bahūnaṁ macchānaṁ ahitāya dukkhāya anayāya byasanāya;
+an3.137:3.2	evamevaṁ kho, bhikkhave, makkhali moghapuriso manussakhippaṁ maññe loke uppanno bahūnaṁ sattānaṁ ahitāya dukkhāya anayāya byasanāyā”ti.
+an3.137:3.3	Pañcamaṁ.
+an3.138:0.1	Aṅguttara Nikāya 3.138
+an3.138:0.2	14. Yodhājīvavagga
+an3.138:0.3	Sampadāsutta
+an3.138:1.1	“Tisso imā, bhikkhave, sampadā.
+an3.138:1.2	Katamā tisso?
+an3.138:1.3	Saddhāsampadā, sīlasampadā, paññāsampadā—
+an3.138:1.4	imā kho, bhikkhave, tisso sampadā”ti.
+an3.138:1.5	Chaṭṭhaṁ.
+an3.139:0.1	Aṅguttara Nikāya 3.139
+an3.139:0.2	14. Yodhājīvavagga
+an3.139:0.3	Vuddhisutta
+an3.139:1.1	“Tisso imā, bhikkhave, vuddhiyo.
+an3.139:1.2	Katamā tisso?
+an3.139:1.3	Saddhāvuddhi, sīlavuddhi, paññāvuddhi—
+an3.139:1.4	imā kho, bhikkhave, tisso vuddhiyo”ti.
+an3.139:1.5	Sattamaṁ.
+an3.140:0.1	Aṅguttara Nikāya 3.140
+an3.140:0.2	14. Yodhājīvavagga
+an3.140:0.3	Assakhaḷuṅkasutta
+an3.140:1.1	“Tayo ca, bhikkhave, assakhaḷuṅke desessāmi tayo ca purisakhaḷuṅke.
+an3.140:1.2	Taṁ suṇātha, sādhukaṁ manasi karotha, bhāsissāmī”ti.
+an3.140:1.3	“Evaṁ, bhante”ti kho te bhikkhū bhagavato paccassosuṁ.
+an3.140:1.4	Bhagavā etadavoca:
+an3.140:2.1	“Katame ca, bhikkhave, tayo assakhaḷuṅkā?
+an3.140:2.2	Idha, bhikkhave, ekacco assakhaḷuṅko javasampanno hoti; na vaṇṇasampanno, na ārohapariṇāhasampanno.
+an3.140:2.3	Idha pana, bhikkhave, ekacco assakhaḷuṅko javasampanno ca hoti vaṇṇasampanno ca; na ārohapariṇāhasampanno.
+an3.140:2.4	Idha pana, bhikkhave, ekacco assakhaḷuṅko javasampanno ca hoti vaṇṇasampanno ca ārohapariṇāhasampanno ca.
+an3.140:2.5	Ime kho, bhikkhave, tayo assakhaḷuṅkā.
+an3.140:3.1	Katame ca, bhikkhave, tayo purisakhaḷuṅkā?
+an3.140:3.2	Idha, bhikkhave, ekacco purisakhaḷuṅko javasampanno hoti; na vaṇṇasampanno, na ārohapariṇāhasampanno.
+an3.140:3.3	Idha pana, bhikkhave, ekacco purisakhaḷuṅko javasampanno ca hoti vaṇṇasampanno ca; na ārohapariṇāhasampanno.
+an3.140:3.4	Idha pana, bhikkhave, ekacco purisakhaḷuṅko javasampanno ca hoti vaṇṇasampanno ca ārohapariṇāhasampanno ca.
+an3.140:4.1	Kathañca, bhikkhave, purisakhaḷuṅko javasampanno hoti; na vaṇṇasampanno na ārohapariṇāhasampanno?
+an3.140:4.2	Idha, bhikkhave, bhikkhu ‘idaṁ dukkhan’ti yathābhūtaṁ pajānāti …pe… ‘ayaṁ dukkhanirodhagāminī paṭipadā’ti yathābhūtaṁ pajānāti.
+an3.140:4.3	Idamassa javasmiṁ vadāmi.
+an3.140:4.4	Abhidhamme kho pana abhivinaye pañhaṁ puṭṭho saṁsādeti, no vissajjeti.
+an3.140:4.5	Idamassa na vaṇṇasmiṁ vadāmi.
+an3.140:4.6	Na kho pana lābhī hoti cīvarapiṇḍapātasenāsanagilānappaccayabhesajjaparikkhārānaṁ.
+an3.140:4.7	Idamassa na ārohapariṇāhasmiṁ vadāmi.
+an3.140:4.8	Evaṁ kho, bhikkhave, purisakhaḷuṅko javasampanno hoti; na vaṇṇasampanno, na ārohapariṇāhasampanno.
+an3.140:5.1	Kathañca, bhikkhave, purisakhaḷuṅko javasampanno ca hoti vaṇṇasampanno ca; na ārohapariṇāhasampanno?
+an3.140:5.2	Idha, bhikkhave, bhikkhu ‘idaṁ dukkhan’ti yathābhūtaṁ pajānāti …pe… ‘ayaṁ dukkhanirodhagāminī paṭipadā’ti yathābhūtaṁ pajānāti.
+an3.140:5.3	Idamassa javasmiṁ vadāmi.
+an3.140:5.4	Abhidhamme kho pana abhivinaye pañhaṁ puṭṭho vissajjeti, no saṁsādeti.
+an3.140:5.5	Idamassa vaṇṇasmiṁ vadāmi.
+an3.140:5.6	Na pana lābhī hoti cīvarapiṇḍapātasenāsanagilānappaccayabhesajjaparikkhārānaṁ.
+an3.140:5.7	Idamassa na ārohapariṇāhasmiṁ vadāmi.
+an3.140:5.8	Evaṁ kho, bhikkhave, purisakhaḷuṅko javasampanno ca hoti vaṇṇasampanno ca; na ārohapariṇāhasampanno.
+an3.140:6.1	Kathañca, bhikkhave, purisakhaḷuṅko javasampanno ca hoti vaṇṇasampanno ca ārohapariṇāhasampanno ca?
+an3.140:6.2	Idha, bhikkhave, bhikkhu ‘idaṁ dukkhan’ti yathābhūtaṁ pajānāti …pe… ‘ayaṁ dukkhanirodhagāminī paṭipadā’ti yathābhūtaṁ pajānāti.
+an3.140:6.3	Idamassa javasmiṁ vadāmi.
+an3.140:6.4	Abhidhamme kho pana abhivinaye pañhaṁ puṭṭho vissajjeti, no saṁsādeti.
+an3.140:6.5	Idamassa vaṇṇasmiṁ vadāmi.
+an3.140:6.6	Lābhī kho pana hoti cīvarapiṇḍapātasenāsanagilānappaccayabhesajjaparikkhārānaṁ.
+an3.140:6.7	Idamassa ārohapariṇāhasmiṁ vadāmi.
+an3.140:6.8	Evaṁ kho, bhikkhave, purisakhaḷuṅko javasampanno ca hoti vaṇṇasampanno ca ārohapariṇāhasampanno ca.
+an3.140:6.9	Ime kho, bhikkhave, tayo purisakhaḷuṅkā”ti.
+an3.140:6.10	Aṭṭhamaṁ.

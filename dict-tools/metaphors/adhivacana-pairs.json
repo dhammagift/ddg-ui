@@ -1,0 +1,974 @@
+[
+[
+"an10.21:2.1",
+"Sīho",
+"tathāgatassetaṁ",
+"tathāgata"
+],
+[
+"an3.31:1.4",
+"Brahmā",
+"mātāpitūnaṁ etaṁ",
+"mātāpitaro"
+],
+[
+"an3.31:1.5",
+"Pubbācariyā",
+"mātāpitūnaṁ etaṁ",
+"mātāpitaro"
+],
+[
+"an3.31:1.6",
+"Āhuneyyā",
+"mātāpitūnaṁ etaṁ",
+"mātāpitaro"
+],
+[
+"an4.122:2.12",
+"Ūmibhayan",
+"kodhūpāyāsassetaṁ",
+"kodhūpāyāsa"
+],
+[
+"an4.122:3.16",
+"Kumbhīlabhayan",
+"odarikattassetaṁ",
+"odarikatta"
+],
+[
+"an4.122:4.14",
+"Āvaṭṭabhayan",
+"pañcannetaṁ kāmaguṇānaṁ",
+"kāmaguṇā"
+],
+[
+"an4.122:5.10",
+"Susukābhayan",
+"mātugāmassetaṁ",
+"mātugāma"
+],
+[
+"an4.63:2.1",
+"Brahmā",
+"mātāpitūnaṁ etaṁ",
+"mātāpitaro"
+],
+[
+"an4.63:2.2",
+"Pubbācariyā",
+"mātāpitūnaṁ etaṁ",
+"mātāpitaro"
+],
+[
+"an4.63:2.3",
+"Pubbadevatā",
+"mātāpitūnaṁ etaṁ",
+"mātāpitaro"
+],
+[
+"an4.63:2.4",
+"Āhuneyyā",
+"mātāpitūnaṁ etaṁ",
+"mātāpitaro"
+],
+[
+"an5.99:2.1",
+"Sīho",
+"tathāgatassetaṁ",
+"tathāgata"
+],
+[
+"an6.23:1.1",
+"Bhayan",
+"kāmānametaṁ",
+"kāma"
+],
+[
+"an6.23:1.2",
+"dukkhan",
+"kāmānametaṁ",
+"kāma"
+],
+[
+"an6.23:1.3",
+"rogo",
+"kāmānametaṁ",
+"kāma"
+],
+[
+"an6.23:1.4",
+"gaṇḍo",
+"kāmānametaṁ",
+"kāma"
+],
+[
+"an6.23:1.5",
+"saṅgo",
+"kāmānametaṁ",
+"kāma"
+],
+[
+"an6.23:1.6",
+"paṅko",
+"kāmānametaṁ",
+"kāma"
+],
+[
+"an6.25:1.7",
+"Gedho",
+"pañcannetaṁ kāmaguṇānaṁ",
+"kāmaguṇā"
+],
+[
+"an6.25:2.5",
+"Gedho",
+"pañcannetaṁ kāmaguṇānaṁ",
+"kāmaguṇā"
+],
+[
+"an6.25:3.5",
+"Gedho",
+"pañcannetaṁ kāmaguṇānaṁ",
+"kāmaguṇā"
+],
+[
+"an6.25:4.4",
+"Gedho",
+"pañcannetaṁ kāmaguṇānaṁ",
+"kāmaguṇā"
+],
+[
+"an6.25:7.3",
+"Gedho",
+"pañcannetaṁ kāmaguṇānaṁ",
+"kāmaguṇā"
+],
+[
+"an6.26:2.6",
+"Gedho",
+"pañcannetaṁ kāmaguṇānaṁ",
+"kāmaguṇā"
+],
+[
+"an6.26:3.5",
+"Gedho",
+"pañcannetaṁ kāmaguṇānaṁ",
+"kāmaguṇā"
+],
+[
+"an6.26:4.5",
+"Gedho",
+"pañcannetaṁ kāmaguṇānaṁ",
+"kāmaguṇā"
+],
+[
+"an6.26:5.4",
+"Gedho",
+"pañcannetaṁ kāmaguṇānaṁ",
+"kāmaguṇā"
+],
+[
+"an6.26:6.6",
+"Gedho",
+"pañcannetaṁ kāmaguṇānaṁ",
+"kāmaguṇā"
+],
+[
+"an6.26:7.10",
+"Gedho",
+"pañcannetaṁ kāmaguṇānaṁ",
+"kāmaguṇā"
+],
+[
+"an8.56:1.1",
+"Bhayan",
+"kāmānametaṁ",
+"kāma"
+],
+[
+"an8.56:1.2",
+"Dukkhan",
+"kāmānametaṁ",
+"kāma"
+],
+[
+"an8.56:1.3",
+"Rogo",
+"kāmānametaṁ",
+"kāma"
+],
+[
+"an8.56:1.4",
+"Gaṇḍo",
+"kāmānametaṁ",
+"kāma"
+],
+[
+"an8.56:1.5",
+"Sallan",
+"kāmānametaṁ",
+"kāma"
+],
+[
+"an8.56:1.6",
+"Saṅgo",
+"kāmānametaṁ",
+"kāma"
+],
+[
+"an8.56:1.7",
+"Paṅko",
+"kāmānametaṁ",
+"kāma"
+],
+[
+"an8.56:1.8",
+"Gabbho",
+"kāmānametaṁ",
+"kāma"
+],
+[
+"an8.85:1.1",
+"Samaṇo",
+"tathāgatassetaṁ",
+"tathāgata"
+],
+[
+"an8.85:1.2",
+"Brāhmaṇo",
+"tathāgatassetaṁ",
+"tathāgata"
+],
+[
+"an8.85:1.3",
+"Vedagū",
+"tathāgatassetaṁ",
+"tathāgata"
+],
+[
+"an8.85:1.4",
+"Bhisakko",
+"tathāgatassetaṁ",
+"tathāgata"
+],
+[
+"an8.85:1.5",
+"Nimmalo",
+"tathāgatassetaṁ",
+"tathāgata"
+],
+[
+"an8.85:1.6",
+"Vimalo",
+"tathāgatassetaṁ",
+"tathāgata"
+],
+[
+"an8.85:1.7",
+"Ñāṇī",
+"tathāgatassetaṁ",
+"tathāgata"
+],
+[
+"an8.85:1.8",
+"Vimutto",
+"tathāgatassetaṁ",
+"tathāgata"
+],
+[
+"an9.15:2.1",
+"Gaṇḍo",
+"imassetaṁ cātumahābhūtikassa kāyassa",
+"kāya"
+],
+[
+"iti106:3.1",
+"Brahmā",
+"mātāpitūnaṁ etaṁ",
+"mātāpitaro"
+],
+[
+"iti106:3.2",
+"Pubbadevatā",
+"mātāpitūnaṁ etaṁ",
+"mātāpitaro"
+],
+[
+"iti106:3.3",
+"Pubbācariyā",
+"mātāpitūnaṁ etaṁ",
+"mātāpitaro"
+],
+[
+"iti106:3.4",
+"Āhuneyyā",
+"mātāpitūnaṁ etaṁ",
+"mātāpitaro"
+],
+[
+"iti109:3.3",
+"nadiyā soto",
+"taṇhāyetaṁ",
+"taṇhā"
+],
+[
+"iti109:4.1",
+"Piyarūpaṁ sātarūpan",
+"channetaṁ ajjhattikānaṁ āyatanānaṁ",
+"ajjhattikāni āyatanāni"
+],
+[
+"iti109:5.1",
+"Heṭṭhā rahado",
+"pañcannaṁ orambhāgiyānaṁ saṁyojanānaṁ",
+"orambhāgiyāni saṁyojanāni"
+],
+[
+"iti109:6.1",
+"Ūmibhayan",
+"kodhupāyāsassetaṁ",
+"kodhūpāyāsa"
+],
+[
+"iti109:7.1",
+"Āvaṭṭan",
+"pañcannetaṁ kāmaguṇānaṁ",
+"kāmaguṇā"
+],
+[
+"iti109:8.1",
+"Gaharakkhaso",
+"mātugāmassetaṁ",
+"mātugāma"
+],
+[
+"iti109:9.1",
+"Paṭisoto",
+"nekkhammassetaṁ",
+"nekkhamma"
+],
+[
+"iti109:10.1",
+"Hatthehi ca pādehi ca vāyāmo",
+"vīriyārambhassetaṁ",
+"vīriyārambha"
+],
+[
+"iti109:11.1",
+"Cakkhumā puriso tīre ṭhito",
+"tathāgatassetaṁ",
+"tathāgata"
+],
+[
+"mn105:27.3",
+"vaṇo",
+"channetaṁ ajjhattikānaṁ āyatanānaṁ",
+"ajjhattikāni āyatanāni"
+],
+[
+"mn105:27.4",
+"visadoso",
+"avijjāyetaṁ",
+"avijjā"
+],
+[
+"mn105:27.5",
+"sallan",
+"taṇhāyetaṁ",
+"taṇhā"
+],
+[
+"mn105:27.6",
+"esanī",
+"satiyāyetaṁ",
+"sati"
+],
+[
+"mn105:27.7",
+"satthan",
+"ariyāyetaṁ paññāya",
+"paññā"
+],
+[
+"mn105:27.8",
+"bhisakko sallakatto",
+"tathāgatassetaṁ",
+"tathāgata"
+],
+[
+"mn146:12.3",
+"antarā maṁsakāyo",
+"channetaṁ ajjhattikānaṁ āyatanānaṁ",
+"ajjhattikāni āyatanāni"
+],
+[
+"mn146:12.4",
+"bāhiro cammakāyo",
+"channetaṁ bāhirānaṁ āyatanānaṁ",
+"bāhirāni āyatanāni"
+],
+[
+"mn146:12.5",
+"antarā vilimaṁsaṁ, antarā nhāru, antarā bandhanan",
+"nandīrāgassetaṁ",
+"nandīrāga"
+],
+[
+"mn146:12.6",
+"tiṇhaṁ govikantanan",
+"ariyāyetaṁ paññāya",
+"paññā"
+],
+[
+"mn146:25.2",
+"Antarā maṁsakāyo",
+"channetaṁ ajjhattikānaṁ āyatanānaṁ",
+"ajjhattikāni āyatanāni"
+],
+[
+"mn146:25.3",
+"bāhiro cammakāyo",
+"channetaṁ bāhirānaṁ āyatanānaṁ",
+"bāhirāni āyatanāni"
+],
+[
+"mn146:25.4",
+"antarā vilimaṁsaṁ antarā nhāru antarā bandhanan",
+"nandīrāgassetaṁ",
+"nandīrāga"
+],
+[
+"mn146:25.5",
+"tiṇhaṁ govikantanan",
+"ariyāyetaṁ paññāya",
+"paññā"
+],
+[
+"mn19:26.3",
+"mahantaṁ ninnaṁ pallalan",
+"kāmānametaṁ",
+"kāma"
+],
+[
+"mn19:26.4",
+"Mahāmigasaṅgho",
+"sattānametaṁ",
+"satta"
+],
+[
+"mn19:26.5",
+"Puriso anatthakāmo ahitakāmo ayogakkhemakāmo",
+"mārassetaṁ pāpimato",
+"māra"
+],
+[
+"mn19:26.6",
+"Kummaggo",
+"aṭṭhaṅgikassetaṁ micchāmaggassa",
+"micchāmagga"
+],
+[
+"mn19:26.8",
+"Okacaro",
+"nandīrāgassetaṁ",
+"nandīrāga"
+],
+[
+"mn19:26.9",
+"Okacārikā",
+"avijjāyetaṁ",
+"avijjā"
+],
+[
+"mn19:26.10",
+"Puriso atthakāmo hitakāmo yogakkhemakāmo",
+"tathāgatassetaṁ",
+"tathāgata"
+],
+[
+"mn19:26.11",
+"Khemo maggo sovatthiko pītigamanīyo",
+"ariyassetaṁ aṭṭhaṅgikassa maggassa",
+"ariyo aṭṭhaṅgiko maggo"
+],
+[
+"mn23:4.1",
+"Vammiko",
+"imassetaṁ cātumahābhūtikassa kāyassa",
+"kāya"
+],
+[
+"mn23:4.6",
+"Brāhmaṇo",
+"tathāgatassetaṁ",
+"tathāgata"
+],
+[
+"mn23:4.7",
+"Sumedho",
+"sekkhassetaṁ bhikkhuno",
+"sekha"
+],
+[
+"mn23:4.8",
+"Satthan",
+"ariyāyetaṁ paññāya",
+"paññā"
+],
+[
+"mn23:4.9",
+"Abhikkhaṇan",
+"vīriyārambhassetaṁ",
+"vīriyārambha"
+],
+[
+"mn23:4.10",
+"Laṅgī",
+"avijjāyetaṁ",
+"avijjā"
+],
+[
+"mn23:4.13",
+"Uddhumāyikā",
+"kodhūpāyāsassetaṁ",
+"kodhūpāyāsa"
+],
+[
+"mn23:4.16",
+"Dvidhāpatho",
+"vicikicchāyetaṁ",
+"vicikicchā"
+],
+[
+"mn23:4.19",
+"Caṅgavāran",
+"pañcannetaṁ nīvaraṇānaṁ",
+"nīvaraṇa"
+],
+[
+"mn23:4.23",
+"Kummo",
+"pañcannetaṁ upādānakkhandhānaṁ",
+"pañcupādānakkhandhā"
+],
+[
+"mn23:4.27",
+"Asisūnā",
+"pañcannetaṁ kāmaguṇānaṁ",
+"kāmaguṇā"
+],
+[
+"mn23:4.35",
+"Maṁsapesī",
+"nandīrāgassetaṁ",
+"nandīrāga"
+],
+[
+"mn23:4.38",
+"Nāgo",
+"khīṇāsavassetaṁ bhikkhuno",
+"khīṇāsava"
+],
+[
+"mn25:7.3",
+"nivāpo",
+"pañcannetaṁ kāmaguṇānaṁ",
+"kāmaguṇā"
+],
+[
+"mn25:7.4",
+"Nevāpiko",
+"mārassetaṁ pāpimato",
+"māra"
+],
+[
+"mn25:7.5",
+"Nevāpikaparisā",
+"māraparisāyetaṁ",
+"māraparisā"
+],
+[
+"mn25:7.6",
+"Migajātā",
+"samaṇabrāhmaṇānametaṁ",
+"samaṇabrāhmaṇā"
+],
+[
+"mn67:16.12",
+"Ūmibhayan",
+"kodhupāyāsassetaṁ",
+"kodhūpāyāsa"
+],
+[
+"mn67:17.12",
+"Kumbhīlabhayan",
+"odarikattassetaṁ",
+"odarikatta"
+],
+[
+"mn67:18.13",
+"Āvaṭṭabhayan",
+"pañcannetaṁ kāmaguṇānaṁ",
+"kāmaguṇā"
+],
+[
+"mn67:19.10",
+"Susukābhayan",
+"mātugāmassetaṁ",
+"mātugāma"
+],
+[
+"sn17.2:2.1",
+"Bāḷisiko",
+"mārassetaṁ pāpimato",
+"māra"
+],
+[
+"sn17.2:2.2",
+"Baḷisan",
+"lābhasakkārasilokassetaṁ",
+"lābhasakkārasiloka"
+],
+[
+"sn17.3:2.1",
+"Luddo",
+"mārassetaṁ pāpimato",
+"māra"
+],
+[
+"sn17.3:2.2",
+"Papatā",
+"lābhasakkārasilokassetaṁ",
+"lābhasakkārasiloka"
+],
+[
+"sn17.3:2.3",
+"Suttakan",
+"nandīrāgassetaṁ",
+"nandīrāga"
+],
+[
+"sn17.6:2.1",
+"Asanivicakkan",
+"lābhasakkārasilokassetaṁ",
+"lābhasakkārasiloka"
+],
+[
+"sn17.7:2.1",
+"Sallan",
+"lābhasakkārasilokassetaṁ",
+"lābhasakkārasiloka"
+],
+[
+"sn22.84:10.3",
+"puriso amaggakusalo",
+"puthujjanassetaṁ",
+"puthujjana"
+],
+[
+"sn22.84:10.4",
+"Puriso maggakusalo",
+"tathāgatassetaṁ",
+"tathāgata"
+],
+[
+"sn22.84:10.5",
+"Dvedhāpatho",
+"vicikicchāyetaṁ",
+"vicikicchā"
+],
+[
+"sn22.84:10.6",
+"Vāmo maggo",
+"aṭṭhaṅgikassetaṁ micchāmaggassa",
+"micchāmagga"
+],
+[
+"sn22.84:10.8",
+"Dakkhiṇo maggo",
+"ariyassetaṁ aṭṭhaṅgikassa maggassa",
+"ariyo aṭṭhaṅgiko maggo"
+],
+[
+"sn22.84:10.10",
+"Tibbo vanasaṇḍo",
+"avijjāyetaṁ",
+"avijjā"
+],
+[
+"sn22.84:10.11",
+"Mahantaṁ ninnaṁ pallalan",
+"kāmānametaṁ",
+"kāma"
+],
+[
+"sn22.84:10.12",
+"Sobbho papāto",
+"kodhūpāyāsassetaṁ",
+"kodhūpāyāsa"
+],
+[
+"sn22.84:10.13",
+"Samo bhūmibhāgo ramaṇīyo",
+"nibbānassetaṁ",
+"nibbāna"
+],
+[
+"sn35.103:4.2",
+"Gaṇḍo",
+"imassetaṁ cātumahābhūtikassa kāyassa",
+"kāya"
+],
+[
+"sn35.103:4.3",
+"Gaṇḍamūlan",
+"taṇhāyetaṁ",
+"taṇhā"
+],
+[
+"sn35.238:7.3",
+"cattāro āsīvisā uggatejā ghoravisā",
+"catunnetaṁ mahābhūtānaṁ",
+"mahābhūta"
+],
+[
+"sn35.238:8.1",
+"Pañca vadhakā paccatthikā",
+"pañcannetaṁ upādānakkhandhānaṁ",
+"pañcupādānakkhandhā"
+],
+[
+"sn35.238:9.1",
+"Chaṭṭho antaracaro vadhako ukkhittāsiko",
+"nandīrāgassetaṁ",
+"nandīrāga"
+],
+[
+"sn35.238:10.1",
+"Suñño gāmo",
+"channetaṁ ajjhattikānaṁ āyatanānaṁ",
+"ajjhattikāni āyatanāni"
+],
+[
+"sn35.238:11.1",
+"Corā gāmaghātakā",
+"channetaṁ bāhirānaṁ āyatanānaṁ",
+"bāhirāni āyatanāni"
+],
+[
+"sn35.238:12.1",
+"Mahā udakaṇṇavo",
+"catunnetaṁ oghānaṁ",
+"ogha"
+],
+[
+"sn35.238:13.1",
+"Orimaṁ tīraṁ sāsaṅkaṁ sappaṭibhayan",
+"sakkāyassetaṁ",
+"sakkāya"
+],
+[
+"sn35.238:14.1",
+"Pārimaṁ tīraṁ khemaṁ appaṭibhayan",
+"nibbānassetaṁ",
+"nibbāna"
+],
+[
+"sn35.238:15.1",
+"Kullan",
+"ariyassetaṁ aṭṭhaṅgikassa maggassa",
+"ariyo aṭṭhaṅgiko maggo"
+],
+[
+"sn35.238:16.1",
+"Tassa hatthehi ca pādehi ca vāyāmo",
+"vīriyārambhassetaṁ",
+"vīriyārambha"
+],
+[
+"sn35.238:17.1",
+"Tiṇṇo pāraṅgato thale tiṭṭhati brāhmaṇo",
+"arahato etaṁ",
+"arahant"
+],
+[
+"sn35.241:3.1",
+"Orimaṁ tīran",
+"channetaṁ ajjhattikānaṁ āyatanānaṁ",
+"ajjhattikāni āyatanāni"
+],
+[
+"sn35.241:3.2",
+"Pārimaṁ tīran",
+"channetaṁ bāhirānaṁ āyatanānaṁ",
+"bāhirāni āyatanāni"
+],
+[
+"sn35.241:3.3",
+"Majjhe saṁsādo",
+"nandīrāgassetaṁ",
+"nandīrāga"
+],
+[
+"sn35.241:3.4",
+"Thale ussādo",
+"asmimānassetaṁ",
+"asmimāna"
+],
+[
+"sn35.241:5.4",
+"Āvaṭṭaggāho",
+"pañcannetaṁ kāmaguṇānaṁ",
+"kāmaguṇā"
+],
+[
+"sn35.245:9.3",
+"nagaran",
+"imassetaṁ cātumahābhūtikassa kāyassa",
+"kāya"
+],
+[
+"sn35.245:9.4",
+"Cha dvārā",
+"channetaṁ ajjhattikānaṁ āyatanānaṁ",
+"ajjhattikāni āyatanāni"
+],
+[
+"sn35.245:9.5",
+"Dovāriko",
+"satiyā etaṁ",
+"sati"
+],
+[
+"sn35.245:9.6",
+"Sīghaṁ dūtayugan",
+"samathavipassanānetaṁ",
+"samatha, vipassanā"
+],
+[
+"sn35.245:9.7",
+"Nagarassāmī",
+"viññāṇassetaṁ",
+"viññāṇa"
+],
+[
+"sn35.245:9.8",
+"Majjhe siṅghāṭako",
+"catunnetaṁ mahābhūtānaṁ",
+"mahābhūta"
+],
+[
+"sn35.245:9.10",
+"Yathābhūtaṁ vacanan",
+"nibbānassetaṁ",
+"nibbāna"
+],
+[
+"sn35.245:9.11",
+"Yathāgatamaggo",
+"ariyassetaṁ aṭṭhaṅgikassa maggassa",
+"ariyo aṭṭhaṅgiko maggo"
+],
+[
+"sn35.247:6.1",
+"Daḷhe khīle vā thambhe vā",
+"kāyagatāya satiyā etaṁ",
+"kāyagatā sati"
+],
+[
+"sn41.5:5.1",
+"Nelaṅgan",
+"sīlānametaṁ",
+"sīla"
+],
+[
+"sn41.5:5.2",
+"Setapacchādo",
+"vimuttiyā etaṁ",
+"vimutti"
+],
+[
+"sn41.5:5.3",
+"Ekāro",
+"satiyā etaṁ",
+"sati"
+],
+[
+"sn41.5:5.4",
+"Vattatī",
+"abhikkamapaṭikkamassetaṁ",
+"abhikkamapaṭikkama"
+],
+[
+"sn41.5:5.5",
+"Ratho",
+"imassetaṁ cātumahābhūtikassa kāyassa",
+"kāya"
+],
+[
+"sn41.5:5.9",
+"Āyantan",
+"arahato etaṁ",
+"arahant"
+],
+[
+"sn41.5:5.10",
+"Soto",
+"taṇhāyetaṁ",
+"taṇhā"
+],
+[
+"sn47.20:3.3",
+"samatittiko telapatto",
+"kāyagatāya etaṁ satiyā",
+"kāyagatā sati"
+],
+[
+"an7.62:1.2",
+"puññāni",
+"(manual)",
+"sukha"
+],
+[
+"iti22:2.2",
+"puññāni",
+"(manual)",
+"sukha"
+],
+[
+"mn5:9.3",
+"aṅgaṇa",
+"(manual)",
+"pāpakā akusalā icchāvacarā"
+],
+[
+"mn5:28.1",
+"aṅgaṇa",
+"(manual)",
+"pāpakā akusalā icchāvacarā"
+],
+[
+"sn36.4:1.5",
+"pātāla",
+"(manual)",
+"sārīrikā dukkhā vedanā"
+],
+[
+"dn27:9.6",
+"dhammakāya, brahmakāya, dhammabhūta, brahmabhūta",
+"(manual)",
+"tathāgata"
+],
+[
+"sn45.4:4.2",
+"brahmayāna, dhammayāna, anuttaro saṅgāmavijayo",
+"(manual)",
+"ariyo aṭṭhaṅgiko maggo"
+],
+[
+"sn45.7:2.4",
+"rāgavinayo dosavinayo mohavinayo",
+"(manual)",
+"nibbānadhātu"
+]
+]
