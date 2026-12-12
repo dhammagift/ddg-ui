@@ -6,6 +6,6 @@ Not served: the site's DocumentRoot is `public/`.
 
 - `HANDOVER.md` — start here (Russian): rules, pipeline, state, next steps.
 - `metaphors/` — scripts and batches that write sheet columns T/U (add-metaphors.py), pairs, seyyathāpi clusters.
-- `canon-defs/` — definitions without the question template: AN 3.61–100 trial (prompt, quote check, result).
+- `canon-defs/` — definitions without the question template: prompt, quote check, portion status. Portion working files are not kept in git.
 
 Scripts were written on the f3 server: absolute paths (/root/work/metaphors, /root/.secrets) need adjusting elsewhere.
