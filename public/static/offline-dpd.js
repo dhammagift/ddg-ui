@@ -71,14 +71,15 @@
         }).catch(function () { return 'none'; });
     }
 
-    function download(onProgress) {
+    // force: «update» fetches every file again; a plain download only adds what is missing (it may have been cut short)
+    function download(onProgress, force) {
         loaded = null;  // whatever was decided about the previous (empty) cache no longer holds
         return open().then(function (cache) {
             var done = 0;
             return FILES.reduce(function (chain, url) {
                 return chain.then(function () {
                     return cache.match(url).then(function (hit) {
-                        if (hit) { done++; if (onProgress) onProgress(done / FILES.length); return; }
+                        if (hit && !force) { done++; if (onProgress) onProgress(done / FILES.length); return; }
                         return fetch(url, { cache: 'no-cache' }).then(function (res) {
                             if (!res.ok) throw new Error('HTTP ' + res.status + ' ' + url);
                             return cache.put(url, res);
@@ -112,8 +113,14 @@
         });
     }
 
-    function remove() {
+    // Drops the evaluated data, so that the next lookup reads the cache again
+    function forget() {
         loaded = null;
+        window.dpd_i2h = window.dpd_ebts = window.dpd_deconstructor = null;
+    }
+
+    function remove() {
+        forget();
         return window.caches ? caches.delete(CACHE) : Promise.resolve(false);
     }
 
@@ -122,30 +129,29 @@
     function revalidate() {
         if (!window.caches || navigator.onLine === false) return;
         open().then(function (cache) {
-            FILES.concat(EXTRA).forEach(function (url) {
-                cache.match(url).then(function (hit) {
+            return Promise.all(FILES.concat(EXTRA).map(function (url) {
+                return cache.match(url).then(function (hit) {
                     if (!hit) return;
-                    fetch(url, { cache: 'no-cache' }).then(function (res) {
-                        if (!res.ok) return;
+                    return fetch(url, { cache: 'no-cache' }).then(function (res) {
+                        if (!res.ok) throw new Error('HTTP ' + res.status + ' ' + url);
                         var tag = res.headers.get('etag');
                         if (tag && hit.headers.get('etag') === tag) return;
-                        cache.put(url, res);
-                    }).catch(function () {});
+                        // A full storage must not fail the check: it would download everything again on every page
+                        return cache.put(url, res).catch(function () {});
+                    });
                 });
-            });
+            }));
+        }).then(function () {
+            localStorage.setItem('dgOfflineChecked', String(Date.now()));
         }).catch(function () {});
     }
 
-    function inject(text) {
-        var el = document.createElement('script');
-        el.textContent = text;
-        document.head.appendChild(el);
-        // An inline script has run once appended: the element would keep the 6-10 MB source text in the page
-        // next to the objects it made.
-        el.remove();
+    // The files are `var dpd_i2h = {...}` with pure JSON after the "=": read as data, never run as a script,
+    // so whatever gets into them cannot execute here.
+    function readVar(text) {
+        window[/^\s*var (dpd_\w+)/.exec(text)[1]] = JSON.parse(text.slice(text.indexOf('{'), text.lastIndexOf('}') + 1));
     }
 
-    // Reads the cached files and evaluates them: they are plain `var dpd_i2h = {...}` literals.
     function load() {
         if (window.dpd_i2h && window.dpd_ebts) return Promise.resolve(true);
         // A failed attempt is not remembered: the first search before the download used to pin
@@ -157,7 +163,7 @@
             }));
         }).then(function (texts) {
             if (texts.some(function (t) { return !t; })) return false;
-            texts.forEach(inject);
+            texts.forEach(readVar);
             return true;
         }).catch(function () { return false; });
         return loaded;
@@ -317,7 +323,7 @@
         }
     }
 
-    function runDownload() {
+    function runDownload(force) {
         var btn = el('offline-dl-btn'), sub = el('offline-dl-sub');
         if (btn) { btn.disabled = true; btn.innerHTML = T.downloading + ' 0%'; }
         bubble(T.bubbleStart + ' 0%');
@@ -325,9 +331,9 @@
             var pct = Math.round(share * 100) + '%';
             if (btn) btn.innerHTML = T.downloading + ' ' + pct;
             bubble(T.bubbleStart + ' ' + pct);
-        }).then(function () {
+        }, force).then(function () {
             bubble(T.bubbleDone, 2500);
-            loaded = null;            // pick up the freshly cached files on the next lookup
+            forget();                 // pick up the freshly cached files on the next lookup
             precacheApp();            // not awaited: under dhamma.gift/dict/ the controller is the
                                       // main site's worker, which knows nothing about this message
             return state().then(paint);
@@ -358,7 +364,7 @@
             e.preventDefault();
             state().then(function (current) {
                 if (current === 'ready' && !link.classList.contains('offline-upd')) { bubble(T.bubbleHave, 2500); paint(current); return; }
-                runDownload();
+                runDownload(current === 'ready');
             });
         });
         var invite = el('dg-offline-invite');
@@ -407,7 +413,6 @@
         var last = 0;
         try { last = +localStorage.getItem('dgOfflineChecked') || 0; } catch (e) {}
         if (Date.now() - last < 864e5) return;
-        try { localStorage.setItem('dgOfflineChecked', String(Date.now())); } catch (e) {}
         revalidate();
     });
 })();

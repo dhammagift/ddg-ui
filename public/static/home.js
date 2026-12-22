@@ -36,29 +36,22 @@ var fontSizeDisplay = document.getElementById("font-size-display");
 let dpdResultsContent = "";
 let language;
 
-//// uri utils
-
-function getQueryVariable(variable) {
-    // The word may live in the path (/dukkha) instead of ?q= (see dictUrl in extra.js).
-    if (variable === 'q' && !new URLSearchParams(window.location.search).get('q') && window.dgPathWord) return window.dgPathWord;
-    var query = window.location.search.substring(1);
-    var vars = query.split('&');
-
-    for (var i = 0; i < vars.length; i++) {
-      var pair = vars[i].split('=');
-
-      if (pair[0] === variable) {
-        return decodeURIComponent(pair[1].replace(/\+/g, '%20'));
-      }
-    }
-}
-
 //// load state
+
+// A saved list or object (used by extra.js, ui.js, autopali.js too). A broken value gives the empty one passed in:
+// it used to stop the search itself.
+function readStored(key, empty) {
+    try {
+        const v = JSON.parse(localStorage.getItem(key));
+        if (v && typeof v === 'object' && Array.isArray(v) === Array.isArray(empty)) return v;
+    } catch (e) {}
+    return empty;
+}
 
 function loadToggleState(id) {
     var savedState = localStorage.getItem(id);
     if (savedState !== null) {
-        document.getElementById(id).checked = JSON.parse(savedState);
+        document.getElementById(id).checked = savedState === 'true';
     }
 }
 
@@ -349,5 +342,9 @@ searchBox.addEventListener("input", function() {
     window.dgSearchTyped = true; // autopali.js: the reader typed before it ran (a word page's own word does not count)
     let textInput = searchBox.value;
     let convertedText = uniCoder(textInput);
+    if (convertedText === textInput) return;
+    // Assigning the value sends the caret to the end: put it back after the letter just converted
+    const caret = uniCoder(textInput.slice(0, searchBox.selectionStart)).length;
     searchBox.value = convertedText;
+    searchBox.setSelectionRange(caret, caret);
 });

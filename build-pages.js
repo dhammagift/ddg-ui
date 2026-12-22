@@ -55,10 +55,10 @@ const SITE = 'https://dict.dhamma.gift/';
 // dg-node is the dictionary's home now (its build-dpd-dictionary.yml); the old PHP site's copy is no longer updated
 const DPD_DIR = process.env.DPD_DIR || '/var/www/dg-node-prod/public/overrides/js/standalone-dpd';
 
+// `var dpd_i2h = {...};` with pure JSON after the "=": read as data, never run (node's vm is not a sandbox)
 function loadDpd(file) {
-    const ctx = {};
-    require('vm').runInNewContext(fs.readFileSync(path.join(DPD_DIR, file), 'utf8').replace(/^var /gm, 'this.'), ctx);
-    return Object.values(ctx)[0];
+    const s = fs.readFileSync(path.join(DPD_DIR, file), 'utf8');
+    return JSON.parse(s.slice(s.indexOf('{'), s.lastIndexOf('}') + 1));
 }
 
 function meaningHead(word, i2h, ebts, ru, byLemma) {
@@ -161,7 +161,7 @@ function staticEntry(word, term, dpd, ru, images) {
 // and in how many suttas it stands; the project's rendering comes last.
 const refName = (r) => r.replace(/:.*$/, '').replace(/^pli-tv-/, '').replace(/^([a-z]+)(\d)/, (m, b, d) => b.toUpperCase() + ' ' + d);
 const mean2 = (txt, max) => { const r = txt.split(/,\s*/); let m = r[0], i = 1; while (i < r.length && (m + ', ' + r[i]).length <= max) m += ', ' + r[i++]; return m; };
-const cut = (raw, room) => { raw = raw.replace(/^[“"‘'«]+/, ''); return raw.length > room ? raw.slice(0, room - 1).replace(/\s+\S*$/, '') + '…' : raw; };
+const cut = (raw, room) => { room = Math.max(20, room); raw = raw.replace(/^[“"‘'«]+/, ''); return raw.length > room ? raw.slice(0, room - 1).replace(/\s+\S*$/, '') + '…' : raw; };
 // A word the Suttas use as an image for a term (any formula or none) (owner 2026-11-21: «а если будет метафора?»)
 function imageHead(word, images, ru) {
     const im = images[0], t = im.term, ref = im.refs.length ? refName(im.refs[0]) : '';
@@ -205,10 +205,7 @@ function termHead(word, term, ru) {
         : (ru ? (n === 1 ? ' — определение в сутте ' : ` — определение в ${n} суттах: `) : (n === 1 ? ' — defined in ' : ` — defined in ${n} suttas: `))) + list + ' — Dict.DG';
     const head = ru ? `Как ${vin ? 'Виная' : 'сутты'} сами определяют ${word} (${refs[0]}): «` : `How the ${vin ? 'Vinaya defines' : 'Suttas define'} ${word}, word for word (${refs[0]}): “`;
     const tail = (ru ? '» Перевод DG: ' : '” DG rendering: ') + mean + '.';
-    const room = 158 - head.length - tail.length;
-    const raw = c.definition.replace(/^[“"‘'«]+/, '');
-    const def = raw.length > room ? raw.slice(0, room - 1).replace(/\s+\S*$/, '') + '…' : raw;
-    return { title, desc: head + def + tail };
+    return { title, desc: head + cut(c.definition, 158 - head.length - tail.length) + tail };
 }
 
 function prerenderWords() {
@@ -216,18 +213,25 @@ function prerenderWords() {
         // not removed: a box without the data would delete 654 tracked pages on its next commit (f3-ultra)
         return console.warn('WARNING key-term pages NOT rebuilt (no mini-dictionary at ' + DPD_DIR + ', set DPD_DIR): w/ keeps the previous shell - rebuild where the data is before committing');
     }
+    // a word becomes a file name: one word, no path in it
+    const oneWord = (w) => !!w && !/[\s/\\]/.test(w);
     const words = JSON.parse(fs.readFileSync(path.join(ROOT, 'public', 'static', 'ui.js'), 'utf8').match(/const POPULAR = (\[.*?\]);/)[1])
-        .filter((w) => !w.includes(' '));
+        .filter(oneWord);
     const gl = fs.existsSync(path.join(DPD_DIR, 'dg-glossary.json')) ? JSON.parse(fs.readFileSync(path.join(DPD_DIR, 'dg-glossary.json'), 'utf8')).terms : [];
+    for (const t of gl) {  // an unfinished row of the owner's sheet must not stop the build
+        t.ru = t.ru || t.en || ''; t.en = t.en || t.ru;
+        if (t.canon && !t.canon.link) t.canon = null;
+    }
     // a glossary entry may name several words («andu, bandhana»): each one-word name gets the page
     const byTerm = new Map();
-    for (const t of gl) for (const w of (t.pali || '').split(/,\s*/)) if (w && !w.includes(' ') && !byTerm.has(w)) byTerm.set(w, t);
+    for (const t of gl) for (const w of (t.pali || '').split(/,\s*/)) if (oneWord(w) && !byTerm.has(w)) byTerm.set(w, t);
     const byImage = new Map();
-    for (const t of gl) for (const m of t.metaphors || []) if (m.text && !m.text.includes(' ')) byImage.set(m.text, [...(byImage.get(m.text) || []), { term: t, refs: m.refs || [], kind: m.kind || '' }]);
+    for (const t of gl) for (const m of t.metaphors || []) if (oneWord(m.text)) byImage.set(m.text, [...(byImage.get(m.text) || []), { term: t, refs: m.refs || [], kind: m.kind || '' }]);
     for (const [w, t] of byTerm) if (((t.canon && t.canon.definition) || (t.metaphors && t.metaphors.length) || (t.assada && t.assada.length)) && !words.includes(w)) words.push(w);
     for (const w of byImage.keys()) if (!words.includes(w)) words.push(w);
     const i2h = loadDpd('dpd_i2h.js');
     const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+    const built = []; // written only when every page is ready: a failure halfway leaves the old ones in place
     for (const [i, page] of PAGES.entries()) {
         const ru = i === 1;
         const ebts = loadDpd(ru ? 'ru/dpd_ebts.js' : 'dpd_ebts.js');
@@ -235,9 +239,8 @@ function prerenderWords() {
         for (const h of Object.keys(ebts)) { const l = h.replace(/\s+[\d.]+$/, ''); byLemma.set(l, [...(byLemma.get(l) || []), h]); }
         const shell = fs.readFileSync(page.file, 'utf8');
         const dir = path.join(path.dirname(page.file), 'w');
-        fs.rmSync(dir, { recursive: true, force: true });
-        fs.mkdirSync(dir);
-        let n = 0;
+        const files = [];
+        built.push({ dir, files });
         for (const word of words) {
             const term = byTerm.get(word);
             const dh = meaningHead(word, i2h, ebts, ru, byLemma);
@@ -253,18 +256,23 @@ function prerenderWords() {
             const links = `<link rel="canonical" href="${url(ru ? 'ru' : 'en')}">\n  <link rel="alternate" hreflang="en" href="${url('en')}">\n  `
                 + `<link rel="alternate" hreflang="ru" href="${url('ru')}">\n  <link rel="alternate" hreflang="x-default" href="${url('en')}">\n  `
                 + `<meta name="dg-prerendered" content="${esc(word)}">\n  `;
+            // functions, not strings: "$&" or "$1" in a definition would be read as a replacement pattern
             const out = shell
-                .replace(/<title>[^<]*<\/title>/, `<title>${esc(h.title)}</title>`)
-                .replace(/(<meta name="description" content=")[^"]*/, `$1${esc(h.desc)}`)
-                .replace(/(<meta property="og:url" content=")[^"]*/, `$1${url(ru ? 'ru' : 'en')}`)
-                .replace('<link rel="manifest"', links + st.ld + '<link rel="manifest"')
+                .replace(/<title>[^<]*<\/title>/, () => `<title>${esc(h.title)}</title>`)
+                .replace(/(<meta name="description" content=")[^"]*/, (m, a) => a + esc(h.desc))
+                .replace(/(<meta property="og:url" content=")[^"]*/, (m, a) => a + url(ru ? 'ru' : 'en'))
+                .replace('<link rel="manifest"', () => links + st.ld + '<link rel="manifest"')
                 .replace('<body data-screen="start"', '<body data-screen="entry"')
-                .replace('<h1 id="whead-word"></h1>', `<h1 id="whead-word">${esc(word)}</h1>`)
-                .replace('<div class="dpd-results" id="dpd-results"></div>', `<div class="dpd-results" id="dpd-results">${st.html}</div>`);
-            fs.writeFileSync(path.join(dir, word + '.html'), out, 'utf8');
-            n++;
+                .replace('<h1 id="whead-word"></h1>', () => `<h1 id="whead-word">${esc(word)}</h1>`)
+                .replace('<div class="dpd-results" id="dpd-results"></div>', () => `<div class="dpd-results" id="dpd-results">${st.html}</div>`);
+            files.push([word + '.html', out]);
         }
-        console.log('wrote ' + n + ' key-term pages in ' + path.relative(ROOT, dir));
+    }
+    for (const { dir, files } of built) {
+        fs.rmSync(dir, { recursive: true, force: true });
+        fs.mkdirSync(dir);
+        for (const [name, out] of files) fs.writeFileSync(path.join(dir, name), out, 'utf8');
+        console.log('wrote ' + files.length + ' key-term pages in ' + path.relative(ROOT, dir));
     }
     // The sitemap follows the pages it lists: hand-kept, it stayed at the first 348 words while the pages grew (2026-11-21)
     const listed = (d) => new Set(fs.readdirSync(d).filter((f) => f.endsWith('.html')).map((f) => f.slice(0, -5)));

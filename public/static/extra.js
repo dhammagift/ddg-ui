@@ -36,6 +36,14 @@ if ('serviceWorker' in navigator) {
 // from this very script's own resolved src rather than hardcoded, so it tracks wherever
 // the app is actually deployed. urlParams below folds this in, so every existing
 // urlParams.get('q') call site just works, whichever way the word arrived.
+function decodeWord(s) {
+    try { return decodeURIComponent(s); } catch (e) { return s; } // a cut link (/%E0%A4) must not stop the whole script
+}
+// ".." is not a path segment, and the app's local server takes a name with a dot (sn56.11) for a file: those stay ?q=
+function fitsPath(word) {
+    return !!word && !/[/.]/.test(word);
+}
+
 let pathWord = (function () {
     if (new URLSearchParams(window.location.search).get('q')) return null; // ?q= already wins
 
@@ -52,14 +60,13 @@ let pathWord = (function () {
         : window.location.pathname.replace(/^\//, '');
     rest = rest.replace(/^(ru|th)(\/|$)/, '').replace(/^\/+|\/+$/g, '');
 
-    return (rest && !rest.includes('/')) ? decodeURIComponent(rest) : null;
+    return (rest && !rest.includes('/')) ? decodeWord(rest) : null;
 })();
 
 // Every "new URLSearchParams(window.location.search)" below goes through this instead,
 // so a clean-path word (pathWord, computed above) reads back as q= too.
 // The dictionary's own address for a word: the word as a clean path (/dukkha, /dict/dukkha),
-// ?lang=ru for Russian, other parameters kept. A word with "/" in it can't be a path segment,
-// so that one stays ?q=.
+// ?lang=ru for Russian, other parameters kept. A word that can't be a path segment (fitsPath) stays ?q=.
 function dictUrl(word) {
     const params = new URLSearchParams(window.location.search);
     params.delete('q');
@@ -67,8 +74,8 @@ function dictUrl(word) {
     if (window.isRu) params.set('lang', 'ru');
     let path = getAppBase();
     if (word) {
-        if (word.includes('/')) params.set('q', word);
-        else path += encodeURIComponent(word);
+        if (fitsPath(word)) path += encodeURIComponent(word);
+        else params.set('q', word);
     }
     const qs = params.toString();
     return path + (qs ? '?' + qs : '');
@@ -82,7 +89,7 @@ function currentDictWord() {
     const base = getAppBase();
     let rest = window.location.pathname.startsWith(base) ? window.location.pathname.slice(base.length) : '';
     rest = rest.replace(/^(ru|th)(\/|$)/, '').replace(/^\/+|\/+$/g, '');
-    return (rest && !rest.includes('/')) ? decodeURIComponent(rest) : null;
+    return (rest && !rest.includes('/')) ? decodeWord(rest) : null;
 }
 
 function getUrlParams() {
@@ -131,10 +138,13 @@ function getUrlParams() {
   // An old-style ?q= word moves into the path (/dukkha), the same address a search produces.
   let shownPath = window.location.pathname.replace(/\/(ru|th)(\/|$)/, '/').replace(/\/\//g, '/') || '/';
   const qWord = params.get('q');
-  if (qWord && !qWord.includes('/') && shownPath === getAppBase()) {
+  if (fitsPath(qWord) && shownPath === getAppBase()) {
     shownPath = getAppBase() + encodeURIComponent(qWord);
     params.delete('q');
     pathWord = qWord;
+  } else if (pathWord && !fitsPath(pathWord)) {
+    shownPath = getAppBase();
+    params.set('q', pathWord);
   }
   window.dgPathWord = pathWord;
   const qs = params.toString();
@@ -165,7 +175,7 @@ if (isPWA) {
     if (!siteLanguage) {
         const currentPath = window.location.pathname;
         
-        if (currentPath.includes('/ru/')) {
+        if (window.isRu) {
             siteLanguage = 'ru';
         } else if (currentPath.includes('/th/')) {
             siteLanguage = 'th';
@@ -184,11 +194,11 @@ if (isPWA) {
     // Делаем редирект с сохранением всех параметров (кроме source=pwa) и хэша
     const base = getAppBase();
     const basePath = base.replace(/\/$/, '');  // strip trailing slash for concatenation
-    if (siteLanguage === 'ru' && !currentPath.match(/\/ru(\/|$)/)) {
+    if (siteLanguage === 'ru' && !window.isRu) { // isRu, not the path: /ru/ is already masked out of it
         window.location.href = `${basePath}/ru/${queryString}${currentHash}`;
     } else if (siteLanguage === 'th' && !currentPath.match(/\/th(\/|$)/)) {
         window.location.href = `${basePath}/th/${queryString}${currentHash}`;
-    } else if (siteLanguage === 'en' && currentPath.match(/\/(ru|th)(\/|$)/)) {
+    } else if (siteLanguage === 'en' && (window.isRu || currentPath.match(/\/th(\/|$)/))) {
         window.location.href = `${base}${queryString}${currentHash}`;
     }
 }
@@ -289,6 +299,7 @@ function toggleThemeProgrammatically() {
 //установка фокуса в инпуте по нажатию / 
 document.addEventListener('keydown', function(event) {
     // Проверяем именно символ / (код 191 или Slash)
+    if (event.ctrlKey || event.metaKey || event.altKey || event.target.closest?.('textarea, [contenteditable]')) return;
     if (event.key === '/' || event.code === 'Slash') {
         // Ищем все возможные инпуты
         const inputs = document.querySelectorAll(
@@ -490,8 +501,8 @@ function changeLanguage(lang) {
   // The word stays in the path (/ru/dukkha), so the other language opens the same entry.
   const word = currentDictWord();
   url.searchParams.delete('q');
-  url.pathname = (lang === 'ru' ? base + 'ru/' : base) + (word && !word.includes('/') ? encodeURIComponent(word) : '');
-  if (word && word.includes('/')) url.searchParams.set('q', word);
+  url.pathname = (lang === 'ru' ? base + 'ru/' : base) + (fitsPath(word) ? encodeURIComponent(word) : '');
+  if (word && !fitsPath(word)) url.searchParams.set('q', word);
   // The target language decides ?lang= (a leftover lang=ru would bounce English straight back).
   if (lang === 'ru') url.searchParams.set('lang', 'ru'); else url.searchParams.delete('lang');
   const siteLanguage = lang === 'ru' ? 'ru' : 'en';
@@ -525,10 +536,7 @@ function updateLink(el, baseUrl) {
   let query = searchBoxForFooter?.value?.trim() || '';
 
   // если инпут пуст — берём из URL
-  if (!query) {
-    const params = new URLSearchParams(window.location.search);
-    query = params.get('q') || '';
-  }
+  if (!query) query = currentDictWord() || '';
 
   const url = new URL(baseUrl);
   url.searchParams.set('q', query);
@@ -540,6 +548,7 @@ function updateLink(el, baseUrl) {
 // The six other dictionaries are only filled after a successful DPD hit, so without this they
 // would keep showing the PREVIOUS word offline. Was the else-branch below, now shared with it.
 function clearExternalSlots() {
+    lastSanskritQuery = ''; // a Sanskrit answer still on its way is dropped, and the same word asks again
     ['tripitaka', 'gandhari', 'pts', 'buddhadust', 'wisdomlib'].forEach((code) => {
         const slot = document.getElementById('ext-slot-' + code);
         const c = slot ? slot.querySelector('.ext-dict-content') : null;
@@ -581,10 +590,14 @@ function escHtml(s) {
 // Third-party HTML (dpdict.net, Cologne) goes into the page: parsed in an inert document (no script
 // runs, no image loads), then elements that can run code, on* handlers and javascript:/data: links
 // are taken out. DPD itself uses none of them (no inline handlers, no scripts in its entries).
-const UNSAFE_TAGS = 'script,iframe,frame,frameset,object,embed,link,meta,base,form,template,noscript,animate,set';
+const UNSAFE_TAGS = 'script,iframe,frame,frameset,object,embed,link,meta,base,form,template,noscript,style,math,noembed,noframes,xmp,plaintext';
+// DPD draws its button icons with svg. Only shapes stay in it: any other element there (style, title, foreignObject...)
+// can make the browser read the cleaned text differently when it goes into the page.
+const SVG_SHAPES = /^(svg|g|path|circle|ellipse|rect|line|polyline|polygon)$/;
 function sanitizeHtml(html) {
     const doc = new DOMParser().parseFromString(String(html), 'text/html');
     doc.querySelectorAll(UNSAFE_TAGS).forEach((n) => n.remove());
+    doc.querySelectorAll('svg *').forEach((n) => { if (!SVG_SHAPES.test(n.localName)) n.remove(); });
     doc.querySelectorAll('a[target="_blank"]').forEach((a) => a.setAttribute('rel', 'noopener')); // explicit, not left to the browser
     for (const el of doc.body.querySelectorAll('*')) {
         for (const a of Array.from(el.attributes)) {
@@ -654,7 +667,7 @@ async function renderOffline(query, resultsContainer, summaryContainer, seq) {
         resultsContainer.innerHTML = note(ru ? 'Нет в офлайн-словаре' : 'Not in the offline dictionary');
     } else {
         if (seq !== searchSeq) return true;
-        resultsContainer.innerHTML = entry;
+        resultsContainer.innerHTML = sanitizeHtml(entry);
     }
     markDpdOffline(true);
     if (typeof window.applyNiggahita === 'function') window.applyNiggahita();
@@ -1118,6 +1131,8 @@ if (installLink) {
 document.addEventListener('click', function(event) {
     const pane = event.target.closest('#dpd-pane');
     if (!pane) return;
+    // a link or a button does its own thing, and selecting text is not a click on a sutta
+    if (event.target.closest('a, button') || String(window.getSelection()).trim()) return;
 
     let suttaCode = '';
     let sParam = '';
@@ -1134,12 +1149,15 @@ document.addEventListener('click', function(event) {
         // Логика для обычного текста: точное слово под курсором
         let wordUnderCursor = "";
         
-        if (document.caretRangeFromPoint) {
-            const range = document.caretRangeFromPoint(event.clientX, event.clientY);
-            if (range && range.startContainer.nodeType === Node.TEXT_NODE) {
-                const text = range.startContainer.textContent;
-                const offset = range.startOffset;
-                
+        // caretPositionFromPoint: Firefox
+        const range = document.caretRangeFromPoint ? document.caretRangeFromPoint(event.clientX, event.clientY)
+            : document.caretPositionFromPoint && document.caretPositionFromPoint(event.clientX, event.clientY);
+        if (range) {
+            const node = range.startContainer || range.offsetNode;
+            if (node && node.nodeType === Node.TEXT_NODE) {
+                const text = node.textContent;
+                const offset = range.startContainer ? range.startOffset : range.offset;
+
                 const start = text.lastIndexOf(' ', offset) + 1;
                 let end = text.indexOf(' ', offset);
                 if (end === -1) end = text.length;
@@ -1426,7 +1444,7 @@ document.addEventListener('click', (e) => {
             content.style.display = isHidden ? 'block' : 'none';
             icon.textContent = isHidden ? '▼' : '▶';
             
-            let states = JSON.parse(localStorage.getItem('sanskritDictStates') || '{}');
+            let states = readStored('sanskritDictStates', {});
             states[code] = !isHidden; 
             localStorage.setItem('sanskritDictStates', JSON.stringify(states));
         }
@@ -1438,13 +1456,13 @@ document.addEventListener('click', (e) => {
 function saveDictOrder(parentElement) {
     const wrappers = parentElement.querySelectorAll('.sanskrit-dict-wrapper');
     const newOrder = Array.from(wrappers).map(w => w.dataset.dictcode);
-    let saved = JSON.parse(localStorage.getItem('sanskritDictOrder') || '[]');
+    let saved = readStored('sanskritDictOrder', []);
     const updatedOrder = [...new Set([...newOrder, ...saved])];
     localStorage.setItem('sanskritDictOrder', JSON.stringify(updatedOrder));
 }
 
 function runSanskritSearch() {
-    const extStates = JSON.parse(localStorage.getItem('extDictStates') || '{}');
+    const extStates = readStored('extDictStates', {});
     if (extStates['sanskrit'] === true) return;
 
     const searchInput = document.getElementById('search-box');
@@ -1474,9 +1492,10 @@ function highlightQuery(html, query) {
     div.innerHTML = sanitizeHtml(html); // a detached div still loads <img onerror>: sanitize first
     
     const SEP = '[\\-\\.\\–\\—\\―\\~\\s]*';
-    const chars = query.split('').map(c =>
-        /[-–—―~]/.test(c) ? '[\\-–—―~]+' : c.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
-    );
+    // Letters only: SEP between them already covers the query's own dashes and spaces, and two repeats side by side
+    // hang the tab on a long row of dashes
+    const chars = query.replace(/[-.–—―~\s]/g, '').split('').map(c => c.replace(/[*+?^${}()|[\]\\]/g, '\\$&'));
+    if (!chars.length) return div.innerHTML;
     const regex = new RegExp(`(${chars.join(SEP)})`, 'gi');
     
     function traverse(node) {
@@ -1564,7 +1583,7 @@ async function fetchSanskrit(query, isFallback = false, originalQuery = '') {
 
     if (!slot) return;
 
-    const extStates = JSON.parse(localStorage.getItem('extDictStates') || '{}');
+    const extStates = readStored('extDictStates', {});
     if (extStates['sanskrit'] === true) return;
 
     slot.style.display = 'block';
@@ -1600,6 +1619,7 @@ async function fetchSanskrit(query, isFallback = false, originalQuery = '') {
         } else {
             const url = `https://www.sanskrit-lexicon.uni-koeln.de/scans/awork/apidev/api1/salt_multidict.php?key=${encodeURIComponent(query)}&input=roman&output=roman`;
             const response = await fetch(url);
+            if (query !== lastSanskritQuery) return; // a newer word has taken the block
 
             if (!response.ok) {
                 const msgError = isRu
@@ -1619,16 +1639,17 @@ async function fetchSanskrit(query, isFallback = false, originalQuery = '') {
             data = text ? JSON.parse(text) : { dicts: {} };
             if (sanskritApiCache.size >= SANSKRIT_CACHE_MAX) sanskritApiCache.delete(sanskritApiCache.keys().next().value);
             sanskritApiCache.set(cacheKey, data);
+            if (query !== lastSanskritQuery) return;
         }
 
         let htmlContent = '';
         let hasResults = false;
 
-        const dictStates = JSON.parse(localStorage.getItem('sanskritDictStates') || '{}');
+        const dictStates = readStored('sanskritDictStates', {});
 
         if (data.dicts && Object.keys(data.dicts).length > 0) {
             const availableCodes = Object.keys(data.dicts);
-            let savedOrder = JSON.parse(localStorage.getItem('sanskritDictOrder') || '[]');
+            let savedOrder = readStored('sanskritDictOrder', []);
 
             const nameCounts = {};
             availableCodes.forEach(code => {
@@ -1709,6 +1730,7 @@ async function fetchSanskrit(query, isFallback = false, originalQuery = '') {
 
     } catch (error) {
         console.error("Sanskrit error:", error);
+        if (query !== lastSanskritQuery) return;
         const msgNetworkError = isRu
             ? 'Не удалось загрузить данные санскрита из-за ошибки сети.'
             : 'Failed to load Sanskrit data due to a network error.';
@@ -1728,7 +1750,7 @@ document.addEventListener('click', function(e) {
     e.preventDefault();
     e.stopImmediatePropagation();
 
-    let states = JSON.parse(localStorage.getItem('sanskritDictStates') || '{}');
+    let states = readStored('sanskritDictStates', {});
     const headers = document.querySelectorAll('.sanskrit-dict-header');
 
     let anyOpen = false;
@@ -1855,17 +1877,7 @@ async function fetchFromBackend(query, currentLang, tryFallback = true) {
 
 
 document.addEventListener('DOMContentLoaded', () => {
-    const searchForm = document.getElementById('search-form');
-    const searchBox = document.getElementById('search-box');
-
-    if (searchForm) {
-        searchForm.addEventListener('submit', (e) => {
-            e.preventDefault();
-            if (searchBox && searchBox.value) {
-                handleClientSearch(searchBox.value);
-            }
-        });
-    }
+    const searchBox = document.getElementById('search-box'); // the form's submit: window.handleFormSubmit below
 
     const urlParams = getUrlParams();
     const initialQuery = urlParams.get('q');
@@ -2014,7 +2026,7 @@ function createDpdSlot() {
 
 // Единый менеджер внешних словарей
 function _initExtSlots(extContainer) {
-    const extStates = JSON.parse(localStorage.getItem('extDictStates') || '{}');
+    const extStates = readStored('extDictStates', {});
     let statesChanged = false;
     for (const code of ['tripitaka', 'gandhari', 'pts', 'wisdomlib']) {
         if (!(code in extStates)) { extStates[code] = true; statesChanged = true; }
@@ -2023,7 +2035,7 @@ function _initExtSlots(extContainer) {
     if (!( 'buddhadust' in extStates )) { extStates['buddhadust'] = false; statesChanged = true; }
     if (statesChanged) localStorage.setItem('extDictStates', JSON.stringify(extStates));
 
-    const savedSlotOrder = JSON.parse(localStorage.getItem('extDictsOrder') || '[]');
+    const savedSlotOrder = readStored('extDictsOrder', []);
     let finalSlotOrder = savedSlotOrder.filter(d => EXTERNAL_DICTS_ORDER.includes(d));
     EXTERNAL_DICTS_ORDER.forEach(d => { if (!finalSlotOrder.includes(d)) finalSlotOrder.push(d); });
 
@@ -2257,12 +2269,14 @@ async function appendBuddhadust(query) {
     const container = document.getElementById('ext-slot-buddhadust');
     if (!container) return;
     const contentDiv = container.querySelector('.ext-dict-content') || container;
+    const seq = searchSeq;
     const ru = window.isRu;
     const note = (cls, text) => `<div class="${cls}" style="padding: 15px;">${text}</div>`;
     contentDiv.innerHTML = note('text-muted', ru ? 'Ищем в Buddhadust…' : 'Searching Buddhadust…');
 
     try {
         const { list, norm } = await getBuddhadustIndex();
+        if (seq !== searchSeq) return;
         const normalizedQuery = norm(query);
         let exactLink = null;
         const matches = [];
@@ -2293,6 +2307,7 @@ async function appendBuddhadust(query) {
         }
     } catch (e) {
         console.error("Buddhadust failed to load:", e);
+        if (seq !== searchSeq) return;
         contentDiv.innerHTML = note('text-danger', ru ? 'Ошибка загрузки словаря.' : 'Could not load the dictionary.');
     }
 }
@@ -2345,7 +2360,7 @@ document.addEventListener('click', (e) => {
             icon.textContent = isHidden ? '▼' : '▶';
 
             if (dictCode && !header.dgNoSave) {
-                let states = JSON.parse(localStorage.getItem('extDictStates') || '{}');
+                let states = readStored('extDictStates', {});
                 states[dictCode] = !isHidden;
                 if (dictCode === 'buddhadust') localStorage.setItem('buddhadustChosen', '1');
                 localStorage.setItem('extDictStates', JSON.stringify(states));
@@ -2431,7 +2446,7 @@ addEventListener('hashchange', focusDictFromHash);
 function renderExtDictHeader(dictCode, title, targetUrl, extraRightHtml = '') {
     const linkHtml = `<a href="${targetUrl || '#'}" class="ext-dict-open-link" target="_blank" rel="noopener"${targetUrl ? '' : ' style="visibility:hidden;"'} onclick="event.stopPropagation();" title="${getUiText('openInNewTab')}"><img src="static/open-link.svg" class="ext-dict-open-icon"></a>`;
 
-    const states = JSON.parse(localStorage.getItem('extDictStates') || '{}');
+    const states = readStored('extDictStates', {});
     const isCollapsed = states[dictCode] === true;
     const icon = isCollapsed ? '▶' : '▼';
     const displayStyle = isCollapsed ? 'none' : 'block';
@@ -2499,7 +2514,7 @@ function moveSanskritDict(btn, isUp) {
 
 // ======== HISTORY MANAGEMENT (moved from home.js) ========
 function addToHistory(word) {
-    let historyList = JSON.parse(localStorage.getItem("history-list")) || [];
+    let historyList = readStored("history-list", []);
     const index = historyList.indexOf(word);
     if (index !== -1) historyList.splice(index, 1);
     historyList.unshift(word);
@@ -2517,7 +2532,7 @@ function addToHistory(word) {
 function populateHistoryBody() {
     const historyListPane = document.getElementById("history-list-pane");
     if (!historyListPane) return;
-    let historyList = JSON.parse(localStorage.getItem("history-list")) || [];
+    let historyList = readStored("history-list", []);
     const ul = document.createElement("ul");
     ul.id = "history-list";
     historyList.forEach(item => {
@@ -2532,8 +2547,8 @@ function populateHistoryBody() {
 function toggleClearHistoryButton() {
     const btn = document.getElementById("clear-history-button");
     if (!btn) return;
-    const historyList = JSON.parse(localStorage.getItem("history-list")) || [];
-    const favList = JSON.parse(localStorage.getItem("fav-list")) || [];
+    const historyList = readStored("history-list", []);
+    const favList = readStored("fav-list", []);
     btn.style.display = historyList.length === 0 && favList.length === 0 ? "none" : "inline-block";
 }
 

@@ -8,11 +8,11 @@
     : { fav: 'Add to favorites', unfav: 'Remove from favorites', copied: 'Copied', linkCopied: 'Link copied', noFav: 'nothing yet', noHist: 'nothing yet', removeHist: 'Remove from history' };
   const mobile = () => matchMedia('(max-width: 767.98px)').matches;
   const $ = (id) => document.getElementById(id);
-  const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
+  const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 
-  const getHist = () => JSON.parse(localStorage.getItem('history-list') || '[]');
+  const getHist = () => readStored('history-list', []);
   const setHist = (l) => localStorage.setItem('history-list', JSON.stringify(l));
-  const getFav = () => JSON.parse(localStorage.getItem('fav-list') || '[]');
+  const getFav = () => readStored('fav-list', []);
   const setFav = (l) => localStorage.setItem('fav-list', JSON.stringify(l));
   const currentWord = () => ($('search-box')?.value || '').trim();
   const notify = (t) => typeof showBubbleNotification === 'function' && showBubbleNotification(t);
@@ -91,8 +91,8 @@
   const dgGlossKey = (w) => String(w || '').trim().toLowerCase().replace(/ṃ/g, 'ṁ');
   // From the downloaded dictionary when it is there (offline-dpd.js keeps it in Cache Storage «ddg-dict»), else
   // from dhamma.gift (owner 2026-11-14: on the phone when downloaded, from the server otherwise)
-  const dgJson = (url) => (window.caches ? caches.match(url) : Promise.resolve(null))
-    .then((r) => r || fetch(url)).then((r) => r.json());
+  const dgJson = (url) => (window.caches ? caches.match(url).catch(() => null) : Promise.resolve(null))
+    .then((r) => r || fetch(url)).then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
   function loadDgGloss() {
     if (!dgGloss) dgGloss = dgJson(DG_ORIGIN + '/assets/js/standalone-dpd/dg-glossary.json').then((d) => {
       const m = new Map(), img = new Map(), defOf = new Map();
@@ -120,7 +120,7 @@
       look.label = (k, fallback) => ((d.labels || {})[k] || {})[isRu ? 'ru' : 'en'] || fallback;
       look.hasForms = hasForms;
       return look;
-    }).catch(() => () => undefined);
+    }).catch(() => { dgGloss = null; return () => undefined; }); // the next word tries again
     return dgGloss;
   }
   async function updateDgGloss(word) {
@@ -163,7 +163,7 @@
         // a special definition (ariyassa vinaye...) says so by its Pali phrase instead of «Defined in» (as in the reader)
         (links ? `<div class="dg-gloss-def"><span>${e.kind ? `<i>${esc(e.kind)}</i>:` : (isRu ? 'Определение в:' : 'Defined in:')}</span>${links}</div>` : '');
       // one collapsed line - label, how many, a preview - that opens to each item with its kind and suttas
-      const block = (label, items, prev) => items.length ? `<details class="dg-gloss-meta"><summary><i>${label}</i> <span class="dg-gloss-n">${items.length}</span> ` +
+      const block = (label, items, prev) => items.length ? `<details class="dg-gloss-meta"><summary><i>${esc(label)}</i> <span class="dg-gloss-n">${items.length}</span> ` +
         (prev ? `<span class="dg-gloss-prev">${esc(items.map((x) => x.text).join(', '))}</span>` : '') + '</summary>' +
         items.map((x) => `<div class="dg-gloss-def"><span><i>${esc(lab(x.kind, x.kind))}</i> <b>${esc(x.text)}</b></span>${segLinks(x.refs || [])}</div>`).join('') + '</details>' : '';
       // «ko assādo, ko ādīnavo, kiṁ nissaraṇaṁ» (owner 2026-11-21: a kind of definition), then the metaphors with their images
@@ -240,7 +240,7 @@
       if (!dgStatsCache.has(word)) {
         // metaOnly=1: just the counts (a few hundred bytes instead of the whole first page of
         // results); a server that does not know it yet sends the full answer, read the same way.
-        const url = `https://dhamma.gift/search?q=${encodeURIComponent(word)}&fast=1&metaOnly=1`;
+        const url = `${DG_ORIGIN}/search?q=${encodeURIComponent(word)}&fast=1&metaOnly=1`;
         dgStatsCache.set(word, fetch(url).then((res) => {
           if (!res.ok) throw new Error('dg-stats: bad response');
           return res.json();
@@ -369,8 +369,22 @@
     window.dgSpeak(w).then(ok => { if (ok) done(300); else { dpdSpeak(w); done(2500); } })
       .catch(() => { dpdSpeak(w); done(2500); });
   };
-  window.copyWord = () => { const w = currentWord(); if (w) navigator.clipboard.writeText(w).then(() => notify(T.copied)); };
-  window.copyLink = () => navigator.clipboard.writeText(location.href).then(() => notify(T.linkCopied));
+  // The Clipboard API is missing over http and may be refused in a frame or a WebView: then the old way
+  function copyOld(text) {
+    const ta = document.createElement('textarea');
+    ta.value = text; ta.style.cssText = 'position:fixed;top:0;opacity:0';
+    B.append(ta); ta.select();
+    const ok = document.execCommand('copy');
+    ta.remove();
+    return ok;
+  }
+  async function copyText(text, done) {
+    let ok = true;
+    try { await navigator.clipboard.writeText(text); } catch (e) { ok = copyOld(text); }
+    if (ok) notify(done);
+  }
+  window.copyWord = () => { const w = currentWord(); if (w) copyText(w, T.copied); };
+  window.copyLink = () => copyText(location.href, T.linkCopied);
 
   // ---- history rail / panels --------------------------------------------
   window.histToggle = function () {

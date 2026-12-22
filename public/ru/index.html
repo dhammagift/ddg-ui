@@ -37,6 +37,15 @@
 
 <body data-screen="start" data-hist="on">
 <script>
+  // Site data blocked (a private window, a frame): reading localStorage throws and every script below would stop
+  // at its first use of it. An in-memory stand-in: the page works, nothing is remembered.
+  try { localStorage.length; } catch (e) {
+    var mem = {};
+    Object.defineProperty(window, 'localStorage', { configurable: true, value: {
+      getItem: function (k) { return Object.prototype.hasOwnProperty.call(mem, k) ? mem[k] : null; },
+      setItem: function (k, v) { mem[k] = String(v); }, removeItem: function (k) { delete mem[k]; }, clear: function () { mem = {}; }
+    } });
+  }
   // Apply saved theme/rail state before first paint (avoids flash)
   try {
     // dark, light or auto (the default: follows the system, like Dhamma.Gift)
@@ -241,15 +250,15 @@
 
 <div id="bubbleNotification" class="bubble-notification"></div>
 
-<script src="static/home.js?v=ui21"></script>
+<script src="static/home.js?v=ui22"></script>
 <script src="static/dpd.js?v=tts3" defer></script>
-<script src="static/autopali.js?v=ui8" defer></script>
-<script src="static/offline-dpd.js?v=ui35"></script>
+<script src="static/autopali.js?v=ui9" defer></script>
+<script src="static/offline-dpd.js?v=ui36"></script>
 <script src="static/dg-logo.js?v=ui28"></script>
-<script src="static/extra.js?v=ui44"></script>
+<script src="static/extra.js?v=ui45"></script>
 <script src="static/sorter.js" defer></script>
 <script src="static/openDicts.js?v=ui27" defer></script>
-<script src="static/ui.js?v=ui18m"></script>
+<script src="static/ui.js?v=ui18n"></script>
 <script src="static/dg-site.js?v=ui21"></script>
 </body>
 

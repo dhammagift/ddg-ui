@@ -153,7 +153,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     var minLengthForSearch = 3;
 
                     // 1. Берем общую историю (ключ должен быть "history-list")
-                    var history = JSON.parse(localStorage.getItem("history-list")) || [];
+                    var history = readStored("history-list", []);
 
                     // 2. Если поле пустое — показываем всю историю
                     if (!lastTerm) {
