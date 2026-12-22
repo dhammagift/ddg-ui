@@ -6,9 +6,10 @@
 // without it the worker's scope was /static/ and it controlled no navigation at all — offline the
 // app did not open at all.
 const CACHE_NAME = 'ddg-pwa-v18';
-// The offline mini-dictionary lives in its own bucket (offline-dpd.js). activate() must not sweep
-// it away, or updating this worker would silently delete a ~15 MB download.
-const KEEP_CACHES = ['ddg-dict'];
+// Only this worker's own old caches are swept. The offline mini-dictionary has its own bucket ('ddg-dict',
+// offline-dpd.js), and under dhamma.gift/dict/ the origin is shared with the site, whose offline pages ('dg-shell-…')
+// every Dictionary update used to delete.
+const OWN_CACHE = /^(ddg|dpd)-pwa-/;
 
 const BASE = new URL('./', self.registration.scope).pathname.replace(/static\/$/, '');
 const SHELL_EN = BASE;
@@ -117,12 +118,12 @@ self.addEventListener('message', (event) => {
   );
 });
 
-// Drop every cache that is neither the current one nor a bucket we deliberately keep.
+// Drop this worker's previous caches.
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
       .then((keys) => Promise.all(
-        keys.filter((k) => k !== CACHE_NAME && KEEP_CACHES.indexOf(k) === -1).map((k) => caches.delete(k))
+        keys.filter((k) => k !== CACHE_NAME && OWN_CACHE.test(k)).map((k) => caches.delete(k))
       ))
       .then(() => self.clients.claim())
   );
