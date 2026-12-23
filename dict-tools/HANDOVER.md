@@ -127,4 +127,4 @@
 
 **Признаки смысла внутри рамки katama … vuccati:** в определяющей части есть личный глагол (-ati/-anti, -eti/-enti); причина или происхождение (paṭicca, -paccayā, -ja); ограничитель-признак (-dhamma, sāsavaṁ upādāniyaṁ sn22.48:2.2, kāyikaṁ/cetasikaṁ dn22:18.19–18.22); сценарий действия после idha … (это описание практики, смотреть по месту).
 
-Проверка цитат: HTML страниц dhamma.gift теперь собирается в браузере, сегментов в нём нет. Брать JSON: `https://dhamma.gift/api/text/<sid>` → segments[].segment / root_text.
+Проверка цитат: `https://dhamma.gift/<sid>?lang=en`, строка `<span id="<сегмент без sid, напр. 11.3>"><span class="pli-lang…">`; или JSON `https://dhamma.gift/api/text/<sid>` → segments[].segment (полный id) / root_text.
