@@ -52,6 +52,13 @@
     var th = localStorage.getItem('theme');
     if (th === 'dark' || (th !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)) document.body.classList.add('dark-mode');
     if (localStorage.getItem('desktopHistoryHidden') === 'true') document.body.dataset.hist = 'off';
+    // The page zoom before the first paint, the same sum as home.js fontScale(): set at the end of the load, it moved the field
+    // under the finger of a reader already typing.
+    if (window.CSS && CSS.supports && CSS.supports('zoom', '1.5')) {
+      var z = Math.min(1.5, Math.max(0.7, Math.round((parseFloat(localStorage.getItem('fontSize')) || 16.5) / 1.5) / 10));
+      document.documentElement.style.zoom = z;
+      document.documentElement.style.setProperty('--dg-zoom', z);
+    }
     // A word in the address (?q=word, /word, /ru/word, /dict/ru/word): the entry screen from the first paint,
     // not the start screen for the second or so until the scripts run.
     var wp = location.pathname.replace(/^\/dict(?=\/|$)/, '').replace(/^\/(ru|th)(?=\/|$)/, '');
@@ -68,7 +75,7 @@
     <span class="wm-lang" title="Switch language">Pāḷi → En/Ru</span>
   </a>
 
-  <form class="shell" id="search-form">
+  <form class="shell" id="search-form" onsubmit="window.dgEarlySubmit=1;return false">
     <input class="search-box" type="search" name="search" id="search-box" placeholder="kacchapā, kacchapaa, tortoise"
       aria-label="Pāḷi word, Velthuis or English" value="" autocomplete="off" inputmode="text" autocapitalize="off" autofocus>
     <button class="clr" type="button" title="Clear" onclick="var s=document.getElementById('search-box');s.value='';s.focus()"><i class="gi i-fa-xmark"></i></button>
@@ -255,10 +262,10 @@
 <script src="static/autopali.js?v=ui9" defer></script>
 <script src="static/offline-dpd.js?v=ui36"></script>
 <script src="static/dg-logo.js?v=ui28"></script>
-<script src="static/extra.js?v=ui45"></script>
+<script src="static/extra.js?v=ui46"></script>
 <script src="static/sorter.js" defer></script>
 <script src="static/openDicts.js?v=ui27" defer></script>
-<script src="static/ui.js?v=ui18n"></script>
+<script src="static/ui.js?v=ui18o"></script>
 <script src="static/dg-site.js?v=ui21"></script>
 </body>
 

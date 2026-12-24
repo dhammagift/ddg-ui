@@ -5,7 +5,7 @@
 // same files also run under dhamma.gift/dict/. The page registers with an explicit scope (extra.js);
 // without it the worker's scope was /static/ and it controlled no navigation at all — offline the
 // app did not open at all.
-const CACHE_NAME = 'ddg-pwa-v18';
+const CACHE_NAME = 'ddg-pwa-v19';
 // Only this worker's own old caches are swept. The offline mini-dictionary has its own bucket ('ddg-dict',
 // offline-dpd.js), and under dhamma.gift/dict/ the origin is shared with the site, whose offline pages ('dg-shell-…')
 // every Dictionary update used to delete.

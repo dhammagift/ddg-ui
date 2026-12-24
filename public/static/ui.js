@@ -123,6 +123,8 @@
     }).catch(() => { dgGloss = null; return () => undefined; }); // the next word tries again
     return dgGloss;
   }
+  // asked for with the first letter typed: it came after the DPD answer and pushed what was being read down
+  $('search-box')?.addEventListener('input', loadDgGloss, { once: true });
   async function updateDgGloss(word) {
     let box = $('dg-gloss');
     const meta = document.querySelector('#s-entry .meta');

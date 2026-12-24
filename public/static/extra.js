@@ -683,7 +683,7 @@ async function handleClientSearch(rawQuery, opts) {
     updateDocumentTitle(query);
 
     const searchBox = document.getElementById('search-box');
-    if (searchBox && searchBox.value !== query) {
+    if (searchBox && searchBox.value !== query && !(opts && opts.keepBox)) {
         searchBox.value = query;
     }
 
@@ -991,7 +991,9 @@ setOneButtonToggleDefault();
 
 // Инициализация - устанавливаем начальное значение из URL
   const urlParams = getUrlParams();
-  searchBoxForFooter.value = urlParams.get('q') || '';
+  // What the reader typed while the page was still loading stays (a slow line: "dukkhasamudaya" became "amudaya")
+  window.dgTypedEarly = searchBoxForFooter.value !== searchBoxForFooter.defaultValue;
+  if (!window.dgTypedEarly) searchBoxForFooter.value = urlParams.get('q') || '';
 
 
 /*
@@ -1882,8 +1884,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const urlParams = getUrlParams();
     const initialQuery = urlParams.get('q');
     if (initialQuery) {
-        if (searchBox) searchBox.value = initialQuery;
-        handleClientSearch(initialQuery);
+        if (searchBox && !window.dgTypedEarly) searchBox.value = initialQuery;
+        handleClientSearch(initialQuery, { keepBox: window.dgTypedEarly });
     }
 });
 
@@ -1996,6 +1998,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const btnObj = document.getElementById("search-button");
     if (formObj) formObj.addEventListener("submit", window.handleFormSubmit);
     if (btnObj) btnObj.addEventListener("click", window.handleFormSubmit);
+    // Enter pressed before this script ran (the form's onsubmit in the page keeps it): the search it asked for
+    if (window.dgEarlySubmit) window.handleFormSubmit();
 });
 
 // ======== КОНФИГУРАЦИЯ ВНЕШНИХ СЛОВАРЕЙ ========
@@ -2204,6 +2208,32 @@ function initExtSlotDragDrop(container) {
         removeSlotDraggable();
     });
 }
+// A dictionary's own page (Gandhari) focuses its search field as it loads: it took the caret from the reader typing the next
+// word here, and Firefox scrolled the page down to it. Nothing in the frame's attributes forbids that (inert, display:none:
+// tried in Chromium and Firefox), so while frames load the focus and the scroll are given back. A mouse over the frame is the
+// reader's own click there. ponytail: a tap into a frame's field in its first 3 s has to be repeated.
+let frameGuard = null;
+function guardFrameFocus() {
+    if (frameGuard) return;
+    const g = frameGuard = { until: 0, own: document.activeElement, y: window.scrollY };
+    const timer = setInterval(() => {
+        const f = document.activeElement;
+        if (!f || f.tagName !== 'IFRAME' || f.matches(':hover')) {
+            g.own = f; g.y = window.scrollY;
+            // a lazy frame loads when the reader scrolls to it: the guard stays for as long as one has not
+            if (Date.now() > g.until && !document.querySelector('.ext-dict-content iframe[src]:not([data-loaded])')) { clearInterval(timer); frameGuard = null; }
+            return;
+        }
+        f.blur(); window.focus();   // both: without them Firefox leaves the frame active
+        if (g.own && g.own !== document.body && g.own.isConnected && g.own.tagName !== 'IFRAME') g.own.focus({ preventScroll: true });
+        window.scrollTo({ top: g.y, behavior: 'instant' });
+    }, 50);
+}
+document.addEventListener('load', (e) => {
+    if (e.target.tagName !== 'IFRAME' || !e.target.src) return;
+    e.target.dataset.loaded = '1';
+    if (frameGuard) frameGuard.until = Date.now() + 3000;
+}, true);
 function appendIframeDict(dictCode, title, targetUrl, allowPopups = false, invertInDark = true) {
     const slot = document.getElementById(`ext-slot-${dictCode}`);
     if (!slot) return;
@@ -2225,7 +2255,8 @@ function appendIframeDict(dictCode, title, targetUrl, allowPopups = false, inver
     // (skip it for embeds like tripitaka that already render their own dark theme).
     const invertClass = invertInDark ? ' class="dict-iframe-invert"' : '';
 
-    content.innerHTML = `<iframe ${iframeAttr}${invertClass} style="width: 100%; height: 450px; border: 2px solid #1a8bdb; border-radius: 8px; background-color: #fff;" sandbox="${sandboxAttr}" title="${title}"></iframe>`;
+    content.innerHTML = `<iframe loading="lazy" ${iframeAttr}${invertClass} style="width: 100%; height: 450px; border: 2px solid #1a8bdb; border-radius: 8px; background-color: #fff;" sandbox="${sandboxAttr}" title="${title}"></iframe>`;
+    guardFrameFocus();
 }
 
 function appendTripitaka(query) {
@@ -2324,7 +2355,8 @@ document.addEventListener('click', (e) => {
 window._renderBuddhadustIframe = function(contentNode, url, containerNode) {
     if (!contentNode) return;
     const src = (contentNode.style.display === 'none' ? 'data-src="' : 'src="') + escHtml(url) + '"';
-    contentNode.innerHTML = `<iframe ${src} class="dict-iframe-invert" style="width:100%; height:500px; border:none; display:block;" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" title="Buddhadust"></iframe>`;
+    contentNode.innerHTML = `<iframe loading="lazy" ${src} class="dict-iframe-invert" style="width:100%; height:500px; border:none; display:block;" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" title="Buddhadust"></iframe>`;
+    guardFrameFocus();
     const openLink = containerNode && containerNode.querySelector('.ext-dict-open-link');
     if (openLink) openLink.href = url;
 };
@@ -2368,6 +2400,7 @@ document.addEventListener('click', (e) => {
 
             // Lazy load on expand
             if (isHidden) {
+                guardFrameFocus();
                 content.querySelectorAll('iframe[data-src]').forEach(iframe => {
                     iframe.src = iframe.dataset.src;
                     iframe.removeAttribute('data-src');
