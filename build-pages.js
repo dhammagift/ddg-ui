@@ -32,6 +32,16 @@ function translate(line, dict) {
     return indent + dict[key];
 }
 
+// what people type (GSC 2026-12-24: "sekha meaning", "punna meaning", "pali dictionary online" 22nd, "pali dictionary" 31st):
+// "meaning" after the word on the English page, the kind of site at the end of every title
+function seoTitle(title, word, ru) {
+    let t = title.replace(/ — Dict\.DG$/, '');
+    // a one-simile title quotes the whole simile (puñña: 130 characters): cut at a word, the meaning stays up front
+    if (t.length > 75) t = t.slice(0, t.lastIndexOf(' ', 72)) + '…';
+    t += ru ? ' — словарь пали · Dict.DG' : ' — Pali Dictionary · Dict.DG';
+    return ru || !t.startsWith(word + ' — ') ? t : word + ' meaning' + t.slice(word.length);
+}
+
 function main() {
     const template = fs.readFileSync(TEMPLATE, 'utf8');
     for (const page of PAGES) {
@@ -258,7 +268,7 @@ function prerenderWords() {
                 + `<meta name="dg-prerendered" content="${esc(word)}">\n  `;
             // functions, not strings: "$&" or "$1" in a definition would be read as a replacement pattern
             const out = shell
-                .replace(/<title>[^<]*<\/title>/, () => `<title>${esc(h.title)}</title>`)
+                .replace(/<title>[^<]*<\/title>/, () => `<title>${esc(seoTitle(h.title, word, ru))}</title>`)
                 .replace(/(<meta name="description" content=")[^"]*/, (m, a) => a + esc(h.desc))
                 .replace(/(<meta property="og:url" content=")[^"]*/, (m, a) => a + url(ru ? 'ru' : 'en'))
                 .replace('<link rel="manifest"', () => links + st.ld + '<link rel="manifest"')
