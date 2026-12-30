@@ -104,14 +104,17 @@ window.onpopstate = function(e) {
 
 //// font size ////
 
-const BASE_FONT_SIZE = 15; // matches body{font-size} in dg.css
+const CSS_FONT_SIZE = 15; // body{font-size} in dg.css, what the page is at zoom 1
+// 100% is what 115% used to be (owner 2026-12-26: 100% "невероятно мелкий", "лучше как 115 должно быть по умолчанию").
+// home.html sets the same zoom before the first paint: change the numbers there too.
+const BASE_ZOOM = 1.15;
+const BASE_FONT_SIZE = CSS_FONT_SIZE * BASE_ZOOM;
 
 function loadFontSize() {
     fontSize = localStorage.getItem("fontSize");
-    // No saved choice: 110%, not 100% (dg-apps#38/#39 — "сделать в приложении по умолчанию 110% от
-    // текущих 100%, но чтобы шторки и другие элементы окна не поехали"). Anyone who already picked a
-    // size (including 100% on purpose) keeps it; this only moves the untouched default.
-    if (fontSize === null) fontSize = BASE_FONT_SIZE * 1.1;
+    // Saved sizes are px, so one saved before the base grew keeps its look and only its label changes, to the
+    // nearest step: 120% (18px) is now 100%, 150% is now 130%.
+    if (fontSize === null) fontSize = BASE_FONT_SIZE;
     setFontSize()
 }
 
@@ -122,19 +125,21 @@ function saveFontSize() {
 // Font size is page zoom, the way dhamma.gift scales (search/js/home.js applyUiScale): dg.css sets
 // its sizes in px, so body{font-size} alone changed nothing visible (owner: +/− did nothing).
 // fontSize stays "px of BASE_FONT_SIZE" so saved values and the Alt+−/=/0 hotkeys (extra.js) keep
-// working; steps of 10%, 70–150%. --dg-zoom lets vw-based widths in dg.css undo the zoom.
+// working; steps of 10%, 60–130% (zoom 0.69–1.5, as before the base grew). --dg-zoom lets vw-based widths in dg.css undo the zoom.
 const CAN_ZOOM = !!(window.CSS && CSS.supports && CSS.supports('zoom', '1.5'));
+const MIN_SCALE = 0.6, MAX_SCALE = 1.3;
 function fontScale() {
-    return Math.min(1.5, Math.max(0.7, Math.round(parseFloat(fontSize) / BASE_FONT_SIZE * 10) / 10 || 1));
+    return Math.min(MAX_SCALE, Math.max(MIN_SCALE, Math.round(parseFloat(fontSize) / BASE_FONT_SIZE * 10) / 10 || 1));
 }
 
 function setFontSize() {
     const scale = fontScale();
+    const zoom = scale * BASE_ZOOM;
     const root = document.documentElement;
     // No zoom (Safari < 17, Firefox < 126): the old body font-size, better than a dead button.
     document.body.style.fontSize = CAN_ZOOM ? '' : BASE_FONT_SIZE * scale + 'px';
-    root.style.zoom = CAN_ZOOM ? scale : '';
-    root.style.setProperty('--dg-zoom', CAN_ZOOM ? scale : 1);
+    root.style.zoom = CAN_ZOOM ? zoom : '';
+    root.style.setProperty('--dg-zoom', CAN_ZOOM ? zoom : 1);
     fontSizeDisplay.innerHTML = `${Math.round(scale * 100)}%`
 }
 
@@ -142,13 +147,13 @@ fontSizeUp.addEventListener("click", increaseFontSize)
 fontSizeDown.addEventListener("click", decreaseFontSize)
 
 function increaseFontSize() {
-    fontSize = BASE_FONT_SIZE * Math.min(1.5, fontScale() + 0.1)
+    fontSize = BASE_FONT_SIZE * Math.min(MAX_SCALE, fontScale() + 0.1)
     setFontSize()
     saveFontSize()
 }
 
 function decreaseFontSize() {
-    fontSize = BASE_FONT_SIZE * Math.max(0.7, fontScale() - 0.1)
+    fontSize = BASE_FONT_SIZE * Math.max(MIN_SCALE, fontScale() - 0.1)
     setFontSize()
     saveFontSize()
 }
